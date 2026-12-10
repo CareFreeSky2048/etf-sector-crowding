@@ -1,6 +1,6 @@
 {
   "source": "新浪财经资金流向 (r0_net / r0_ratio)",
-  "generated_at_bjt": "2026-12-10 17:09:37 CST",
+  "generated_at_bjt": "2026-12-10 17:18:38 CST",
   "latest_trade_date": "2026-12-10",
   "target_percentile_window": 250,
   "min_percentile_samples": 20,
@@ -26,6 +26,6 @@
     "aborted_early": false,
     "added_rows": 0,
     "failed_codes": [],
-    "timestamp_bjt": "2026-12-10 17:09:36 CST"
+    "timestamp_bjt": "2026-12-10 17:18:37 CST"
   }
 }
