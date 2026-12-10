@@ -273,8 +273,16 @@ code {
 .kpi-chip-left {
   display: inline-flex;
   align-items: baseline;
-  gap: 6px;
+  gap: 5px;
   min-width: 0;
+  overflow: hidden;
+  margin-right: 8px;
+}
+
+.kpi-chip-left strong {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .kpi-chip-code {
@@ -461,7 +469,7 @@ code {
   display: grid;
   grid-template-columns: 128px minmax(0, 1fr) 92px;
   gap: 10px;
-  padding: 4px 16px 6px;
+  padding: 4px 23px 6px 17px;
   border-bottom: 1px solid var(--border);
   font-size: 11px;
   color: var(--ink-muted);
@@ -486,8 +494,23 @@ code {
 
 .ranking-list {
   max-height: 670px;
-  overflow-y: auto;
+  overflow-y: scroll;
   padding: 6px 8px 10px;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.ranking-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ranking-list::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+
+.ranking-list::-webkit-scrollbar-track {
+  background: transparent;
 }
 
 .rank-row {
@@ -538,6 +561,7 @@ code {
 }
 
 .bar-track {
+  display: block;
   position: relative;
   height: 12px;
   border-radius: 999px;
@@ -546,6 +570,7 @@ code {
 }
 
 .bar-guide {
+  display: block;
   position: absolute;
   top: -3px;
   bottom: -3px;
@@ -555,6 +580,7 @@ code {
 }
 
 .bar-fill {
+  display: block;
   position: relative;
   height: 100%;
   border-radius: 999px;

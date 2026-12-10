@@ -310,7 +310,7 @@
       <div class="stat-box">
         <span class="label">滚动 ${state.window} 日分位</span>
         <span class="value mono" style="color:${info.color}">${fmtPlain(m.pct, 1, "%")}</span>
-        <span class="sub mono">基线 ${m.window_used}/${DATA.meta.target_percentile_window} 日 · 5日 ${fmtSigned(m.delta_5d, 1)}</span>
+        <span class="sub mono">${m.window_used}/${DATA.meta.target_percentile_window}日 · 5日 ${fmtSigned(m.delta_5d, 1)}</span>
       </div>
       <div class="stat-box">
         <span class="label">滚动 ${state.window} 日均值</span>
