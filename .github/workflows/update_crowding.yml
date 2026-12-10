@@ -1,0 +1,88 @@
+name: Update Sector Crowding
+
+on:
+  workflow_dispatch:
+    inputs:
+      rebuild_only:
+        description: "仅基于本地 data/history/*.csv 重建看板，不请求外部接口"
+        required: false
+        default: false
+        type: boolean
+      full_backfill:
+        description: "强制翻页回填约 600 个交易日历史数据"
+        required: false
+        default: false
+        type: boolean
+  repository_dispatch:
+    types: [cron-update]
+  # 默认交由 cron-job.org 精准触发；若日后改用 GitHub 原生定时，取消下方注释（UTC 07:45 = 北京时间 15:45）
+  # schedule:
+  #   - cron: "45 7 * * 1-5"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-sector-crowding
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+          cache-dependency-path: "requirements.txt"
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Fetch sector fund flows and build dashboard
+        id: fetch
+        continue-on-error: true
+        env:
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+          REQUEST_DELAY_MIN: "0.5"
+          REQUEST_DELAY_MAX: "1.1"
+          REQUEST_RETRIES: "3"
+          REQUEST_TIMEOUT: "18"
+          MAX_CONSECUTIVE_FAILURES: "5"
+          MIN_SUCCESS_RATIO: "0.5"
+        run: |
+          if [ "${{ inputs.rebuild_only }}" = "true" ]; then
+            python scripts/fetch_and_build.py --rebuild-only
+          elif [ "${{ inputs.full_backfill }}" = "true" ]; then
+            python scripts/fetch_and_build.py --full-backfill
+          else
+            python scripts/fetch_and_build.py
+          fi
+
+      - name: Commit and push updated data and dashboard
+        run: |
+          if [ -z "$(git status --porcelain data/ docs/)" ]; then
+            echo "No changes in data/ or docs/, skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/
+          LATEST_DATE=$(python -c "import json; print(json.load(open('data/fetch_meta.json', encoding='utf-8')).get('latest_trade_date') or 'unknown')")
+          STATUS=$(python -c "import json; print(json.load(open('data/fetch_meta.json', encoding='utf-8')).get('last_fetch', {}).get('status') or 'ok')")
+          git commit -m "data: update crowding for ${LATEST_DATE} (${STATUS})"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Surface fetch failure if threshold missed
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "Fetch step failed below MIN_SUCCESS_RATIO. Partial CSV updates (if any) were preserved."
+          exit 1

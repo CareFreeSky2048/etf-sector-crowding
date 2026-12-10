@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A股行业 ETF 板块拥挤度监控</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="masthead">
+      <div class="masthead-copy">
+        <p class="eyebrow">A-SHARE SECTOR CROWDING MONITOR</p>
+        <h1>A股行业 ETF 板块拥挤度</h1>
+        <p class="subtitle">
+          以对应行业板块<strong>滚动主力资金日均净流入</strong>在历史滚动窗口（目标 250 交易日）中的经验分位数衡量交易冷热
+        </p>
+      </div>
+      <div class="masthead-meta" id="metaStrip">
+        <div class="meta-item">
+          <span class="meta-label">最新交易日</span>
+          <strong class="meta-value mono" id="latestDate">--</strong>
+        </div>
+        <div class="meta-item meta-progress">
+          <div class="meta-progress-top">
+            <span class="meta-label">分位基线窗口</span>
+            <strong class="meta-value mono" id="sampleProgressText">-- / 250</strong>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="sampleProgressBar" style="width: 0%"></div>
+          </div>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">最近同步（北京时间）</span>
+          <strong class="meta-value mono status-line" id="syncStatus">
+            <span class="status-dot" id="statusDot"></span>
+            <span id="syncTime">--</span>
+          </strong>
+        </div>
+      </div>
+    </header>
+
+    <div id="noticeBanner" class="notice-banner hidden" role="status"></div>
+
+    <section class="kpi-grid" id="kpiGrid" aria-label="关键概览"></section>
+
+    <section class="toolbar card" aria-label="指标筛选控制栏">
+      <div class="toolbar-row">
+        <div class="control-group">
+          <span class="control-label">滚动窗口</span>
+          <div class="segmented" id="windowToggle" role="group" aria-label="滚动窗口">
+            <button type="button" data-window="20" class="active">20日均值 · 主口径</button>
+            <button type="button" data-window="10">10日均值 · 短周期</button>
+          </div>
+        </div>
+        <div class="control-group">
+          <span class="control-label">资金维度</span>
+          <div class="segmented" id="metricToggle" role="group" aria-label="资金维度">
+            <button type="button" data-metric="amount" class="active">净流入额（亿）</button>
+            <button type="button" data-metric="ratio">净流入占比（%）</button>
+          </div>
+        </div>
+        <div class="control-group search-group">
+          <label class="sr-only" for="searchInput">搜索板块或 ETF</label>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="搜索板块、新浪代码或 ETF（如 芯片 / 银行 / 512800）"
+            autocomplete="off"
+          />
+        </div>
+      </div>
+      <div class="group-pills" id="groupPills" role="group" aria-label="行业大类筛选"></div>
+    </section>
+
+    <main class="main-grid" id="mainWorkspace">
+      <section class="card ranking-panel">
+        <div class="panel-head">
+          <div>
+            <h2>拥挤度分位排行</h2>
+            <p class="panel-desc" id="rankingDesc">点击任意行业联动右侧历史走势</p>
+          </div>
+          <div class="legend-inline">
+            <span><i class="swatch hot"></i>≥85% 过热</span>
+            <span><i class="swatch warm"></i>65-85%</span>
+            <span><i class="swatch mid"></i>35-65%</span>
+            <span><i class="swatch cool"></i>15-35%</span>
+            <span><i class="swatch cold"></i>&lt;15% 低冷</span>
+          </div>
+        </div>
+        <div class="ranking-ruler" aria-hidden="true">
+          <span>板块 / ETF</span>
+          <div class="ruler-scale">
+            <span style="left: 0%">0</span>
+            <span style="left: 15%">15</span>
+            <span style="left: 50%">50</span>
+            <span style="left: 85%">85</span>
+            <span style="left: 100%">100%</span>
+          </div>
+          <span class="ruler-right">分位 / 5日</span>
+        </div>
+        <div class="ranking-list" id="rankingList"></div>
+      </section>
+
+      <section class="card detail-panel" id="detailPanel">
+        <div class="detail-head">
+          <div>
+            <div class="detail-title-row">
+              <h2 id="detailName">--</h2>
+              <span class="etf-chip mono" id="detailEtf">--</span>
+              <span class="group-chip" id="detailGroup">--</span>
+              <span class="regime-badge" id="detailRegime">--</span>
+            </div>
+            <p class="panel-desc mono" id="detailSub">--</p>
+          </div>
+          <div class="detail-actions">
+            <div class="segmented compact" id="rangeToggle" role="group" aria-label="历史显示区间">
+              <button type="button" data-range="60">近60日</button>
+              <button type="button" data-range="120" class="active">近120日</button>
+              <button type="button" data-range="260">近1年</button>
+            </div>
+            <label class="toggle-check">
+              <input type="checkbox" id="showPriceToggle" checked />
+              <span>叠加均价</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="detail-stats" id="detailStats"></div>
+
+        <div class="chart-block">
+          <div class="chart-label-row">
+            <span class="chart-title" id="pctChartTitle">历史分位数走势（0%–100%）</span>
+            <span class="chart-hint">红区 ≥85% 警戒 · 绿区 &lt;15% 低冷</span>
+          </div>
+          <div class="chart-wrap" id="pctChartWrap"></div>
+        </div>
+
+        <div class="chart-block">
+          <div class="chart-label-row">
+            <span class="chart-title" id="flowChartTitle">每日主力资金净流入与滚动均值</span>
+            <span class="chart-hint" id="flowChartLegend">红柱净流入 · 绿柱净流出 · 深线滚动均值</span>
+          </div>
+          <div class="chart-wrap" id="flowChartWrap"></div>
+        </div>
+
+        <div class="chart-tooltip hidden" id="chartTooltip"></div>
+      </section>
+    </main>
+
+    <section class="card table-panel">
+      <div class="panel-head">
+        <div>
+          <h2>全部板块明细</h2>
+          <p class="panel-desc">点击表头排序；原始每日历史库与汇总表保存在仓库 <code>data/</code> 目录</p>
+        </div>
+        <span class="panel-desc mono" id="tableCount"></span>
+      </div>
+      <div class="table-scroll">
+        <table class="data-table" id="sectorTable">
+          <thead>
+            <tr>
+              <th data-sort="rank">#</th>
+              <th data-sort="name">板块 / 代表 ETF</th>
+              <th data-sort="pct_change" class="num">当日涨跌</th>
+              <th data-sort="main_net_yi" class="num">当日净流入(亿)</th>
+              <th data-sort="amount_20_mean" class="num">20日均值(亿)</th>
+              <th data-sort="amount_20_pct" class="num">20日净额分位</th>
+              <th data-sort="amount_20_delta" class="num">5日变化</th>
+              <th data-sort="amount_10_pct" class="num">10日净额分位</th>
+              <th data-sort="ratio_20_pct" class="num">20日净占比分位</th>
+              <th data-sort="window_used" class="num">样本数</th>
+              <th>近25日分位走势</th>
+              <th>状态</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card empty-state hidden" id="emptyState">
+      <h2>尚未拉取历史数据</h2>
+      <p>
+        请先在本地运行 <code>python scripts/fetch_and_build.py</code>（或 Windows 下执行
+        <code>powershell -ExecutionPolicy Bypass -File scripts/run_local.ps1</code>），拉取新浪财经行业板块近 600
+        个交易日主力资金历史数据后刷新本页。
+      </p>
+    </section>
+
+    <footer class="footer">
+      <p>
+        <strong>口径说明：</strong>数据来源为新浪财经板块资金流向（<code>MoneyFlow.ssl_bkzj_zjlrqs</code>，主口径取主力/特大单净流入
+        <code>r0_net</code> 与主力净占比 <code>r0_ratio</code>）。先计算板块过去 <code>w</code>
+        个交易日（默认 20 日，可切 10 日）的算术均值，再取该均值在过去 <code>250</code>
+        个交易日内的平均秩经验分位数（与 <code>pandas.rolling(250).rank(pct=True) × 100</code> 一致）。
+      </p>
+      <p>
+        映射的代表 ETF 为对应赛道流动性较高的参考标的，新浪板块成分股与特定 ETF 跟踪指数存在一定口径差异（其中<code>电子器件(芯片)</code>对应新浪“电子器件”行业）。本看板仅作量化数据跟踪，不构成投资建议。
+      </p>
+    </footer>
+  </div>
+
+  <script src="./dashboard_data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

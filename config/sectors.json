@@ -1,0 +1,302 @@
+{
+  "source": "sina_moneyflow",
+  "target_percentile_window": 250,
+  "min_percentile_samples": 20,
+  "rolling_windows": [20, 10],
+  "default_rolling_window": 20,
+  "default_metric": "amount",
+  "backfill_min_rows": 320,
+  "backfill_pages": 2,
+  "backfill_page_size": 300,
+  "incremental_page_size": 30,
+  "sectors": [
+    {
+      "code": "new_dzqj",
+      "sina_id": "0/new_dzqj",
+      "source_name": "电子器件",
+      "name": "电子器件(芯片)",
+      "group": "科技成长",
+      "etf_code": "512480",
+      "etf_name": "半导体ETF"
+    },
+    {
+      "code": "gn_xfdz",
+      "sina_id": "1/gn_xfdz",
+      "source_name": "消费电子",
+      "name": "消费电子",
+      "group": "科技成长",
+      "etf_code": "159732",
+      "etf_name": "消费电子ETF"
+    },
+    {
+      "code": "gn_5Ggn",
+      "sina_id": "1/gn_5Ggn",
+      "source_name": "5G概念",
+      "name": "通信(5G)",
+      "group": "科技成长",
+      "etf_code": "515880",
+      "etf_name": "通信ETF"
+    },
+    {
+      "code": "new_dzxx",
+      "sina_id": "0/new_dzxx",
+      "source_name": "电子信息",
+      "name": "电子信息(计算机)",
+      "group": "科技成长",
+      "etf_code": "512720",
+      "etf_name": "计算机ETF"
+    },
+    {
+      "code": "hangye_ZI65",
+      "sina_id": "2/hangye_ZI65",
+      "source_name": "软件和信息技术服务业",
+      "name": "软件服务",
+      "group": "科技成长",
+      "etf_code": "515230",
+      "etf_name": "软件ETF"
+    },
+    {
+      "code": "gn_wlyx",
+      "sina_id": "1/gn_wlyx",
+      "source_name": "网络游戏",
+      "name": "网络游戏",
+      "group": "科技成长",
+      "etf_code": "159869",
+      "etf_name": "游戏ETF"
+    },
+    {
+      "code": "new_cmyl",
+      "sina_id": "0/new_cmyl",
+      "source_name": "传媒娱乐",
+      "name": "传媒娱乐",
+      "group": "科技成长",
+      "etf_code": "512980",
+      "etf_name": "传媒ETF"
+    },
+    {
+      "code": "gn_ldc",
+      "sina_id": "1/gn_ldc",
+      "source_name": "锂电池",
+      "name": "锂电池",
+      "group": "新能源与制造",
+      "etf_code": "159755",
+      "etf_name": "电池ETF"
+    },
+    {
+      "code": "gn_gf",
+      "sina_id": "1/gn_gf",
+      "source_name": "光伏",
+      "name": "光伏",
+      "group": "新能源与制造",
+      "etf_code": "515790",
+      "etf_name": "光伏ETF"
+    },
+    {
+      "code": "gn_zndw",
+      "sina_id": "1/gn_zndw",
+      "source_name": "智能电网",
+      "name": "智能电网",
+      "group": "新能源与制造",
+      "etf_code": "159326",
+      "etf_name": "电网设备ETF"
+    },
+    {
+      "code": "gn_gfjg",
+      "sina_id": "1/gn_gfjg",
+      "source_name": "国防军工",
+      "name": "国防军工",
+      "group": "新能源与制造",
+      "etf_code": "512660",
+      "etf_name": "军工ETF"
+    },
+    {
+      "code": "gn_zjqrgn",
+      "sina_id": "1/gn_zjqrgn",
+      "source_name": "机器人概念",
+      "name": "机器人",
+      "group": "新能源与制造",
+      "etf_code": "562500",
+      "etf_name": "机器人ETF"
+    },
+    {
+      "code": "new_qczz",
+      "sina_id": "0/new_qczz",
+      "source_name": "汽车制造",
+      "name": "汽车制造",
+      "group": "新能源与制造",
+      "etf_code": "516110",
+      "etf_name": "汽车ETF"
+    },
+    {
+      "code": "hangye_ZJ66",
+      "sina_id": "2/hangye_ZJ66",
+      "source_name": "货币金融服务",
+      "name": "银行",
+      "group": "大金融与地产",
+      "etf_code": "512800",
+      "etf_name": "银行ETF"
+    },
+    {
+      "code": "hangye_ZJ67",
+      "sina_id": "2/hangye_ZJ67",
+      "source_name": "资本市场服务",
+      "name": "证券",
+      "group": "大金融与地产",
+      "etf_code": "512880",
+      "etf_name": "证券ETF"
+    },
+    {
+      "code": "hangye_ZJ68",
+      "sina_id": "2/hangye_ZJ68",
+      "source_name": "保险业",
+      "name": "保险",
+      "group": "大金融与地产",
+      "etf_code": "512070",
+      "etf_name": "证券保险ETF"
+    },
+    {
+      "code": "new_fdc",
+      "sina_id": "0/new_fdc",
+      "source_name": "房地产",
+      "name": "房地产",
+      "group": "大金融与地产",
+      "etf_code": "512200",
+      "etf_name": "房地产ETF"
+    },
+    {
+      "code": "new_ljhy",
+      "sina_id": "0/new_ljhy",
+      "source_name": "酿酒行业",
+      "name": "酿酒(白酒)",
+      "group": "大消费与农业",
+      "etf_code": "512690",
+      "etf_name": "酒ETF"
+    },
+    {
+      "code": "new_sphy",
+      "sina_id": "0/new_sphy",
+      "source_name": "食品行业",
+      "name": "食品",
+      "group": "大消费与农业",
+      "etf_code": "159928",
+      "etf_name": "消费ETF"
+    },
+    {
+      "code": "new_jdhy",
+      "sina_id": "0/new_jdhy",
+      "source_name": "家电行业",
+      "name": "家电",
+      "group": "大消费与农业",
+      "etf_code": "159996",
+      "etf_name": "家电ETF"
+    },
+    {
+      "code": "new_nlmy",
+      "sina_id": "0/new_nlmy",
+      "source_name": "农林牧渔",
+      "name": "农林牧渔",
+      "group": "大消费与农业",
+      "etf_code": "159865",
+      "etf_name": "养殖ETF"
+    },
+    {
+      "code": "new_swzz",
+      "sina_id": "0/new_swzz",
+      "source_name": "生物制药",
+      "name": "生物制药",
+      "group": "医药医疗",
+      "etf_code": "512010",
+      "etf_name": "医药ETF"
+    },
+    {
+      "code": "gn_cxy",
+      "sina_id": "1/gn_cxy",
+      "source_name": "创新药",
+      "name": "创新药",
+      "group": "医药医疗",
+      "etf_code": "159992",
+      "etf_name": "创新药ETF"
+    },
+    {
+      "code": "new_ylqx",
+      "sina_id": "0/new_ylqx",
+      "source_name": "医疗器械",
+      "name": "医疗器械",
+      "group": "医药医疗",
+      "etf_code": "512170",
+      "etf_name": "医疗ETF"
+    },
+    {
+      "code": "new_mthy",
+      "sina_id": "0/new_mthy",
+      "source_name": "煤炭行业",
+      "name": "煤炭",
+      "group": "周期与资源",
+      "etf_code": "515220",
+      "etf_name": "煤炭ETF"
+    },
+    {
+      "code": "new_ysjs",
+      "sina_id": "0/new_ysjs",
+      "source_name": "有色金属",
+      "name": "有色金属",
+      "group": "周期与资源",
+      "etf_code": "512400",
+      "etf_name": "有色金属ETF"
+    },
+    {
+      "code": "gn_hjgn",
+      "sina_id": "1/gn_hjgn",
+      "source_name": "黄金概念",
+      "name": "黄金",
+      "group": "周期与资源",
+      "etf_code": "517520",
+      "etf_name": "黄金股ETF"
+    },
+    {
+      "code": "new_hghy",
+      "sina_id": "0/new_hghy",
+      "source_name": "化工行业",
+      "name": "化工",
+      "group": "周期与资源",
+      "etf_code": "159870",
+      "etf_name": "化工ETF"
+    },
+    {
+      "code": "new_gthy",
+      "sina_id": "0/new_gthy",
+      "source_name": "钢铁行业",
+      "name": "钢铁",
+      "group": "周期与资源",
+      "etf_code": "515210",
+      "etf_name": "钢铁ETF"
+    },
+    {
+      "code": "new_syhy",
+      "sina_id": "0/new_syhy",
+      "source_name": "石油行业",
+      "name": "石油",
+      "group": "周期与资源",
+      "etf_code": "561360",
+      "etf_name": "石油ETF"
+    },
+    {
+      "code": "new_dlhy",
+      "sina_id": "0/new_dlhy",
+      "source_name": "电力行业",
+      "name": "电力",
+      "group": "公用与基建",
+      "etf_code": "159611",
+      "etf_name": "绿电ETF"
+    },
+    {
+      "code": "hangye_ZE48",
+      "sina_id": "2/hangye_ZE48",
+      "source_name": "土木工程建筑业",
+      "name": "土木基建",
+      "group": "公用与基建",
+      "etf_code": "516950",
+      "etf_name": "基建ETF"
+    }
+  ]
+}
