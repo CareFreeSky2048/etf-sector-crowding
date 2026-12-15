@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>007751 / 931157 沪港深红利成长低波 · 专属拥挤度监控</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="site-nav" aria-label="监控页面切换">
+      <div class="site-nav-links">
+        <a class="site-nav-link" href="../index.html">行业 ETF 板块拥挤度</a>
+        <a class="site-nav-link active" href="./index.html" aria-current="page">007751 / 931157 沪港深红利低波</a>
+        <a class="site-nav-link" href="../microcap/index.html">小微盘拥挤度与流动性</a>
+      </div>
+      <span class="site-nav-badge">多策略拥挤度监控站</span>
+    </nav>
+    <!-- Masthead -->
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">SHS DIVIDEND GROWTH LOW-VOLATILITY · 4D CROWDING MONITOR</p>
+        <h1>007751 / 931157 沪港深红利成长低波拥挤度看板</h1>
+        <p class="subtitle">
+          专为中证沪港深红利成长低波动指数（<code>931157</code>）与景顺长城红利成长低波A（<code>007751</code>）定制：融合跨市场成交占比、行业加权资金、股息/ERP估值锚与低波斜率四维诊断慢涨真伪。
+        </p>
+      </div>
+      <div class="masthead-meta" id="meta-chips"></div>
+    </header>
+
+    <!-- Control Bar -->
+    <section class="control-bar card">
+      <div class="control-group">
+        <span class="control-label">历史基线窗口</span>
+        <div class="seg-group" id="baseline-toggle">
+          <button class="seg-btn active" data-baseline="250">250日（1年基线 · 主口径）</button>
+          <button class="seg-btn" data-baseline="500">500日（2年基线）</button>
+        </div>
+      </div>
+      <div class="control-group">
+        <span class="control-label">图表观察区间</span>
+        <div class="seg-group" id="range-toggle">
+          <button class="seg-btn" data-range="60">近60日</button>
+          <button class="seg-btn" data-range="120">近120日</button>
+          <button class="seg-btn active" data-range="250">近250日</button>
+          <button class="seg-btn" data-range="all">全部历史</button>
+        </div>
+      </div>
+      <div class="control-group">
+        <span class="control-label">主图叠加曲线</span>
+        <div class="seg-group" id="overlay-toggle">
+          <button class="seg-btn active" data-overlay="close">931157 指数</button>
+          <button class="seg-btn" data-overlay="nav">007751 净值</button>
+          <button class="seg-btn" data-overlay="rel">相对沪深300超额</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero Summary + Slow-Rise Diagnosis -->
+    <section class="hero-grid">
+      <article class="card hero-score-card" id="hero-score-card"></article>
+      <article class="card diagnosis-card" id="diagnosis-card"></article>
+    </section>
+
+    <!-- 4-Dimension Scorecard -->
+    <section class="dim-grid" id="dim-cards"></section>
+
+    <!-- Main Dual-Axis Interactive Chart -->
+    <section class="card chart-card">
+      <div class="section-head">
+        <div>
+          <h2>综合拥挤度与价格/净值共振图</h2>
+          <p class="section-sub">红区 ≥80% 为过热警戒（避险一致化/大波段减仓参考），绿区 ≤35% 为偏冷低拥挤配置区；悬停查看逐日四维明细。</p>
+        </div>
+        <div class="legend-inline" id="main-chart-legend"></div>
+      </div>
+      <div class="chart-wrap" id="main-chart-wrap">
+        <svg id="main-chart-svg" class="chart-svg" role="img" aria-label="综合拥挤度趋势图"></svg>
+        <div class="chart-tooltip hidden" id="main-tooltip"></div>
+      </div>
+    </section>
+
+    <!-- Sub-Dimension Deep Dive Chart -->
+    <section class="card chart-card">
+      <div class="section-head">
+        <div>
+          <h2>四维细分指标深度透视</h2>
+          <p class="section-sub" id="sub-chart-desc">同屏对比四维分位数变化，识别究竟是量能、资金、估值还是波动在推动拥挤度。</p>
+        </div>
+        <div class="seg-group" id="sub-tab-toggle">
+          <button class="seg-btn active" data-tab="dims">四维分位同屏</button>
+          <button class="seg-btn" data-tab="turnover">成交占比走势</button>
+          <button class="seg-btn" data-tab="erp">ERP利差 vs 10Y国债</button>
+          <button class="seg-btn" data-tab="momvol">乖离率与低波破坏度</button>
+        </div>
+      </div>
+      <div class="chart-wrap" id="sub-chart-wrap">
+        <svg id="sub-chart-svg" class="chart-svg" role="img" aria-label="细分维度趋势图"></svg>
+        <div class="chart-tooltip hidden" id="sub-tooltip"></div>
+      </div>
+    </section>
+
+    <!-- Holdings Sector Breakdown + Proxy ETFs & Recent NAV -->
+    <section class="split-grid">
+      <article class="card">
+        <div class="section-head">
+          <div>
+            <h2>007751 真实持仓行业加权拥挤度拆解</h2>
+            <p class="section-sub" id="sector-note"></p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="sector-table">
+            <thead>
+              <tr>
+                <th>持仓行业</th>
+                <th class="num">中报权重</th>
+                <th class="num">归一化权重</th>
+                <th class="num">20日主力分位</th>
+                <th class="num">5日变动</th>
+                <th class="num">20日均净流入</th>
+                <th>状态</th>
+              </tr>
+            </thead>
+            <tbody id="sector-tbody"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <div class="side-stack">
+        <article class="card" id="valuation-card"></article>
+        <article class="card" id="recent-nav-card"></article>
+      </div>
+    </section>
+
+    <!-- Methodology Footer -->
+    <footer class="card footer-card">
+      <h3>指标口径与使用说明</h3>
+      <div class="method-grid">
+        <div>
+          <strong>1. 交易拥挤度（35%）</strong>
+          <p>采用中证官网 <code>931157</code> 日成交额 ÷（<code>000985</code> 中证全指成交额 + 港股通总成交额）的 20 日均值历史分位，规避机构拆单导致的主力大单失真。</p>
+        </div>
+        <div>
+          <strong>2. 资金与行业加权热度（25%）</strong>
+          <p>由三部分合成：007751 真实行业权重加权的新浪主力资金分位（45%）+ A/H 红利低波双 ETF（<code>512890</code>、<code>513630</code>）成交热度分位（30%）+ 南向资金 20 日净买入分位（25%）。</p>
+        </div>
+        <div>
+          <strong>3. 估值与股息硬锚（25%）</strong>
+          <p>每日序列采用 <code>100 − 盈利收益率利差分位</code>（ERP = 100/CSI_PE − 10Y中债国债收益率），捕捉“缩量连涨把性价比磨薄”的温水煮青蛙式拥挤，并同步展示蛋卷官方股息率与股息利差。</p>
+        </div>
+        <div>
+          <strong>4. 波动与斜率（15%）</strong>
+          <p>结合 60 日均线乖离率分位（55%）与 <code>20日波动率 ÷ 120日波动率</code> 分位（45%），专门监控低波资产顶部常见的“低波变高波”加速特征。数据仅供研究参考，不构成投资建议。</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="dashboard_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

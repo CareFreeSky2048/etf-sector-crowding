@@ -1,0 +1,127 @@
+{
+  "target": {
+    "fund_code": "007751",
+    "fund_name": "景顺长城沪港深红利成长低波指数A",
+    "index_code": "931157",
+    "index_name": "中证沪港深红利成长低波动指数",
+    "index_short": "SHS红利成长LV",
+    "danjuan_index_code": "CSI931157",
+    "market_index_code": "000985",
+    "market_index_name": "中证全指",
+    "benchmark_index_code": "000300",
+    "benchmark_index_name": "沪深300",
+    "peer_index_code": "H30269",
+    "peer_index_name": "中证红利低波"
+  },
+  "model": {
+    "history_calendar_days": 1180,
+    "rolling_window_main": 20,
+    "rolling_window_short": 5,
+    "baseline_250": 250,
+    "baseline_500": 500,
+    "dimension_weights": {
+      "turnover": 0.35,
+      "flow": 0.25,
+      "valuation": 0.25,
+      "momentum_vol": 0.15
+    },
+    "flow_subweights": {
+      "weighted_sector": 0.45,
+      "etf_heat": 0.30,
+      "southbound": 0.25
+    },
+    "momentum_vol_subweights": {
+      "bias60": 0.55,
+      "vol_ratio": 0.45
+    },
+    "thresholds": {
+      "hot": 80,
+      "warm": 65,
+      "cool": 35,
+      "cold": 20
+    }
+  },
+  "proxy_etfs": [
+    {
+      "code": "512890",
+      "sina_symbol": "sh512890",
+      "name": "红利低波ETF华泰柏瑞",
+      "market": "A股红利低波",
+      "weight": 0.55
+    },
+    {
+      "code": "513630",
+      "sina_symbol": "sh513630",
+      "name": "港股低波红利ETF摩根",
+      "market": "港股红利低波",
+      "weight": 0.45
+    }
+  ],
+  "holdings_report_date": "2026-06-30",
+  "holdings_source_note": "景顺长城沪港深红利成长低波指数A 2026年中报全持仓行业分布（已映射77.92%权重并归一化；交通运输6.58%、环保2.30%及其他13.19%未在新浪32行业流向表中单列）",
+  "weighted_sectors": [
+    {
+      "id": "hangye_ZJ66",
+      "sina_id": "2/hangye_ZJ66",
+      "name": "银行",
+      "fund_weight_pct": 33.38,
+      "etf": "512800"
+    },
+    {
+      "id": "hangye_ZJ68",
+      "sina_id": "2/hangye_ZJ68",
+      "name": "非银·保险",
+      "fund_weight_pct": 5.53,
+      "etf": "512070"
+    },
+    {
+      "id": "hangye_ZJ67",
+      "sina_id": "2/hangye_ZJ67",
+      "name": "非银·证券",
+      "fund_weight_pct": 5.52,
+      "etf": "512880"
+    },
+    {
+      "id": "new_swzz",
+      "sina_id": "0/new_swzz",
+      "name": "医药生物",
+      "fund_weight_pct": 8.19,
+      "etf": "512010"
+    },
+    {
+      "id": "gn_5Ggn",
+      "sina_id": "1/gn_5Ggn",
+      "name": "通信",
+      "fund_weight_pct": 6.77,
+      "etf": "515880"
+    },
+    {
+      "id": "new_dlhy",
+      "sina_id": "0/new_dlhy",
+      "name": "公用事业·电力",
+      "fund_weight_pct": 6.16,
+      "etf": "159611"
+    },
+    {
+      "id": "new_sphy",
+      "sina_id": "0/new_sphy",
+      "name": "食品饮料",
+      "fund_weight_pct": 5.78,
+      "etf": "159928"
+    },
+    {
+      "id": "new_qczz",
+      "sina_id": "0/new_qczz",
+      "name": "汽车制造",
+      "fund_weight_pct": 4.05,
+      "etf": "516110"
+    },
+    {
+      "id": "hangye_ZE48",
+      "sina_id": "2/hangye_ZE48",
+      "name": "建筑装饰·基建",
+      "fund_weight_pct": 2.54,
+      "etf": "516950"
+    }
+  ]
+}

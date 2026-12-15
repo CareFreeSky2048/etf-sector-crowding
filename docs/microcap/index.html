@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>小微盘拥挤度与流动性监控</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <nav class="site-nav" aria-label="监控页面切换">
+      <div class="site-nav-links">
+        <a class="site-nav-link" href="../index.html">行业 ETF 板块拥挤度</a>
+        <a class="site-nav-link" href="../shs-dividend/index.html">007751 / 931157 沪港深红利低波</a>
+        <a class="site-nav-link active" href="./index.html" aria-current="page">小微盘拥挤度与流动性</a>
+      </div>
+      <span class="site-nav-badge">多策略拥挤度监控站</span>
+    </nav>
+
+    <!-- Masthead -->
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">SMALL &amp; MICRO-CAP CROWDING &amp; LIQUIDITY MONITOR</p>
+        <h1>小微盘拥挤度与流动性监控</h1>
+        <p class="subtitle">
+          通过中证全指（<code>000985</code>）减除中证800/1000/2000 剥离出<strong>尾部微盘池（全A第3801名之外）</strong>，叠加中证2000（<code>932000</code>）的相对 Amihud 冲击成本、全A成交水位、大小盘剪刀差与两融杠杆四维诊断策略容量与流动性踩踏风险。
+        </p>
+      </div>
+      <div class="masthead-meta" id="meta-chips"></div>
+    </header>
+
+    <!-- Control Bar -->
+    <section class="control-bar card">
+      <div class="control-group">
+        <span class="control-label">历史基线窗口</span>
+        <div class="seg-group" id="baseline-toggle">
+          <button class="seg-btn active" data-baseline="250">250日（1年基线 · 主口径）</button>
+          <button class="seg-btn" data-baseline="500">500日（2年基线）</button>
+        </div>
+      </div>
+      <div class="control-group">
+        <span class="control-label">图表观察区间</span>
+        <div class="seg-group" id="range-toggle">
+          <button class="seg-btn" data-range="60">近60日</button>
+          <button class="seg-btn" data-range="120">近120日</button>
+          <button class="seg-btn active" data-range="250">近250日</button>
+          <button class="seg-btn" data-range="all">全部历史</button>
+        </div>
+      </div>
+      <div class="control-group">
+        <span class="control-label">主图叠加曲线</span>
+        <div class="seg-group" id="overlay-toggle">
+          <button class="seg-btn active" data-overlay="close">中证2000 指数</button>
+          <button class="seg-btn" data-overlay="rel">中证2000 ÷ 沪深300</button>
+          <button class="seg-btn hidden" data-overlay="private_nav" id="btn-ov-pnav">本地持仓净值</button>
+          <button class="seg-btn hidden" data-overlay="private_alpha" id="btn-ov-palpha">本地超额 Alpha</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero Summary + Diagnosis -->
+    <section class="hero-grid">
+      <article class="card hero-score-card" id="hero-score-card"></article>
+      <article class="card diagnosis-card" id="diagnosis-card"></article>
+    </section>
+
+    <!-- 4-Dimension Scorecard -->
+    <section class="dim-grid" id="dim-cards"></section>
+
+    <!-- Local-only Private Overlay Card (hidden on public deployments) -->
+    <section class="card private-card hidden" id="private-overlay-section"></section>
+
+    <!-- Main Dual-Axis Interactive Chart -->
+    <section class="card chart-card">
+      <div class="section-head">
+        <div>
+          <h2>小微盘综合拥挤度与走势共振图</h2>
+          <p class="section-sub">红区 ≥80% 为高拥挤或流动性警戒，绿区 ≤35% 为低拥挤冷清窗口；悬停查看逐日四维及流动性冲击明细。</p>
+        </div>
+        <div class="legend-inline" id="main-chart-legend"></div>
+      </div>
+      <div class="chart-wrap" id="main-chart-wrap">
+        <svg id="main-chart-svg" class="chart-svg" role="img" aria-label="小微盘拥挤度趋势图"></svg>
+        <div class="chart-tooltip hidden" id="main-tooltip"></div>
+      </div>
+    </section>
+
+    <!-- Sub-Dimension Deep Dive Chart -->
+    <section class="card chart-card">
+      <div class="section-head">
+        <div>
+          <h2>流动性与容量深度透视</h2>
+          <p class="section-sub" id="sub-chart-desc">同屏拆解成交占比、流动性冲击成本与大小盘剪刀差，区分“健康高赔率”与“缩量高脆弱”。</p>
+        </div>
+        <div class="seg-group" id="sub-tab-toggle">
+          <button class="seg-btn active" data-tab="dims">四维分位同屏</button>
+          <button class="seg-btn" data-tab="tiers">全A市值分层占比</button>
+          <button class="seg-btn" data-tab="liquidity">流动性冲击与全A水位</button>
+          <button class="seg-btn" data-tab="spread">大小盘剪刀差与两融</button>
+        </div>
+      </div>
+      <div class="chart-wrap" id="sub-chart-wrap">
+        <svg id="sub-chart-svg" class="chart-svg" role="img" aria-label="小微盘细分指标趋势图"></svg>
+        <div class="chart-tooltip hidden" id="sub-tooltip"></div>
+      </div>
+    </section>
+
+    <!-- Lower Split: Size Tiers Table + Liquidity Thermometer & Recent Daily -->
+    <section class="split-grid">
+      <article class="card">
+        <div class="section-head">
+          <div>
+            <h2>全 A 市值分层成交结构拆解</h2>
+            <p class="section-sub">利用中证全指（000985）与上层指数的嵌套差值，实时还原尾部微盘池的资金吸纳比例</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>市值分层</th>
+                <th>样本范围</th>
+                <th class="num">当日成交额</th>
+                <th class="num">占全A比</th>
+                <th class="num">20日均值比</th>
+                <th class="num">20日分位</th>
+                <th class="num">5日变动</th>
+                <th>状态</th>
+              </tr>
+            </thead>
+            <tbody id="tier-tbody"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <div class="side-stack">
+        <article class="card" id="liquidity-card"></article>
+        <article class="card" id="recent-index-card"></article>
+      </div>
+    </section>
+
+    <!-- Methodology Footer -->
+    <footer class="card footer-card">
+      <h3>指标口径与微盘流动性风控逻辑</h3>
+      <div class="method-grid">
+        <div>
+          <strong>1. 交易与尾部微盘拥挤（35%）</strong>
+          <p><code>尾部微盘池 = 中证全指 − 中证800 − 中证1000 − 中证2000</code>（全A第3801名之外的微盘股），与中证2000（<code>932000</code>）占全A成交额比例的 20 日均值分位等权合成。</p>
+        </div>
+        <div>
+          <strong>2. 流动性脆弱度（25%）</strong>
+          <p>由 20 日滚动相对 Amihud 冲击成本（<code>中证2000冲击 ÷ 全A冲击</code>，45%）、全A缩量脆弱度（<code>100 − 全A成交额分位</code>，35%）与下跌单边 Amihud 砸盘成本（20%）合成，防止缩量阴跌前被误判为安全。</p>
+        </div>
+        <div>
+          <strong>3. 大小盘剪刀差（25%）</strong>
+          <p>微盘缺乏股息与 PE 硬锚，改用 <code>中证2000 ÷ 沪深300</code> 60 日均线乖离率分位（65%）与 <code>中证2000 ÷ 中证1000</code> 60 日乖离分位（35%）衡量小微盘相对大中盘的拉偏程度。</p>
+        </div>
+        <div>
+          <strong>4. 杠杆情绪与波动加速（15%）</strong>
+          <p>结合全市场融资买入额占全A成交额比例 20 日分位（50%）与 <code>20日波动率 ÷ 120日波动率</code> 分位（50%），捕捉微盘高杠杆博弈与放量剧震拐点。数据仅供研究参考，不构成投资建议。</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="dashboard_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

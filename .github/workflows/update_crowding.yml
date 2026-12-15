@@ -66,6 +66,30 @@ jobs:
             python scripts/fetch_and_build.py
           fi
 
+      - name: Fetch SHS dividend (931157/007751) crowding
+        id: fetch_shs
+        continue-on-error: true
+        env:
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+        run: |
+          if [ "${{ inputs.rebuild_only }}" = "true" ]; then
+            python scripts/fetch_shs_dividend.py --rebuild-only
+          else
+            python scripts/fetch_shs_dividend.py
+          fi
+
+      - name: Fetch Micro-Cap crowding and liquidity
+        id: fetch_microcap
+        continue-on-error: true
+        env:
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+        run: |
+          if [ "${{ inputs.rebuild_only }}" = "true" ]; then
+            python scripts/fetch_microcap.py --rebuild-only
+          else
+            python scripts/fetch_microcap.py
+          fi
+
       - name: Commit and push updated data and dashboard
         run: |
           if [ -z "$(git status --porcelain data/ docs/)" ]; then

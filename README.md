@@ -18,20 +18,39 @@
 ```text
 etf-sector-crowding/
 ├── .github/workflows/update_crowding.yml  # GitHub Actions 工作流（支持 cron-job.org 与手动触发）
-├── config/sectors.json                    # 32 个新浪板块 ID 与代表 ETF 映射（可自由增删）
+├── config/
+│   ├── sectors.json                       # 32 个新浪板块 ID 与代表 ETF 映射（可自由增删）
+│   ├── shs_dividend.json                  # 007751 / 931157 沪港深红利低波四维拥挤度配置
+│   └── microcap.json                      # 小微盘拥挤度与流动性监控公开配置
 ├── scripts/
-│   ├── fetch_and_build.py                 # 自动回填/增量抓取、分位数计算与静态数据构建
+│   ├── fetch_and_build.py                 # 行业板块自动回填/增量抓取、分位数计算与静态数据构建
+│   ├── fetch_shs_dividend.py              # 007751 / 931157 专属四维拥挤度抓取与静态数据构建
+│   ├── fetch_microcap.py                  # 小微盘拥挤度与流动性抓取与静态数据构建
 │   └── run_local.ps1                      # Windows 本地运行与一键推送脚本
 ├── data/
 │   ├── history/<code>.csv                 # 各板块逐日资金流永久归档（按日期去重合并）
 │   ├── latest_summary.csv                 # 最新一日汇总排行（UTF-8 BOM，Excel 可直接打开）
-│   └── fetch_meta.json                    # 最近一次同步状态与样本统计
+│   ├── fetch_meta.json                    # 最近一次同步状态与样本统计
+│   ├── shs_dividend/                      # 007751 / 931157 原始缓存与每日四维序列 CSV
+│   └── microcap/                          # 小微盘原始缓存、市值分层与每日四维序列 CSV
 └── docs/                                  # GitHub Pages 发布目录（零外部 CDN 依赖）
-    ├── index.html
+    ├── index.html                         # 主站：32 个行业 ETF 板块拥挤度
     ├── styles.css
     ├── app.js
     ├── dashboard_data.json
-    └── dashboard_data.js
+    ├── dashboard_data.js
+    ├── shs-dividend/                      # 子页面：007751 / 931157 沪港深红利成长低波拥挤度
+    │   ├── index.html                     # 部署后路径：/etf-sector-crowding/shs-dividend/
+    │   ├── styles.css
+    │   ├── app.js
+    │   ├── dashboard_data.json
+    │   └── dashboard_data.js
+    └── microcap/                          # 子页面：小微盘拥挤度与流动性监控
+        ├── index.html                     # 部署后路径：/etf-sector-crowding/microcap/
+        ├── styles.css
+        ├── app.js
+        ├── dashboard_data.json
+        └── dashboard_data.js
 ```
 
 ---
@@ -125,8 +144,24 @@ powershell -ExecutionPolicy Bypass -File scripts/run_local.ps1 -FullBackfill
 # 只补抓指定板块
 powershell -ExecutionPolicy Bypass -File scripts/run_local.ps1 -Only "new_dzqj,hangye_ZJ66"
 
-# 仅根据已有 CSV 重建看板（不联网）
+# 仅根据已有 CSV / 缓存重建主看板与红利低波子看板（不联网）
 powershell -ExecutionPolicy Bypass -File scripts/run_local.ps1 -RebuildOnly
+
+# 只更新行业板块、跳过 007751/931157 子看板
+powershell -ExecutionPolicy Bypass -File scripts/run_local.ps1 -SkipShsDividend
+
+# 只更新行业板块与红利低波、跳过小微盘子看板
+powershell -ExecutionPolicy Bypass -File scripts/run_local.ps1 -SkipMicrocap
+
+### 本地私有基金叠加（仅本机可见，永不推送至 GitHub）
+如需在本地 `/microcap/` 页面叠加个人持仓基金净值与超额 Alpha，可在本地新建被 `.gitignore` 忽略的 `config/microcap.local.json`：
+```json
+{
+  "fund_code": "XXXXXX",
+  "display_label": "本地私密持仓"
+}
+```
+运行 `scripts/fetch_microcap.py` 后仅会在本地生成 `docs/microcap/private_overlay.js`（同样被 `.gitignore` 忽略），且前端仅在 `file://` 或 `localhost` 环境下读取该文件。
 
 # 本地更新完成后自动 commit & push 到 GitHub
 powershell -ExecutionPolicy Bypass -File scripts/run_local.ps1 -Push

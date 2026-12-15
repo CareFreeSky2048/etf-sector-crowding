@@ -1,0 +1,6242 @@
+[
+  {
+    "date": "2023-09-22",
+    "close": 6054.93,
+    "change_pct": 1.94,
+    "turnover_yi": 1478.01,
+    "cons_num": 1000.0,
+    "pe": 21.89
+  },
+  {
+    "date": "2023-09-25",
+    "close": 6027.39,
+    "change_pct": -0.45,
+    "turnover_yi": 1462.83,
+    "cons_num": 1000.0,
+    "pe": 21.81
+  },
+  {
+    "date": "2023-09-26",
+    "close": 5996.11,
+    "change_pct": -0.52,
+    "turnover_yi": 1270.29,
+    "cons_num": 1000.0,
+    "pe": 21.7
+  },
+  {
+    "date": "2023-09-27",
+    "close": 6034.06,
+    "change_pct": 0.63,
+    "turnover_yi": 1412.79,
+    "cons_num": 1000.0,
+    "pe": 21.84
+  },
+  {
+    "date": "2023-09-28",
+    "close": 6078.94,
+    "change_pct": 0.74,
+    "turnover_yi": 1447.65,
+    "cons_num": 1000.0,
+    "pe": 21.99
+  },
+  {
+    "date": "2023-10-09",
+    "close": 6059.97,
+    "change_pct": -0.31,
+    "turnover_yi": 1513.74,
+    "cons_num": 1000.0,
+    "pe": 21.91
+  },
+  {
+    "date": "2023-10-10",
+    "close": 6043.48,
+    "change_pct": -0.27,
+    "turnover_yi": 1641.83,
+    "cons_num": 1000.0,
+    "pe": 21.8
+  },
+  {
+    "date": "2023-10-11",
+    "close": 6059.4,
+    "change_pct": 0.26,
+    "turnover_yi": 1693.49,
+    "cons_num": 1000.0,
+    "pe": 21.84
+  },
+  {
+    "date": "2023-10-12",
+    "close": 6104.46,
+    "change_pct": 0.74,
+    "turnover_yi": 1716.68,
+    "cons_num": 1000.0,
+    "pe": 21.99
+  },
+  {
+    "date": "2023-10-13",
+    "close": 6081.87,
+    "change_pct": -0.37,
+    "turnover_yi": 1740.75,
+    "cons_num": 1000.0,
+    "pe": 21.89
+  },
+  {
+    "date": "2023-10-16",
+    "close": 6024.36,
+    "change_pct": -0.95,
+    "turnover_yi": 1875.95,
+    "cons_num": 1000.0,
+    "pe": 21.69
+  },
+  {
+    "date": "2023-10-17",
+    "close": 6011.37,
+    "change_pct": -0.22,
+    "turnover_yi": 1585.7,
+    "cons_num": 1000.0,
+    "pe": 21.66
+  },
+  {
+    "date": "2023-10-18",
+    "close": 5908.01,
+    "change_pct": -1.72,
+    "turnover_yi": 1646.66,
+    "cons_num": 1000.0,
+    "pe": 21.27
+  },
+  {
+    "date": "2023-10-19",
+    "close": 5842.89,
+    "change_pct": -1.1,
+    "turnover_yi": 1699.77,
+    "cons_num": 1000.0,
+    "pe": 21.03
+  },
+  {
+    "date": "2023-10-20",
+    "close": 5774.32,
+    "change_pct": -1.17,
+    "turnover_yi": 1520.73,
+    "cons_num": 1000.0,
+    "pe": 20.82
+  },
+  {
+    "date": "2023-10-23",
+    "close": 5638.14,
+    "change_pct": -2.36,
+    "turnover_yi": 1564.62,
+    "cons_num": 1000.0,
+    "pe": 20.33
+  },
+  {
+    "date": "2023-10-24",
+    "close": 5719.32,
+    "change_pct": 1.44,
+    "turnover_yi": 1635.99,
+    "cons_num": 1000.0,
+    "pe": 20.64
+  },
+  {
+    "date": "2023-10-25",
+    "close": 5778.9,
+    "change_pct": 1.04,
+    "turnover_yi": 1789.46,
+    "cons_num": 1000.0,
+    "pe": 20.83
+  },
+  {
+    "date": "2023-10-26",
+    "close": 5811.69,
+    "change_pct": 0.57,
+    "turnover_yi": 1771.72,
+    "cons_num": 1000.0,
+    "pe": 20.94
+  },
+  {
+    "date": "2023-10-27",
+    "close": 5916.68,
+    "change_pct": 1.81,
+    "turnover_yi": 2015.32,
+    "cons_num": 1000.0,
+    "pe": 21.35
+  },
+  {
+    "date": "2023-10-30",
+    "close": 6006.56,
+    "change_pct": 1.52,
+    "turnover_yi": 2196.28,
+    "cons_num": 1000.0,
+    "pe": 21.61
+  },
+  {
+    "date": "2023-10-31",
+    "close": 5969.34,
+    "change_pct": -0.62,
+    "turnover_yi": 1960.0,
+    "cons_num": 1000.0,
+    "pe": 21.48
+  },
+  {
+    "date": "2023-11-01",
+    "close": 5958.42,
+    "change_pct": -0.18,
+    "turnover_yi": 1696.29,
+    "cons_num": 1000.0,
+    "pe": 21.46
+  },
+  {
+    "date": "2023-11-02",
+    "close": 5885.25,
+    "change_pct": -1.23,
+    "turnover_yi": 1593.52,
+    "cons_num": 1000.0,
+    "pe": 21.2
+  },
+  {
+    "date": "2023-11-03",
+    "close": 5973.17,
+    "change_pct": 1.49,
+    "turnover_yi": 1725.71,
+    "cons_num": 1000.0,
+    "pe": 21.5
+  },
+  {
+    "date": "2023-11-06",
+    "close": 6096.57,
+    "change_pct": 2.07,
+    "turnover_yi": 2155.41,
+    "cons_num": 1000.0,
+    "pe": 21.92
+  },
+  {
+    "date": "2023-11-07",
+    "close": 6116.76,
+    "change_pct": 0.33,
+    "turnover_yi": 2066.05,
+    "cons_num": 1000.0,
+    "pe": 21.96
+  },
+  {
+    "date": "2023-11-08",
+    "close": 6138.94,
+    "change_pct": 0.36,
+    "turnover_yi": 2243.19,
+    "cons_num": 1000.0,
+    "pe": 22.04
+  },
+  {
+    "date": "2023-11-09",
+    "close": 6100.69,
+    "change_pct": -0.62,
+    "turnover_yi": 1978.56,
+    "cons_num": 1000.0,
+    "pe": 21.92
+  },
+  {
+    "date": "2023-11-10",
+    "close": 6088.56,
+    "change_pct": -0.2,
+    "turnover_yi": 1696.45,
+    "cons_num": 1000.0,
+    "pe": 21.88
+  },
+  {
+    "date": "2023-11-13",
+    "close": 6144.63,
+    "change_pct": 0.92,
+    "turnover_yi": 1859.37,
+    "cons_num": 1000.0,
+    "pe": 22.07
+  },
+  {
+    "date": "2023-11-14",
+    "close": 6181.98,
+    "change_pct": 0.61,
+    "turnover_yi": 1957.7,
+    "cons_num": 1000.0,
+    "pe": 22.18
+  },
+  {
+    "date": "2023-11-15",
+    "close": 6207.27,
+    "change_pct": 0.41,
+    "turnover_yi": 2144.64,
+    "cons_num": 1000.0,
+    "pe": 22.3
+  },
+  {
+    "date": "2023-11-16",
+    "close": 6145.15,
+    "change_pct": -1.0,
+    "turnover_yi": 1805.48,
+    "cons_num": 1000.0,
+    "pe": 22.08
+  },
+  {
+    "date": "2023-11-17",
+    "close": 6199.23,
+    "change_pct": 0.88,
+    "turnover_yi": 1788.12,
+    "cons_num": 1000.0,
+    "pe": 22.27
+  },
+  {
+    "date": "2023-11-20",
+    "close": 6253.28,
+    "change_pct": 0.87,
+    "turnover_yi": 2002.99,
+    "cons_num": 1000.0,
+    "pe": 22.45
+  },
+  {
+    "date": "2023-11-21",
+    "close": 6212.13,
+    "change_pct": -0.66,
+    "turnover_yi": 2112.57,
+    "cons_num": 1000.0,
+    "pe": 22.32
+  },
+  {
+    "date": "2023-11-22",
+    "close": 6132.97,
+    "change_pct": -1.27,
+    "turnover_yi": 1917.94,
+    "cons_num": 1000.0,
+    "pe": 22.04
+  },
+  {
+    "date": "2023-11-23",
+    "close": 6197.53,
+    "change_pct": 1.05,
+    "turnover_yi": 1699.83,
+    "cons_num": 1000.0,
+    "pe": 22.28
+  },
+  {
+    "date": "2023-11-24",
+    "close": 6115.41,
+    "change_pct": -1.33,
+    "turnover_yi": 1661.55,
+    "cons_num": 1000.0,
+    "pe": 22.02
+  },
+  {
+    "date": "2023-11-27",
+    "close": 6111.36,
+    "change_pct": -0.07,
+    "turnover_yi": 1698.12,
+    "cons_num": 1000.0,
+    "pe": 22.02
+  },
+  {
+    "date": "2023-11-28",
+    "close": 6143.3,
+    "change_pct": 0.52,
+    "turnover_yi": 1472.77,
+    "cons_num": 1000.0,
+    "pe": 22.14
+  },
+  {
+    "date": "2023-11-29",
+    "close": 6113.37,
+    "change_pct": -0.49,
+    "turnover_yi": 1503.66,
+    "cons_num": 1000.0,
+    "pe": 22.05
+  },
+  {
+    "date": "2023-11-30",
+    "close": 6080.55,
+    "change_pct": -0.54,
+    "turnover_yi": 1486.7,
+    "cons_num": 1000.0,
+    "pe": 21.95
+  },
+  {
+    "date": "2023-12-01",
+    "close": 6130.05,
+    "change_pct": 0.81,
+    "turnover_yi": 1663.37,
+    "cons_num": 1000.0,
+    "pe": 22.08
+  },
+  {
+    "date": "2023-12-04",
+    "close": 6114.39,
+    "change_pct": -0.26,
+    "turnover_yi": 1770.73,
+    "cons_num": 1000.0,
+    "pe": 22.03
+  },
+  {
+    "date": "2023-12-05",
+    "close": 5992.6,
+    "change_pct": -1.99,
+    "turnover_yi": 1625.12,
+    "cons_num": 1000.0,
+    "pe": 21.62
+  },
+  {
+    "date": "2023-12-06",
+    "close": 6023.8,
+    "change_pct": 0.52,
+    "turnover_yi": 1538.28,
+    "cons_num": 1000.0,
+    "pe": 21.68
+  },
+  {
+    "date": "2023-12-07",
+    "close": 6020.83,
+    "change_pct": -0.05,
+    "turnover_yi": 1669.07,
+    "cons_num": 1000.0,
+    "pe": 21.64
+  },
+  {
+    "date": "2023-12-08",
+    "close": 6003.14,
+    "change_pct": -0.29,
+    "turnover_yi": 1941.32,
+    "cons_num": 1000.0,
+    "pe": 21.56
+  },
+  {
+    "date": "2023-12-11",
+    "close": 6075.08,
+    "change_pct": 1.2,
+    "turnover_yi": 1812.17,
+    "cons_num": 1000.0,
+    "pe": 21.67
+  },
+  {
+    "date": "2023-12-12",
+    "close": 6078.99,
+    "change_pct": 0.06,
+    "turnover_yi": 1527.93,
+    "cons_num": 1000.0,
+    "pe": 21.69
+  },
+  {
+    "date": "2023-12-13",
+    "close": 6019.55,
+    "change_pct": -0.98,
+    "turnover_yi": 1437.48,
+    "cons_num": 1000.0,
+    "pe": 21.5
+  },
+  {
+    "date": "2023-12-14",
+    "close": 5991.86,
+    "change_pct": -0.46,
+    "turnover_yi": 1387.56,
+    "cons_num": 1000.0,
+    "pe": 21.43
+  },
+  {
+    "date": "2023-12-15",
+    "close": 5951.6,
+    "change_pct": -0.67,
+    "turnover_yi": 1383.27,
+    "cons_num": 1000.0,
+    "pe": 21.25
+  },
+  {
+    "date": "2023-12-18",
+    "close": 5857.01,
+    "change_pct": -1.59,
+    "turnover_yi": 1309.66,
+    "cons_num": 1000.0,
+    "pe": 20.95
+  },
+  {
+    "date": "2023-12-19",
+    "close": 5863.54,
+    "change_pct": 0.11,
+    "turnover_yi": 1162.56,
+    "cons_num": 1000.0,
+    "pe": 20.95
+  },
+  {
+    "date": "2023-12-20",
+    "close": 5761.31,
+    "change_pct": -1.74,
+    "turnover_yi": 1206.02,
+    "cons_num": 1000.0,
+    "pe": 20.62
+  },
+  {
+    "date": "2023-12-21",
+    "close": 5798.91,
+    "change_pct": 0.65,
+    "turnover_yi": 1340.48,
+    "cons_num": 1000.0,
+    "pe": 20.73
+  },
+  {
+    "date": "2023-12-22",
+    "close": 5733.91,
+    "change_pct": -1.12,
+    "turnover_yi": 1477.45,
+    "cons_num": 1000.0,
+    "pe": 20.55
+  },
+  {
+    "date": "2023-12-25",
+    "close": 5735.73,
+    "change_pct": 0.03,
+    "turnover_yi": 1163.69,
+    "cons_num": 1000.0,
+    "pe": 20.57
+  },
+  {
+    "date": "2023-12-26",
+    "close": 5651.59,
+    "change_pct": -1.47,
+    "turnover_yi": 1122.51,
+    "cons_num": 1000.0,
+    "pe": 20.29
+  },
+  {
+    "date": "2023-12-27",
+    "close": 5696.16,
+    "change_pct": 0.79,
+    "turnover_yi": 1152.91,
+    "cons_num": 1000.0,
+    "pe": 20.44
+  },
+  {
+    "date": "2023-12-28",
+    "close": 5805.53,
+    "change_pct": 1.92,
+    "turnover_yi": 1558.33,
+    "cons_num": 1000.0,
+    "pe": 20.81
+  },
+  {
+    "date": "2023-12-29",
+    "close": 5887.24,
+    "change_pct": 1.41,
+    "turnover_yi": 1528.76,
+    "cons_num": 1000.0,
+    "pe": 21.1
+  },
+  {
+    "date": "2024-01-02",
+    "close": 5854.75,
+    "change_pct": -0.55,
+    "turnover_yi": 1413.52,
+    "cons_num": 1000.0,
+    "pe": 21.01
+  },
+  {
+    "date": "2024-01-03",
+    "close": 5824.04,
+    "change_pct": -0.52,
+    "turnover_yi": 1311.79,
+    "cons_num": 1000.0,
+    "pe": 20.91
+  },
+  {
+    "date": "2024-01-04",
+    "close": 5783.02,
+    "change_pct": -0.7,
+    "turnover_yi": 1126.43,
+    "cons_num": 1000.0,
+    "pe": 20.78
+  },
+  {
+    "date": "2024-01-05",
+    "close": 5675.81,
+    "change_pct": -1.85,
+    "turnover_yi": 1266.83,
+    "cons_num": 1000.0,
+    "pe": 20.42
+  },
+  {
+    "date": "2024-01-08",
+    "close": 5543.57,
+    "change_pct": -2.33,
+    "turnover_yi": 1126.34,
+    "cons_num": 1000.0,
+    "pe": 19.95
+  },
+  {
+    "date": "2024-01-09",
+    "close": 5553.3,
+    "change_pct": 0.18,
+    "turnover_yi": 1146.78,
+    "cons_num": 1000.0,
+    "pe": 19.98
+  },
+  {
+    "date": "2024-01-10",
+    "close": 5512.07,
+    "change_pct": -0.74,
+    "turnover_yi": 1081.58,
+    "cons_num": 1000.0,
+    "pe": 19.85
+  },
+  {
+    "date": "2024-01-11",
+    "close": 5611.11,
+    "change_pct": 1.8,
+    "turnover_yi": 1236.35,
+    "cons_num": 1000.0,
+    "pe": 20.17
+  },
+  {
+    "date": "2024-01-12",
+    "close": 5574.49,
+    "change_pct": -0.65,
+    "turnover_yi": 1182.9,
+    "cons_num": 1000.0,
+    "pe": 20.07
+  },
+  {
+    "date": "2024-01-15",
+    "close": 5559.38,
+    "change_pct": -0.27,
+    "turnover_yi": 1074.28,
+    "cons_num": 1000.0,
+    "pe": 20.02
+  },
+  {
+    "date": "2024-01-16",
+    "close": 5539.47,
+    "change_pct": -0.36,
+    "turnover_yi": 1136.7,
+    "cons_num": 1000.0,
+    "pe": 19.96
+  },
+  {
+    "date": "2024-01-17",
+    "close": 5389.12,
+    "change_pct": -2.71,
+    "turnover_yi": 1041.39,
+    "cons_num": 1000.0,
+    "pe": 19.44
+  },
+  {
+    "date": "2024-01-18",
+    "close": 5373.42,
+    "change_pct": -0.29,
+    "turnover_yi": 1429.66,
+    "cons_num": 1000.0,
+    "pe": 19.36
+  },
+  {
+    "date": "2024-01-19",
+    "close": 5306.99,
+    "change_pct": -1.24,
+    "turnover_yi": 1091.75,
+    "cons_num": 1000.0,
+    "pe": 19.13
+  },
+  {
+    "date": "2024-01-22",
+    "close": 5000.83,
+    "change_pct": -5.77,
+    "turnover_yi": 1396.01,
+    "cons_num": 1000.0,
+    "pe": 18.05
+  },
+  {
+    "date": "2024-01-23",
+    "close": 5079.63,
+    "change_pct": 1.58,
+    "turnover_yi": 1241.63,
+    "cons_num": 1000.0,
+    "pe": 18.33
+  },
+  {
+    "date": "2024-01-24",
+    "close": 5143.41,
+    "change_pct": 1.26,
+    "turnover_yi": 1352.22,
+    "cons_num": 1000.0,
+    "pe": 18.57
+  },
+  {
+    "date": "2024-01-25",
+    "close": 5316.2,
+    "change_pct": 3.36,
+    "turnover_yi": 1583.19,
+    "cons_num": 1000.0,
+    "pe": 19.2
+  },
+  {
+    "date": "2024-01-26",
+    "close": 5269.76,
+    "change_pct": -0.87,
+    "turnover_yi": 1500.31,
+    "cons_num": 1000.0,
+    "pe": 19.05
+  },
+  {
+    "date": "2024-01-29",
+    "close": 5131.25,
+    "change_pct": -2.63,
+    "turnover_yi": 1412.95,
+    "cons_num": 1000.0,
+    "pe": 18.58
+  },
+  {
+    "date": "2024-01-30",
+    "close": 4984.66,
+    "change_pct": -2.86,
+    "turnover_yi": 1175.87,
+    "cons_num": 1000.0,
+    "pe": 18.05
+  },
+  {
+    "date": "2024-01-31",
+    "close": 4785.03,
+    "change_pct": -4.0,
+    "turnover_yi": 1393.0,
+    "cons_num": 1000.0,
+    "pe": 17.39
+  },
+  {
+    "date": "2024-02-01",
+    "close": 4750.44,
+    "change_pct": -0.72,
+    "turnover_yi": 1291.0,
+    "cons_num": 1000.0,
+    "pe": 17.28
+  },
+  {
+    "date": "2024-02-02",
+    "close": 4574.67,
+    "change_pct": -3.7,
+    "turnover_yi": 1500.01,
+    "cons_num": 1000.0,
+    "pe": 16.65
+  },
+  {
+    "date": "2024-02-05",
+    "close": 4293.07,
+    "change_pct": -6.16,
+    "turnover_yi": 1662.07,
+    "cons_num": 1000.0,
+    "pe": 15.72
+  },
+  {
+    "date": "2024-02-06",
+    "close": 4592.44,
+    "change_pct": 6.97,
+    "turnover_yi": 1693.31,
+    "cons_num": 1000.0,
+    "pe": 16.81
+  },
+  {
+    "date": "2024-02-07",
+    "close": 4797.85,
+    "change_pct": 4.47,
+    "turnover_yi": 1887.13,
+    "cons_num": 1000.0,
+    "pe": 17.54
+  },
+  {
+    "date": "2024-02-08",
+    "close": 4993.1,
+    "change_pct": 4.07,
+    "turnover_yi": 1922.62,
+    "cons_num": 1000.0,
+    "pe": 18.19
+  },
+  {
+    "date": "2024-02-19",
+    "close": 5029.59,
+    "change_pct": 0.73,
+    "turnover_yi": 1858.85,
+    "cons_num": 1000.0,
+    "pe": 18.3
+  },
+  {
+    "date": "2024-02-20",
+    "close": 5046.01,
+    "change_pct": 0.33,
+    "turnover_yi": 1510.79,
+    "cons_num": 1000.0,
+    "pe": 18.36
+  },
+  {
+    "date": "2024-02-21",
+    "close": 5073.48,
+    "change_pct": 0.54,
+    "turnover_yi": 1780.53,
+    "cons_num": 1000.0,
+    "pe": 18.47
+  },
+  {
+    "date": "2024-02-22",
+    "close": 5151.53,
+    "change_pct": 1.54,
+    "turnover_yi": 1468.39,
+    "cons_num": 1000.0,
+    "pe": 18.72
+  },
+  {
+    "date": "2024-02-23",
+    "close": 5225.67,
+    "change_pct": 1.44,
+    "turnover_yi": 1675.41,
+    "cons_num": 1000.0,
+    "pe": 18.95
+  },
+  {
+    "date": "2024-02-26",
+    "close": 5255.4,
+    "change_pct": 0.57,
+    "turnover_yi": 1802.23,
+    "cons_num": 1000.0,
+    "pe": 19.05
+  },
+  {
+    "date": "2024-02-27",
+    "close": 5394.03,
+    "change_pct": 2.64,
+    "turnover_yi": 1834.76,
+    "cons_num": 1000.0,
+    "pe": 19.52
+  },
+  {
+    "date": "2024-02-28",
+    "close": 5152.05,
+    "change_pct": -4.49,
+    "turnover_yi": 2518.6,
+    "cons_num": 1000.0,
+    "pe": 18.7
+  },
+  {
+    "date": "2024-02-29",
+    "close": 5344.61,
+    "change_pct": 3.74,
+    "turnover_yi": 1852.2,
+    "cons_num": 1000.0,
+    "pe": 19.36
+  },
+  {
+    "date": "2024-03-01",
+    "close": 5401.94,
+    "change_pct": 1.07,
+    "turnover_yi": 1963.39,
+    "cons_num": 1000.0,
+    "pe": 19.54
+  },
+  {
+    "date": "2024-03-04",
+    "close": 5428.34,
+    "change_pct": 0.49,
+    "turnover_yi": 1997.65,
+    "cons_num": 1000.0,
+    "pe": 19.65
+  },
+  {
+    "date": "2024-03-05",
+    "close": 5375.13,
+    "change_pct": -0.98,
+    "turnover_yi": 1964.28,
+    "cons_num": 1000.0,
+    "pe": 19.46
+  },
+  {
+    "date": "2024-03-06",
+    "close": 5381.46,
+    "change_pct": 0.12,
+    "turnover_yi": 1649.79,
+    "cons_num": 1000.0,
+    "pe": 19.49
+  },
+  {
+    "date": "2024-03-07",
+    "close": 5303.28,
+    "change_pct": -1.45,
+    "turnover_yi": 1675.25,
+    "cons_num": 1000.0,
+    "pe": 19.25
+  },
+  {
+    "date": "2024-03-08",
+    "close": 5370.37,
+    "change_pct": 1.27,
+    "turnover_yi": 1475.32,
+    "cons_num": 1000.0,
+    "pe": 19.48
+  },
+  {
+    "date": "2024-03-11",
+    "close": 5466.65,
+    "change_pct": 1.79,
+    "turnover_yi": 1751.53,
+    "cons_num": 1000.0,
+    "pe": 19.8
+  },
+  {
+    "date": "2024-03-12",
+    "close": 5496.36,
+    "change_pct": 0.54,
+    "turnover_yi": 1989.09,
+    "cons_num": 1000.0,
+    "pe": 19.87
+  },
+  {
+    "date": "2024-03-13",
+    "close": 5521.78,
+    "change_pct": 0.46,
+    "turnover_yi": 2003.55,
+    "cons_num": 1000.0,
+    "pe": 19.95
+  },
+  {
+    "date": "2024-03-14",
+    "close": 5486.65,
+    "change_pct": -0.64,
+    "turnover_yi": 1844.1,
+    "cons_num": 1000.0,
+    "pe": 19.84
+  },
+  {
+    "date": "2024-03-15",
+    "close": 5555.64,
+    "change_pct": 1.26,
+    "turnover_yi": 1715.73,
+    "cons_num": 1000.0,
+    "pe": 20.08
+  },
+  {
+    "date": "2024-03-18",
+    "close": 5648.01,
+    "change_pct": 1.66,
+    "turnover_yi": 2120.7,
+    "cons_num": 1000.0,
+    "pe": 20.39
+  },
+  {
+    "date": "2024-03-19",
+    "close": 5607.48,
+    "change_pct": -0.72,
+    "turnover_yi": 2023.58,
+    "cons_num": 1000.0,
+    "pe": 20.24
+  },
+  {
+    "date": "2024-03-20",
+    "close": 5659.15,
+    "change_pct": 0.92,
+    "turnover_yi": 1998.62,
+    "cons_num": 1000.0,
+    "pe": 20.41
+  },
+  {
+    "date": "2024-03-21",
+    "close": 5658.28,
+    "change_pct": -0.02,
+    "turnover_yi": 2156.21,
+    "cons_num": 1000.0,
+    "pe": 20.39
+  },
+  {
+    "date": "2024-03-22",
+    "close": 5595.88,
+    "change_pct": -1.1,
+    "turnover_yi": 2265.06,
+    "cons_num": 1000.0,
+    "pe": 20.16
+  },
+  {
+    "date": "2024-03-25",
+    "close": 5466.06,
+    "change_pct": -2.32,
+    "turnover_yi": 2246.13,
+    "cons_num": 1000.0,
+    "pe": 19.74
+  },
+  {
+    "date": "2024-03-26",
+    "close": 5447.75,
+    "change_pct": -0.34,
+    "turnover_yi": 1972.61,
+    "cons_num": 1000.0,
+    "pe": 19.69
+  },
+  {
+    "date": "2024-03-27",
+    "close": 5266.23,
+    "change_pct": -3.33,
+    "turnover_yi": 1839.79,
+    "cons_num": 1000.0,
+    "pe": 19.09
+  },
+  {
+    "date": "2024-03-28",
+    "close": 5382.24,
+    "change_pct": 2.2,
+    "turnover_yi": 1875.97,
+    "cons_num": 1000.0,
+    "pe": 19.47
+  },
+  {
+    "date": "2024-03-29",
+    "close": 5441.26,
+    "change_pct": 1.1,
+    "turnover_yi": 1773.37,
+    "cons_num": 1000.0,
+    "pe": 19.7
+  },
+  {
+    "date": "2024-04-01",
+    "close": 5559.06,
+    "change_pct": 2.16,
+    "turnover_yi": 2024.13,
+    "cons_num": 1000.0,
+    "pe": 20.11
+  },
+  {
+    "date": "2024-04-02",
+    "close": 5531.05,
+    "change_pct": -0.5,
+    "turnover_yi": 2018.31,
+    "cons_num": 1000.0,
+    "pe": 20.04
+  },
+  {
+    "date": "2024-04-03",
+    "close": 5500.93,
+    "change_pct": -0.54,
+    "turnover_yi": 1917.3,
+    "cons_num": 1000.0,
+    "pe": 19.96
+  },
+  {
+    "date": "2024-04-08",
+    "close": 5399.91,
+    "change_pct": -1.84,
+    "turnover_yi": 1867.31,
+    "cons_num": 1000.0,
+    "pe": 19.62
+  },
+  {
+    "date": "2024-04-09",
+    "close": 5468.91,
+    "change_pct": 1.28,
+    "turnover_yi": 1602.93,
+    "cons_num": 1000.0,
+    "pe": 19.86
+  },
+  {
+    "date": "2024-04-10",
+    "close": 5367.05,
+    "change_pct": -1.86,
+    "turnover_yi": 1644.78,
+    "cons_num": 1000.0,
+    "pe": 19.52
+  },
+  {
+    "date": "2024-04-11",
+    "close": 5379.92,
+    "change_pct": 0.24,
+    "turnover_yi": 1627.48,
+    "cons_num": 1000.0,
+    "pe": 19.6
+  },
+  {
+    "date": "2024-04-12",
+    "close": 5338.77,
+    "change_pct": -0.76,
+    "turnover_yi": 1553.86,
+    "cons_num": 1000.0,
+    "pe": 19.48
+  },
+  {
+    "date": "2024-04-15",
+    "close": 5287.51,
+    "change_pct": -0.96,
+    "turnover_yi": 1883.83,
+    "cons_num": 1000.0,
+    "pe": 19.37
+  },
+  {
+    "date": "2024-04-16",
+    "close": 5066.66,
+    "change_pct": -4.18,
+    "turnover_yi": 1881.23,
+    "cons_num": 1000.0,
+    "pe": 18.64
+  },
+  {
+    "date": "2024-04-17",
+    "close": 5287.46,
+    "change_pct": 4.36,
+    "turnover_yi": 1812.06,
+    "cons_num": 1000.0,
+    "pe": 19.41
+  },
+  {
+    "date": "2024-04-18",
+    "close": 5286.72,
+    "change_pct": -0.01,
+    "turnover_yi": 1876.26,
+    "cons_num": 1000.0,
+    "pe": 19.41
+  },
+  {
+    "date": "2024-04-19",
+    "close": 5264.39,
+    "change_pct": -0.42,
+    "turnover_yi": 1765.33,
+    "cons_num": 1000.0,
+    "pe": 19.34
+  },
+  {
+    "date": "2024-04-22",
+    "close": 5246.08,
+    "change_pct": -0.35,
+    "turnover_yi": 1659.7,
+    "cons_num": 1000.0,
+    "pe": 19.27
+  },
+  {
+    "date": "2024-04-23",
+    "close": 5218.43,
+    "change_pct": -0.53,
+    "turnover_yi": 1549.49,
+    "cons_num": 1000.0,
+    "pe": 19.13
+  },
+  {
+    "date": "2024-04-24",
+    "close": 5305.61,
+    "change_pct": 1.67,
+    "turnover_yi": 1659.41,
+    "cons_num": 1000.0,
+    "pe": 19.41
+  },
+  {
+    "date": "2024-04-25",
+    "close": 5313.99,
+    "change_pct": 0.16,
+    "turnover_yi": 1640.9,
+    "cons_num": 1000.0,
+    "pe": 19.43
+  },
+  {
+    "date": "2024-04-26",
+    "close": 5415.94,
+    "change_pct": 1.92,
+    "turnover_yi": 2195.84,
+    "cons_num": 1000.0,
+    "pe": 19.74
+  },
+  {
+    "date": "2024-04-29",
+    "close": 5545.23,
+    "change_pct": 2.39,
+    "turnover_yi": 2474.12,
+    "cons_num": 1000.0,
+    "pe": 20.14
+  },
+  {
+    "date": "2024-04-30",
+    "close": 5497.43,
+    "change_pct": -0.86,
+    "turnover_yi": 2058.51,
+    "cons_num": 1000.0,
+    "pe": 19.99
+  },
+  {
+    "date": "2024-05-06",
+    "close": 5606.84,
+    "change_pct": 1.99,
+    "turnover_yi": 2134.62,
+    "cons_num": 1000.0,
+    "pe": 23.96
+  },
+  {
+    "date": "2024-05-07",
+    "close": 5625.34,
+    "change_pct": 0.33,
+    "turnover_yi": 1973.55,
+    "cons_num": 1000.0,
+    "pe": 24.02
+  },
+  {
+    "date": "2024-05-08",
+    "close": 5536.66,
+    "change_pct": -1.58,
+    "turnover_yi": 1861.81,
+    "cons_num": 1000.0,
+    "pe": 23.63
+  },
+  {
+    "date": "2024-05-09",
+    "close": 5626.83,
+    "change_pct": 1.63,
+    "turnover_yi": 1869.69,
+    "cons_num": 1000.0,
+    "pe": 24.01
+  },
+  {
+    "date": "2024-05-10",
+    "close": 5574.23,
+    "change_pct": -0.93,
+    "turnover_yi": 1901.62,
+    "cons_num": 1000.0,
+    "pe": 23.84
+  },
+  {
+    "date": "2024-05-13",
+    "close": 5520.8,
+    "change_pct": -0.96,
+    "turnover_yi": 1831.09,
+    "cons_num": 1000.0,
+    "pe": 23.81
+  },
+  {
+    "date": "2024-05-14",
+    "close": 5551.68,
+    "change_pct": 0.56,
+    "turnover_yi": 1712.73,
+    "cons_num": 1000.0,
+    "pe": 23.94
+  },
+  {
+    "date": "2024-05-15",
+    "close": 5497.23,
+    "change_pct": -0.98,
+    "turnover_yi": 1577.4,
+    "cons_num": 1000.0,
+    "pe": 23.68
+  },
+  {
+    "date": "2024-05-16",
+    "close": 5488.95,
+    "change_pct": -0.15,
+    "turnover_yi": 1637.26,
+    "cons_num": 1000.0,
+    "pe": 23.6
+  },
+  {
+    "date": "2024-05-17",
+    "close": 5563.23,
+    "change_pct": 1.35,
+    "turnover_yi": 1749.24,
+    "cons_num": 1000.0,
+    "pe": 23.82
+  },
+  {
+    "date": "2024-05-20",
+    "close": 5596.78,
+    "change_pct": 0.6,
+    "turnover_yi": 1946.5,
+    "cons_num": 1000.0,
+    "pe": 23.99
+  },
+  {
+    "date": "2024-05-21",
+    "close": 5536.74,
+    "change_pct": -1.07,
+    "turnover_yi": 1643.85,
+    "cons_num": 1000.0,
+    "pe": 23.75
+  },
+  {
+    "date": "2024-05-22",
+    "close": 5539.66,
+    "change_pct": 0.05,
+    "turnover_yi": 1596.18,
+    "cons_num": 1000.0,
+    "pe": 23.7
+  },
+  {
+    "date": "2024-05-23",
+    "close": 5412.82,
+    "change_pct": -2.29,
+    "turnover_yi": 1650.79,
+    "cons_num": 1000.0,
+    "pe": 23.17
+  },
+  {
+    "date": "2024-05-24",
+    "close": 5350.11,
+    "change_pct": -1.16,
+    "turnover_yi": 1445.9,
+    "cons_num": 1000.0,
+    "pe": 22.93
+  },
+  {
+    "date": "2024-05-27",
+    "close": 5404.62,
+    "change_pct": 1.02,
+    "turnover_yi": 1450.62,
+    "cons_num": 1000.0,
+    "pe": 23.18
+  },
+  {
+    "date": "2024-05-28",
+    "close": 5348.03,
+    "change_pct": -1.05,
+    "turnover_yi": 1422.42,
+    "cons_num": 1000.0,
+    "pe": 22.94
+  },
+  {
+    "date": "2024-05-29",
+    "close": 5351.25,
+    "change_pct": 0.06,
+    "turnover_yi": 1315.51,
+    "cons_num": 1000.0,
+    "pe": 22.97
+  },
+  {
+    "date": "2024-05-30",
+    "close": 5334.3,
+    "change_pct": -0.32,
+    "turnover_yi": 1335.6,
+    "cons_num": 1000.0,
+    "pe": 22.88
+  },
+  {
+    "date": "2024-05-31",
+    "close": 5355.21,
+    "change_pct": 0.39,
+    "turnover_yi": 1337.2,
+    "cons_num": 1000.0,
+    "pe": 22.91
+  },
+  {
+    "date": "2024-06-03",
+    "close": 5284.62,
+    "change_pct": -1.32,
+    "turnover_yi": 1568.48,
+    "cons_num": 1000.0,
+    "pe": 22.64
+  },
+  {
+    "date": "2024-06-04",
+    "close": 5313.71,
+    "change_pct": 0.55,
+    "turnover_yi": 1381.33,
+    "cons_num": 1000.0,
+    "pe": 22.82
+  },
+  {
+    "date": "2024-06-05",
+    "close": 5244.09,
+    "change_pct": -1.31,
+    "turnover_yi": 1290.81,
+    "cons_num": 1000.0,
+    "pe": 22.48
+  },
+  {
+    "date": "2024-06-06",
+    "close": 5130.87,
+    "change_pct": -2.16,
+    "turnover_yi": 1591.89,
+    "cons_num": 1000.0,
+    "pe": 22.07
+  },
+  {
+    "date": "2024-06-07",
+    "close": 5153.59,
+    "change_pct": 0.44,
+    "turnover_yi": 1271.52,
+    "cons_num": 1000.0,
+    "pe": 22.13
+  },
+  {
+    "date": "2024-06-11",
+    "close": 5198.92,
+    "change_pct": 0.88,
+    "turnover_yi": 1309.22,
+    "cons_num": 1000.0,
+    "pe": 22.25
+  },
+  {
+    "date": "2024-06-12",
+    "close": 5216.46,
+    "change_pct": 0.34,
+    "turnover_yi": 1252.94,
+    "cons_num": 1000.0,
+    "pe": 22.31
+  },
+  {
+    "date": "2024-06-13",
+    "close": 5180.24,
+    "change_pct": -0.69,
+    "turnover_yi": 1380.18,
+    "cons_num": 1000.0,
+    "pe": 22.16
+  },
+  {
+    "date": "2024-06-14",
+    "close": 5180.65,
+    "change_pct": 0.01,
+    "turnover_yi": 1479.39,
+    "cons_num": 1000.0,
+    "pe": 22.09
+  },
+  {
+    "date": "2024-06-17",
+    "close": 5183.97,
+    "change_pct": 0.06,
+    "turnover_yi": 1401.85,
+    "cons_num": 1000.0,
+    "pe": 22.15
+  },
+  {
+    "date": "2024-06-18",
+    "close": 5227.25,
+    "change_pct": 0.84,
+    "turnover_yi": 1398.17,
+    "cons_num": 1000.0,
+    "pe": 22.28
+  },
+  {
+    "date": "2024-06-19",
+    "close": 5159.99,
+    "change_pct": -1.29,
+    "turnover_yi": 1376.97,
+    "cons_num": 1000.0,
+    "pe": 21.98
+  },
+  {
+    "date": "2024-06-20",
+    "close": 5056.14,
+    "change_pct": -2.01,
+    "turnover_yi": 1451.62,
+    "cons_num": 1000.0,
+    "pe": 21.55
+  },
+  {
+    "date": "2024-06-21",
+    "close": 5055.33,
+    "change_pct": -0.02,
+    "turnover_yi": 1133.14,
+    "cons_num": 1000.0,
+    "pe": 21.56
+  },
+  {
+    "date": "2024-06-24",
+    "close": 4887.78,
+    "change_pct": -3.31,
+    "turnover_yi": 1336.43,
+    "cons_num": 1000.0,
+    "pe": 20.86
+  },
+  {
+    "date": "2024-06-25",
+    "close": 4847.61,
+    "change_pct": -0.82,
+    "turnover_yi": 1163.21,
+    "cons_num": 1000.0,
+    "pe": 20.73
+  },
+  {
+    "date": "2024-06-26",
+    "close": 4986.38,
+    "change_pct": 2.86,
+    "turnover_yi": 1257.81,
+    "cons_num": 1000.0,
+    "pe": 21.27
+  },
+  {
+    "date": "2024-06-27",
+    "close": 4864.09,
+    "change_pct": -2.45,
+    "turnover_yi": 1146.45,
+    "cons_num": 1000.0,
+    "pe": 20.75
+  },
+  {
+    "date": "2024-06-28",
+    "close": 4895.99,
+    "change_pct": 0.66,
+    "turnover_yi": 1299.4,
+    "cons_num": 1000.0,
+    "pe": 20.91
+  },
+  {
+    "date": "2024-07-01",
+    "close": 4940.25,
+    "change_pct": 0.9,
+    "turnover_yi": 1233.13,
+    "cons_num": 1000.0,
+    "pe": 21.11
+  },
+  {
+    "date": "2024-07-02",
+    "close": 4905.65,
+    "change_pct": -0.7,
+    "turnover_yi": 1169.69,
+    "cons_num": 1000.0,
+    "pe": 20.92
+  },
+  {
+    "date": "2024-07-03",
+    "close": 4867.13,
+    "change_pct": -0.79,
+    "turnover_yi": 1038.16,
+    "cons_num": 1000.0,
+    "pe": 20.73
+  },
+  {
+    "date": "2024-07-04",
+    "close": 4761.87,
+    "change_pct": -2.16,
+    "turnover_yi": 1070.67,
+    "cons_num": 1000.0,
+    "pe": 20.31
+  },
+  {
+    "date": "2024-07-05",
+    "close": 4810.79,
+    "change_pct": 1.03,
+    "turnover_yi": 1009.19,
+    "cons_num": 1000.0,
+    "pe": 20.51
+  },
+  {
+    "date": "2024-07-08",
+    "close": 4693.96,
+    "change_pct": -2.43,
+    "turnover_yi": 1092.18,
+    "cons_num": 1000.0,
+    "pe": 20.03
+  },
+  {
+    "date": "2024-07-09",
+    "close": 4797.06,
+    "change_pct": 2.2,
+    "turnover_yi": 1396.61,
+    "cons_num": 1000.0,
+    "pe": 20.48
+  },
+  {
+    "date": "2024-07-10",
+    "close": 4777.68,
+    "change_pct": -0.4,
+    "turnover_yi": 1331.74,
+    "cons_num": 1000.0,
+    "pe": 20.37
+  },
+  {
+    "date": "2024-07-11",
+    "close": 4893.59,
+    "change_pct": 2.43,
+    "turnover_yi": 1528.71,
+    "cons_num": 1000.0,
+    "pe": 20.83
+  },
+  {
+    "date": "2024-07-12",
+    "close": 4878.02,
+    "change_pct": -0.32,
+    "turnover_yi": 1263.58,
+    "cons_num": 1000.0,
+    "pe": 20.74
+  },
+  {
+    "date": "2024-07-15",
+    "close": 4827.6,
+    "change_pct": -1.03,
+    "turnover_yi": 1168.91,
+    "cons_num": 1000.0,
+    "pe": 20.52
+  },
+  {
+    "date": "2024-07-16",
+    "close": 4836.72,
+    "change_pct": 0.19,
+    "turnover_yi": 1197.09,
+    "cons_num": 1000.0,
+    "pe": 20.53
+  },
+  {
+    "date": "2024-07-17",
+    "close": 4795.62,
+    "change_pct": -0.85,
+    "turnover_yi": 1214.46,
+    "cons_num": 1000.0,
+    "pe": 20.35
+  },
+  {
+    "date": "2024-07-18",
+    "close": 4812.43,
+    "change_pct": 0.35,
+    "turnover_yi": 1262.88,
+    "cons_num": 1000.0,
+    "pe": 20.44
+  },
+  {
+    "date": "2024-07-19",
+    "close": 4821.42,
+    "change_pct": 0.19,
+    "turnover_yi": 1204.85,
+    "cons_num": 1000.0,
+    "pe": 20.44
+  },
+  {
+    "date": "2024-07-22",
+    "close": 4826.87,
+    "change_pct": 0.11,
+    "turnover_yi": 1176.56,
+    "cons_num": 1000.0,
+    "pe": 20.42
+  },
+  {
+    "date": "2024-07-23",
+    "close": 4694.95,
+    "change_pct": -2.73,
+    "turnover_yi": 1214.82,
+    "cons_num": 1000.0,
+    "pe": 19.84
+  },
+  {
+    "date": "2024-07-24",
+    "close": 4631.01,
+    "change_pct": -1.36,
+    "turnover_yi": 1188.6,
+    "cons_num": 1000.0,
+    "pe": 19.59
+  },
+  {
+    "date": "2024-07-25",
+    "close": 4632.57,
+    "change_pct": 0.03,
+    "turnover_yi": 1058.63,
+    "cons_num": 1000.0,
+    "pe": 19.59
+  },
+  {
+    "date": "2024-07-26",
+    "close": 4702.08,
+    "change_pct": 1.5,
+    "turnover_yi": 1084.78,
+    "cons_num": 1000.0,
+    "pe": 19.88
+  },
+  {
+    "date": "2024-07-29",
+    "close": 4685.65,
+    "change_pct": -0.35,
+    "turnover_yi": 1088.23,
+    "cons_num": 1000.0,
+    "pe": 19.79
+  },
+  {
+    "date": "2024-07-30",
+    "close": 4702.49,
+    "change_pct": 0.36,
+    "turnover_yi": 1121.28,
+    "cons_num": 1000.0,
+    "pe": 19.82
+  },
+  {
+    "date": "2024-07-31",
+    "close": 4889.08,
+    "change_pct": 3.97,
+    "turnover_yi": 1689.66,
+    "cons_num": 1000.0,
+    "pe": 20.61
+  },
+  {
+    "date": "2024-08-01",
+    "close": 4878.29,
+    "change_pct": -0.22,
+    "turnover_yi": 1502.11,
+    "cons_num": 1000.0,
+    "pe": 20.55
+  },
+  {
+    "date": "2024-08-02",
+    "close": 4809.89,
+    "change_pct": -1.4,
+    "turnover_yi": 1417.17,
+    "cons_num": 1000.0,
+    "pe": 20.27
+  },
+  {
+    "date": "2024-08-05",
+    "close": 4678.78,
+    "change_pct": -2.73,
+    "turnover_yi": 1474.9,
+    "cons_num": 1000.0,
+    "pe": 19.74
+  },
+  {
+    "date": "2024-08-06",
+    "close": 4749.95,
+    "change_pct": 1.52,
+    "turnover_yi": 1191.29,
+    "cons_num": 1000.0,
+    "pe": 20.04
+  },
+  {
+    "date": "2024-08-07",
+    "close": 4743.41,
+    "change_pct": -0.14,
+    "turnover_yi": 1088.24,
+    "cons_num": 1000.0,
+    "pe": 20.02
+  },
+  {
+    "date": "2024-08-08",
+    "close": 4739.49,
+    "change_pct": -0.08,
+    "turnover_yi": 1181.55,
+    "cons_num": 1000.0,
+    "pe": 20.02
+  },
+  {
+    "date": "2024-08-09",
+    "close": 4702.75,
+    "change_pct": -0.78,
+    "turnover_yi": 1019.04,
+    "cons_num": 1000.0,
+    "pe": 19.87
+  },
+  {
+    "date": "2024-08-12",
+    "close": 4674.1,
+    "change_pct": -0.61,
+    "turnover_yi": 935.8,
+    "cons_num": 1000.0,
+    "pe": 19.77
+  },
+  {
+    "date": "2024-08-13",
+    "close": 4697.59,
+    "change_pct": 0.5,
+    "turnover_yi": 890.86,
+    "cons_num": 1000.0,
+    "pe": 19.86
+  },
+  {
+    "date": "2024-08-14",
+    "close": 4649.28,
+    "change_pct": -1.03,
+    "turnover_yi": 887.73,
+    "cons_num": 1000.0,
+    "pe": 19.64
+  },
+  {
+    "date": "2024-08-15",
+    "close": 4691.85,
+    "change_pct": 0.92,
+    "turnover_yi": 1117.83,
+    "cons_num": 1000.0,
+    "pe": 19.79
+  },
+  {
+    "date": "2024-08-16",
+    "close": 4655.65,
+    "change_pct": -0.77,
+    "turnover_yi": 1084.14,
+    "cons_num": 1000.0,
+    "pe": 19.65
+  },
+  {
+    "date": "2024-08-19",
+    "close": 4663.61,
+    "change_pct": 0.17,
+    "turnover_yi": 1049.05,
+    "cons_num": 1000.0,
+    "pe": 19.68
+  },
+  {
+    "date": "2024-08-20",
+    "close": 4579.3,
+    "change_pct": -1.81,
+    "turnover_yi": 1078.72,
+    "cons_num": 1000.0,
+    "pe": 19.32
+  },
+  {
+    "date": "2024-08-21",
+    "close": 4548.26,
+    "change_pct": -0.68,
+    "turnover_yi": 922.76,
+    "cons_num": 1000.0,
+    "pe": 19.21
+  },
+  {
+    "date": "2024-08-22",
+    "close": 4491.84,
+    "change_pct": -1.24,
+    "turnover_yi": 979.94,
+    "cons_num": 1000.0,
+    "pe": 18.99
+  },
+  {
+    "date": "2024-08-23",
+    "close": 4495.34,
+    "change_pct": 0.08,
+    "turnover_yi": 948.49,
+    "cons_num": 1000.0,
+    "pe": 18.99
+  },
+  {
+    "date": "2024-08-26",
+    "close": 4512.89,
+    "change_pct": 0.39,
+    "turnover_yi": 975.19,
+    "cons_num": 1000.0,
+    "pe": 19.08
+  },
+  {
+    "date": "2024-08-27",
+    "close": 4459.68,
+    "change_pct": -1.18,
+    "turnover_yi": 1001.27,
+    "cons_num": 1000.0,
+    "pe": 18.88
+  },
+  {
+    "date": "2024-08-28",
+    "close": 4470.55,
+    "change_pct": 0.24,
+    "turnover_yi": 923.68,
+    "cons_num": 1000.0,
+    "pe": 18.92
+  },
+  {
+    "date": "2024-08-29",
+    "close": 4542.46,
+    "change_pct": 1.61,
+    "turnover_yi": 1181.36,
+    "cons_num": 1000.0,
+    "pe": 19.21
+  },
+  {
+    "date": "2024-08-30",
+    "close": 4629.32,
+    "change_pct": 1.91,
+    "turnover_yi": 1630.28,
+    "cons_num": 1000.0,
+    "pe": 19.54
+  },
+  {
+    "date": "2024-09-02",
+    "close": 4532.51,
+    "change_pct": -2.09,
+    "turnover_yi": 1399.34,
+    "cons_num": 1000.0,
+    "pe": 19.85
+  },
+  {
+    "date": "2024-09-03",
+    "close": 4572.4,
+    "change_pct": 0.88,
+    "turnover_yi": 1165.8,
+    "cons_num": 1000.0,
+    "pe": 20.01
+  },
+  {
+    "date": "2024-09-04",
+    "close": 4550.77,
+    "change_pct": -0.47,
+    "turnover_yi": 1134.7,
+    "cons_num": 1000.0,
+    "pe": 19.93
+  },
+  {
+    "date": "2024-09-05",
+    "close": 4586.78,
+    "change_pct": 0.79,
+    "turnover_yi": 1082.93,
+    "cons_num": 1000.0,
+    "pe": 20.07
+  },
+  {
+    "date": "2024-09-06",
+    "close": 4508.23,
+    "change_pct": -1.71,
+    "turnover_yi": 1155.8,
+    "cons_num": 1000.0,
+    "pe": 19.72
+  },
+  {
+    "date": "2024-09-09",
+    "close": 4475.53,
+    "change_pct": -0.73,
+    "turnover_yi": 1002.28,
+    "cons_num": 1000.0,
+    "pe": 19.58
+  },
+  {
+    "date": "2024-09-10",
+    "close": 4487.58,
+    "change_pct": 0.27,
+    "turnover_yi": 1145.55,
+    "cons_num": 1000.0,
+    "pe": 19.61
+  },
+  {
+    "date": "2024-09-11",
+    "close": 4486.01,
+    "change_pct": -0.03,
+    "turnover_yi": 1019.75,
+    "cons_num": 1000.0,
+    "pe": 19.59
+  },
+  {
+    "date": "2024-09-12",
+    "close": 4468.74,
+    "change_pct": -0.38,
+    "turnover_yi": 1061.36,
+    "cons_num": 1000.0,
+    "pe": 19.5
+  },
+  {
+    "date": "2024-09-13",
+    "close": 4413.19,
+    "change_pct": -1.24,
+    "turnover_yi": 1029.75,
+    "cons_num": 1000.0,
+    "pe": 19.27
+  },
+  {
+    "date": "2024-09-18",
+    "close": 4399.13,
+    "change_pct": -0.32,
+    "turnover_yi": 941.68,
+    "cons_num": 1000.0,
+    "pe": 19.28
+  },
+  {
+    "date": "2024-09-19",
+    "close": 4482.27,
+    "change_pct": 1.89,
+    "turnover_yi": 1223.12,
+    "cons_num": 1000.0,
+    "pe": 19.62
+  },
+  {
+    "date": "2024-09-20",
+    "close": 4463.36,
+    "change_pct": -0.42,
+    "turnover_yi": 1100.5,
+    "cons_num": 1000.0,
+    "pe": 19.51
+  },
+  {
+    "date": "2024-09-23",
+    "close": 4469.13,
+    "change_pct": 0.13,
+    "turnover_yi": 1136.78,
+    "cons_num": 1000.0,
+    "pe": 19.49
+  },
+  {
+    "date": "2024-09-24",
+    "close": 4642.56,
+    "change_pct": 3.88,
+    "turnover_yi": 1861.54,
+    "cons_num": 1000.0,
+    "pe": 20.26
+  },
+  {
+    "date": "2024-09-25",
+    "close": 4686.26,
+    "change_pct": 0.94,
+    "turnover_yi": 2283.96,
+    "cons_num": 1000.0,
+    "pe": 20.41
+  },
+  {
+    "date": "2024-09-26",
+    "close": 4874.13,
+    "change_pct": 4.01,
+    "turnover_yi": 2221.59,
+    "cons_num": 1000.0,
+    "pe": 21.21
+  },
+  {
+    "date": "2024-09-27",
+    "close": 5136.44,
+    "change_pct": 5.38,
+    "turnover_yi": 2777.56,
+    "cons_num": 1000.0,
+    "pe": 22.29
+  },
+  {
+    "date": "2024-09-30",
+    "close": 5708.83,
+    "change_pct": 11.14,
+    "turnover_yi": 4845.83,
+    "cons_num": 1000.0,
+    "pe": 24.69
+  },
+  {
+    "date": "2024-10-08",
+    "close": 6201.99,
+    "change_pct": 8.64,
+    "turnover_yi": 6375.21,
+    "cons_num": 1000.0,
+    "pe": 26.65
+  },
+  {
+    "date": "2024-10-09",
+    "close": 5727.38,
+    "change_pct": -7.65,
+    "turnover_yi": 5611.79,
+    "cons_num": 1000.0,
+    "pe": 24.48
+  },
+  {
+    "date": "2024-10-10",
+    "close": 5654.53,
+    "change_pct": -1.27,
+    "turnover_yi": 4228.33,
+    "cons_num": 1000.0,
+    "pe": 24.31
+  },
+  {
+    "date": "2024-10-11",
+    "close": 5416.76,
+    "change_pct": -4.2,
+    "turnover_yi": 3255.14,
+    "cons_num": 1000.0,
+    "pe": 23.29
+  },
+  {
+    "date": "2024-10-14",
+    "close": 5615.76,
+    "change_pct": 3.67,
+    "turnover_yi": 3329.14,
+    "cons_num": 1000.0,
+    "pe": 24.08
+  },
+  {
+    "date": "2024-10-15",
+    "close": 5507.18,
+    "change_pct": -1.93,
+    "turnover_yi": 3809.74,
+    "cons_num": 1000.0,
+    "pe": 23.56
+  },
+  {
+    "date": "2024-10-16",
+    "close": 5524.25,
+    "change_pct": 0.31,
+    "turnover_yi": 3066.02,
+    "cons_num": 1000.0,
+    "pe": 23.64
+  },
+  {
+    "date": "2024-10-17",
+    "close": 5505.61,
+    "change_pct": -0.34,
+    "turnover_yi": 3519.14,
+    "cons_num": 1000.0,
+    "pe": 23.53
+  },
+  {
+    "date": "2024-10-18",
+    "close": 5749.43,
+    "change_pct": 4.43,
+    "turnover_yi": 4680.07,
+    "cons_num": 1000.0,
+    "pe": 24.51
+  },
+  {
+    "date": "2024-10-21",
+    "close": 5860.57,
+    "change_pct": 1.93,
+    "turnover_yi": 4961.8,
+    "cons_num": 1000.0,
+    "pe": 24.87
+  },
+  {
+    "date": "2024-10-22",
+    "close": 5888.81,
+    "change_pct": 0.48,
+    "turnover_yi": 4665.95,
+    "cons_num": 1000.0,
+    "pe": 25.03
+  },
+  {
+    "date": "2024-10-23",
+    "close": 5903.58,
+    "change_pct": 0.25,
+    "turnover_yi": 4351.03,
+    "cons_num": 1000.0,
+    "pe": 25.08
+  },
+  {
+    "date": "2024-10-24",
+    "close": 5861.63,
+    "change_pct": -0.71,
+    "turnover_yi": 3522.83,
+    "cons_num": 1000.0,
+    "pe": 24.89
+  },
+  {
+    "date": "2024-10-25",
+    "close": 5974.91,
+    "change_pct": 1.93,
+    "turnover_yi": 3949.49,
+    "cons_num": 1000.0,
+    "pe": 25.33
+  },
+  {
+    "date": "2024-10-28",
+    "close": 6082.09,
+    "change_pct": 1.79,
+    "turnover_yi": 4087.99,
+    "cons_num": 1000.0,
+    "pe": 25.73
+  },
+  {
+    "date": "2024-10-29",
+    "close": 5983.84,
+    "change_pct": -1.62,
+    "turnover_yi": 4751.14,
+    "cons_num": 1000.0,
+    "pe": 25.28
+  },
+  {
+    "date": "2024-10-30",
+    "close": 6019.35,
+    "change_pct": 0.59,
+    "turnover_yi": 4169.47,
+    "cons_num": 1000.0,
+    "pe": 25.31
+  },
+  {
+    "date": "2024-10-31",
+    "close": 6116.66,
+    "change_pct": 1.62,
+    "turnover_yi": 5075.95,
+    "cons_num": 1000.0,
+    "pe": 25.6
+  },
+  {
+    "date": "2024-11-01",
+    "close": 5930.23,
+    "change_pct": -3.05,
+    "turnover_yi": 5113.68,
+    "cons_num": 1000.0,
+    "pe": 24.86
+  },
+  {
+    "date": "2024-11-04",
+    "close": 6053.11,
+    "change_pct": 2.07,
+    "turnover_yi": 3782.47,
+    "cons_num": 1000.0,
+    "pe": 25.36
+  },
+  {
+    "date": "2024-11-05",
+    "close": 6266.54,
+    "change_pct": 3.53,
+    "turnover_yi": 5112.49,
+    "cons_num": 1000.0,
+    "pe": 26.18
+  },
+  {
+    "date": "2024-11-06",
+    "close": 6293.19,
+    "change_pct": 0.43,
+    "turnover_yi": 5514.1,
+    "cons_num": 1000.0,
+    "pe": 26.27
+  },
+  {
+    "date": "2024-11-07",
+    "close": 6403.92,
+    "change_pct": 1.76,
+    "turnover_yi": 4984.96,
+    "cons_num": 1000.0,
+    "pe": 26.74
+  },
+  {
+    "date": "2024-11-08",
+    "close": 6423.12,
+    "change_pct": 0.3,
+    "turnover_yi": 5707.02,
+    "cons_num": 1000.0,
+    "pe": 26.76
+  },
+  {
+    "date": "2024-11-11",
+    "close": 6579.01,
+    "change_pct": 2.43,
+    "turnover_yi": 5511.38,
+    "cons_num": 1000.0,
+    "pe": 27.35
+  },
+  {
+    "date": "2024-11-12",
+    "close": 6491.97,
+    "change_pct": -1.32,
+    "turnover_yi": 5473.96,
+    "cons_num": 1000.0,
+    "pe": 27.02
+  },
+  {
+    "date": "2024-11-13",
+    "close": 6474.39,
+    "change_pct": -0.27,
+    "turnover_yi": 4203.87,
+    "cons_num": 1000.0,
+    "pe": 27.0
+  },
+  {
+    "date": "2024-11-14",
+    "close": 6272.19,
+    "change_pct": -3.12,
+    "turnover_yi": 3878.68,
+    "cons_num": 1000.0,
+    "pe": 26.2
+  },
+  {
+    "date": "2024-11-15",
+    "close": 6125.51,
+    "change_pct": -2.34,
+    "turnover_yi": 3834.24,
+    "cons_num": 1000.0,
+    "pe": 25.64
+  },
+  {
+    "date": "2024-11-18",
+    "close": 5974.56,
+    "change_pct": -2.46,
+    "turnover_yi": 3740.08,
+    "cons_num": 1000.0,
+    "pe": 25.13
+  },
+  {
+    "date": "2024-11-19",
+    "close": 6130.28,
+    "change_pct": 2.61,
+    "turnover_yi": 3279.24,
+    "cons_num": 1000.0,
+    "pe": 25.74
+  },
+  {
+    "date": "2024-11-20",
+    "close": 6250.8,
+    "change_pct": 1.97,
+    "turnover_yi": 3675.21,
+    "cons_num": 1000.0,
+    "pe": 26.13
+  },
+  {
+    "date": "2024-11-21",
+    "close": 6262.16,
+    "change_pct": 0.18,
+    "turnover_yi": 3807.12,
+    "cons_num": 1000.0,
+    "pe": 26.11
+  },
+  {
+    "date": "2024-11-22",
+    "close": 6030.49,
+    "change_pct": -3.7,
+    "turnover_yi": 4158.75,
+    "cons_num": 1000.0,
+    "pe": 25.16
+  },
+  {
+    "date": "2024-11-25",
+    "close": 6052.13,
+    "change_pct": 0.36,
+    "turnover_yi": 3360.16,
+    "cons_num": 1000.0,
+    "pe": 25.27
+  },
+  {
+    "date": "2024-11-26",
+    "close": 5981.57,
+    "change_pct": -1.17,
+    "turnover_yi": 2938.11,
+    "cons_num": 1000.0,
+    "pe": 25.02
+  },
+  {
+    "date": "2024-11-27",
+    "close": 6118.66,
+    "change_pct": 2.29,
+    "turnover_yi": 3375.54,
+    "cons_num": 1000.0,
+    "pe": 25.56
+  },
+  {
+    "date": "2024-11-28",
+    "close": 6086.09,
+    "change_pct": -0.53,
+    "turnover_yi": 3527.32,
+    "cons_num": 1000.0,
+    "pe": 25.44
+  },
+  {
+    "date": "2024-11-29",
+    "close": 6189.13,
+    "change_pct": 1.69,
+    "turnover_yi": 3876.96,
+    "cons_num": 1000.0,
+    "pe": 25.89
+  },
+  {
+    "date": "2024-12-02",
+    "close": 6313.61,
+    "change_pct": 2.01,
+    "turnover_yi": 4086.49,
+    "cons_num": 1000.0,
+    "pe": 26.39
+  },
+  {
+    "date": "2024-12-03",
+    "close": 6303.28,
+    "change_pct": -0.16,
+    "turnover_yi": 3778.26,
+    "cons_num": 1000.0,
+    "pe": 26.34
+  },
+  {
+    "date": "2024-12-04",
+    "close": 6204.94,
+    "change_pct": -1.56,
+    "turnover_yi": 3514.17,
+    "cons_num": 1000.0,
+    "pe": 25.95
+  },
+  {
+    "date": "2024-12-05",
+    "close": 6285.6,
+    "change_pct": 1.3,
+    "turnover_yi": 3406.83,
+    "cons_num": 1000.0,
+    "pe": 26.21
+  },
+  {
+    "date": "2024-12-06",
+    "close": 6349.62,
+    "change_pct": 1.02,
+    "turnover_yi": 3928.88,
+    "cons_num": 1000.0,
+    "pe": 26.47
+  },
+  {
+    "date": "2024-12-09",
+    "close": 6303.27,
+    "change_pct": -0.73,
+    "turnover_yi": 3363.47,
+    "cons_num": 1000.0,
+    "pe": 26.34
+  },
+  {
+    "date": "2024-12-10",
+    "close": 6362.02,
+    "change_pct": 0.93,
+    "turnover_yi": 4537.37,
+    "cons_num": 1000.0,
+    "pe": 26.55
+  },
+  {
+    "date": "2024-12-11",
+    "close": 6447.37,
+    "change_pct": 1.34,
+    "turnover_yi": 3926.0,
+    "cons_num": 1000.0,
+    "pe": 26.93
+  },
+  {
+    "date": "2024-12-12",
+    "close": 6490.15,
+    "change_pct": 0.66,
+    "turnover_yi": 4076.3,
+    "cons_num": 1000.0,
+    "pe": 27.13
+  },
+  {
+    "date": "2024-12-13",
+    "close": 6354.99,
+    "change_pct": -2.08,
+    "turnover_yi": 4306.31,
+    "cons_num": 1000.0,
+    "pe": 26.58
+  },
+  {
+    "date": "2024-12-16",
+    "close": 6277.52,
+    "change_pct": -1.22,
+    "turnover_yi": 3793.82,
+    "cons_num": 1000.0,
+    "pe": 26.41
+  },
+  {
+    "date": "2024-12-17",
+    "close": 6143.94,
+    "change_pct": -2.13,
+    "turnover_yi": 3250.36,
+    "cons_num": 1000.0,
+    "pe": 25.9
+  },
+  {
+    "date": "2024-12-18",
+    "close": 6195.87,
+    "change_pct": 0.85,
+    "turnover_yi": 3104.21,
+    "cons_num": 1000.0,
+    "pe": 26.08
+  },
+  {
+    "date": "2024-12-19",
+    "close": 6207.19,
+    "change_pct": 0.18,
+    "turnover_yi": 3208.81,
+    "cons_num": 1000.0,
+    "pe": 26.14
+  },
+  {
+    "date": "2024-12-20",
+    "close": 6271.75,
+    "change_pct": 1.04,
+    "turnover_yi": 3446.56,
+    "cons_num": 1000.0,
+    "pe": 26.4
+  },
+  {
+    "date": "2024-12-23",
+    "close": 6096.38,
+    "change_pct": -2.8,
+    "turnover_yi": 3330.62,
+    "cons_num": 1000.0,
+    "pe": 25.75
+  },
+  {
+    "date": "2024-12-24",
+    "close": 6164.36,
+    "change_pct": 1.12,
+    "turnover_yi": 2813.11,
+    "cons_num": 1000.0,
+    "pe": 26.11
+  },
+  {
+    "date": "2024-12-25",
+    "close": 6094.69,
+    "change_pct": -1.13,
+    "turnover_yi": 2745.81,
+    "cons_num": 1000.0,
+    "pe": 25.86
+  },
+  {
+    "date": "2024-12-26",
+    "close": 6160.45,
+    "change_pct": 1.08,
+    "turnover_yi": 2808.13,
+    "cons_num": 1000.0,
+    "pe": 26.14
+  },
+  {
+    "date": "2024-12-27",
+    "close": 6171.57,
+    "change_pct": 0.18,
+    "turnover_yi": 3130.73,
+    "cons_num": 1000.0,
+    "pe": 26.19
+  },
+  {
+    "date": "2024-12-30",
+    "close": 6145.93,
+    "change_pct": -0.42,
+    "turnover_yi": 2735.73,
+    "cons_num": 1000.0,
+    "pe": 26.1
+  },
+  {
+    "date": "2024-12-31",
+    "close": 5957.72,
+    "change_pct": -3.06,
+    "turnover_yi": 2969.7,
+    "cons_num": 1000.0,
+    "pe": 25.37
+  },
+  {
+    "date": "2025-01-02",
+    "close": 5797.09,
+    "change_pct": -2.7,
+    "turnover_yi": 2937.18,
+    "cons_num": 1000.0,
+    "pe": 24.69
+  },
+  {
+    "date": "2025-01-03",
+    "close": 5625.21,
+    "change_pct": -2.96,
+    "turnover_yi": 2723.48,
+    "cons_num": 1000.0,
+    "pe": 24.05
+  },
+  {
+    "date": "2025-01-06",
+    "close": 5608.03,
+    "change_pct": -0.31,
+    "turnover_yi": 2348.77,
+    "cons_num": 1000.0,
+    "pe": 24.01
+  },
+  {
+    "date": "2025-01-07",
+    "close": 5692.04,
+    "change_pct": 1.5,
+    "turnover_yi": 2342.87,
+    "cons_num": 1000.0,
+    "pe": 24.32
+  },
+  {
+    "date": "2025-01-08",
+    "close": 5661.78,
+    "change_pct": -0.53,
+    "turnover_yi": 2720.84,
+    "cons_num": 1000.0,
+    "pe": 24.22
+  },
+  {
+    "date": "2025-01-09",
+    "close": 5672.78,
+    "change_pct": 0.19,
+    "turnover_yi": 2482.2,
+    "cons_num": 1000.0,
+    "pe": 24.23
+  },
+  {
+    "date": "2025-01-10",
+    "close": 5544.92,
+    "change_pct": -2.25,
+    "turnover_yi": 2429.89,
+    "cons_num": 1000.0,
+    "pe": 23.72
+  },
+  {
+    "date": "2025-01-13",
+    "close": 5559.47,
+    "change_pct": 0.26,
+    "turnover_yi": 2016.44,
+    "cons_num": 1000.0,
+    "pe": 23.75
+  },
+  {
+    "date": "2025-01-14",
+    "close": 5811.05,
+    "change_pct": 4.53,
+    "turnover_yi": 2910.62,
+    "cons_num": 1000.0,
+    "pe": 24.76
+  },
+  {
+    "date": "2025-01-15",
+    "close": 5775.57,
+    "change_pct": -0.61,
+    "turnover_yi": 2581.09,
+    "cons_num": 1000.0,
+    "pe": 24.61
+  },
+  {
+    "date": "2025-01-16",
+    "close": 5801.31,
+    "change_pct": 0.45,
+    "turnover_yi": 2680.25,
+    "cons_num": 1000.0,
+    "pe": 24.68
+  },
+  {
+    "date": "2025-01-17",
+    "close": 5841.57,
+    "change_pct": 0.69,
+    "turnover_yi": 2528.75,
+    "cons_num": 1000.0,
+    "pe": 24.89
+  },
+  {
+    "date": "2025-01-20",
+    "close": 5879.15,
+    "change_pct": 0.64,
+    "turnover_yi": 2507.32,
+    "cons_num": 1000.0,
+    "pe": 25.06
+  },
+  {
+    "date": "2025-01-21",
+    "close": 5908.02,
+    "change_pct": 0.49,
+    "turnover_yi": 2730.6,
+    "cons_num": 1000.0,
+    "pe": 25.2
+  },
+  {
+    "date": "2025-01-22",
+    "close": 5855.74,
+    "change_pct": -0.88,
+    "turnover_yi": 2459.48,
+    "cons_num": 1000.0,
+    "pe": 25.01
+  },
+  {
+    "date": "2025-01-23",
+    "close": 5829.03,
+    "change_pct": -0.46,
+    "turnover_yi": 2966.85,
+    "cons_num": 1000.0,
+    "pe": 24.92
+  },
+  {
+    "date": "2025-01-24",
+    "close": 5938.13,
+    "change_pct": 1.87,
+    "turnover_yi": 2791.48,
+    "cons_num": 1000.0,
+    "pe": 25.34
+  },
+  {
+    "date": "2025-01-27",
+    "close": 5846.07,
+    "change_pct": -1.55,
+    "turnover_yi": 2535.89,
+    "cons_num": 1000.0,
+    "pe": 25.03
+  },
+  {
+    "date": "2025-02-05",
+    "close": 5881.44,
+    "change_pct": 0.6,
+    "turnover_yi": 2863.06,
+    "cons_num": 1000.0,
+    "pe": 25.05
+  },
+  {
+    "date": "2025-02-06",
+    "close": 6041.83,
+    "change_pct": 2.73,
+    "turnover_yi": 3613.78,
+    "cons_num": 1000.0,
+    "pe": 25.68
+  },
+  {
+    "date": "2025-02-07",
+    "close": 6134.05,
+    "change_pct": 1.53,
+    "turnover_yi": 4470.49,
+    "cons_num": 1000.0,
+    "pe": 26.01
+  },
+  {
+    "date": "2025-02-10",
+    "close": 6210.55,
+    "change_pct": 1.25,
+    "turnover_yi": 4077.67,
+    "cons_num": 1000.0,
+    "pe": 26.24
+  },
+  {
+    "date": "2025-02-11",
+    "close": 6190.17,
+    "change_pct": -0.33,
+    "turnover_yi": 3931.73,
+    "cons_num": 1000.0,
+    "pe": 26.2
+  },
+  {
+    "date": "2025-02-12",
+    "close": 6284.61,
+    "change_pct": 1.53,
+    "turnover_yi": 3923.22,
+    "cons_num": 1000.0,
+    "pe": 26.54
+  },
+  {
+    "date": "2025-02-13",
+    "close": 6212.5,
+    "change_pct": -1.15,
+    "turnover_yi": 4379.0,
+    "cons_num": 1000.0,
+    "pe": 26.18
+  },
+  {
+    "date": "2025-02-14",
+    "close": 6248.83,
+    "change_pct": 0.58,
+    "turnover_yi": 4118.6,
+    "cons_num": 1000.0,
+    "pe": 26.29
+  },
+  {
+    "date": "2025-02-17",
+    "close": 6281.57,
+    "change_pct": 0.52,
+    "turnover_yi": 4583.04,
+    "cons_num": 1000.0,
+    "pe": 26.45
+  },
+  {
+    "date": "2025-02-18",
+    "close": 6142.14,
+    "change_pct": -2.22,
+    "turnover_yi": 4170.69,
+    "cons_num": 1000.0,
+    "pe": 25.93
+  },
+  {
+    "date": "2025-02-19",
+    "close": 6288.53,
+    "change_pct": 2.38,
+    "turnover_yi": 4051.4,
+    "cons_num": 1000.0,
+    "pe": 26.53
+  },
+  {
+    "date": "2025-02-20",
+    "close": 6334.41,
+    "change_pct": 0.73,
+    "turnover_yi": 4247.05,
+    "cons_num": 1000.0,
+    "pe": 26.74
+  },
+  {
+    "date": "2025-02-21",
+    "close": 6449.23,
+    "change_pct": 1.81,
+    "turnover_yi": 5035.81,
+    "cons_num": 1000.0,
+    "pe": 27.13
+  },
+  {
+    "date": "2025-02-24",
+    "close": 6464.02,
+    "change_pct": 0.23,
+    "turnover_yi": 4921.14,
+    "cons_num": 1000.0,
+    "pe": 27.19
+  },
+  {
+    "date": "2025-02-25",
+    "close": 6435.43,
+    "change_pct": -0.44,
+    "turnover_yi": 4643.48,
+    "cons_num": 1000.0,
+    "pe": 27.04
+  },
+  {
+    "date": "2025-02-26",
+    "close": 6524.41,
+    "change_pct": 1.38,
+    "turnover_yi": 4639.91,
+    "cons_num": 1000.0,
+    "pe": 27.39
+  },
+  {
+    "date": "2025-02-27",
+    "close": 6499.53,
+    "change_pct": -0.38,
+    "turnover_yi": 4753.56,
+    "cons_num": 1000.0,
+    "pe": 27.27
+  },
+  {
+    "date": "2025-02-28",
+    "close": 6270.42,
+    "change_pct": -3.53,
+    "turnover_yi": 4339.09,
+    "cons_num": 1000.0,
+    "pe": 26.38
+  },
+  {
+    "date": "2025-03-03",
+    "close": 6273.67,
+    "change_pct": 0.05,
+    "turnover_yi": 3888.4,
+    "cons_num": 1000.0,
+    "pe": 26.41
+  },
+  {
+    "date": "2025-03-04",
+    "close": 6357.63,
+    "change_pct": 1.34,
+    "turnover_yi": 3476.95,
+    "cons_num": 1000.0,
+    "pe": 26.74
+  },
+  {
+    "date": "2025-03-05",
+    "close": 6398.24,
+    "change_pct": 0.64,
+    "turnover_yi": 3595.67,
+    "cons_num": 1000.0,
+    "pe": 26.89
+  },
+  {
+    "date": "2025-03-06",
+    "close": 6534.97,
+    "change_pct": 2.14,
+    "turnover_yi": 4647.8,
+    "cons_num": 1000.0,
+    "pe": 27.39
+  },
+  {
+    "date": "2025-03-07",
+    "close": 6507.76,
+    "change_pct": -0.42,
+    "turnover_yi": 4632.27,
+    "cons_num": 1000.0,
+    "pe": 27.34
+  },
+  {
+    "date": "2025-03-10",
+    "close": 6520.97,
+    "change_pct": 0.2,
+    "turnover_yi": 3743.84,
+    "cons_num": 1000.0,
+    "pe": 27.4
+  },
+  {
+    "date": "2025-03-11",
+    "close": 6551.73,
+    "change_pct": 0.47,
+    "turnover_yi": 3662.44,
+    "cons_num": 1000.0,
+    "pe": 27.52
+  },
+  {
+    "date": "2025-03-12",
+    "close": 6566.97,
+    "change_pct": 0.23,
+    "turnover_yi": 4163.0,
+    "cons_num": 1000.0,
+    "pe": 27.59
+  },
+  {
+    "date": "2025-03-13",
+    "close": 6466.85,
+    "change_pct": -1.52,
+    "turnover_yi": 3846.18,
+    "cons_num": 1000.0,
+    "pe": 27.2
+  },
+  {
+    "date": "2025-03-14",
+    "close": 6571.17,
+    "change_pct": 1.61,
+    "turnover_yi": 3841.71,
+    "cons_num": 1000.0,
+    "pe": 27.64
+  },
+  {
+    "date": "2025-03-17",
+    "close": 6589.57,
+    "change_pct": 0.28,
+    "turnover_yi": 3535.6,
+    "cons_num": 1000.0,
+    "pe": 27.7
+  },
+  {
+    "date": "2025-03-18",
+    "close": 6611.93,
+    "change_pct": 0.34,
+    "turnover_yi": 3447.74,
+    "cons_num": 1000.0,
+    "pe": 27.82
+  },
+  {
+    "date": "2025-03-19",
+    "close": 6564.68,
+    "change_pct": -0.71,
+    "turnover_yi": 3195.56,
+    "cons_num": 1000.0,
+    "pe": 27.64
+  },
+  {
+    "date": "2025-03-20",
+    "close": 6535.06,
+    "change_pct": -0.45,
+    "turnover_yi": 3160.02,
+    "cons_num": 1000.0,
+    "pe": 27.52
+  },
+  {
+    "date": "2025-03-21",
+    "close": 6405.61,
+    "change_pct": -1.98,
+    "turnover_yi": 3301.25,
+    "cons_num": 1000.0,
+    "pe": 27.01
+  },
+  {
+    "date": "2025-03-24",
+    "close": 6360.34,
+    "change_pct": -0.71,
+    "turnover_yi": 3201.43,
+    "cons_num": 1000.0,
+    "pe": 26.9
+  },
+  {
+    "date": "2025-03-25",
+    "close": 6310.76,
+    "change_pct": -0.78,
+    "turnover_yi": 2819.94,
+    "cons_num": 1000.0,
+    "pe": 26.72
+  },
+  {
+    "date": "2025-03-26",
+    "close": 6334.91,
+    "change_pct": 0.38,
+    "turnover_yi": 2486.4,
+    "cons_num": 1000.0,
+    "pe": 26.83
+  },
+  {
+    "date": "2025-03-27",
+    "close": 6328.77,
+    "change_pct": -0.1,
+    "turnover_yi": 2566.1,
+    "cons_num": 1000.0,
+    "pe": 26.8
+  },
+  {
+    "date": "2025-03-28",
+    "close": 6268.32,
+    "change_pct": -0.96,
+    "turnover_yi": 2467.86,
+    "cons_num": 1000.0,
+    "pe": 26.55
+  },
+  {
+    "date": "2025-03-31",
+    "close": 6226.65,
+    "change_pct": -0.66,
+    "turnover_yi": 2677.99,
+    "cons_num": 1000.0,
+    "pe": 26.39
+  },
+  {
+    "date": "2025-04-01",
+    "close": 6259.48,
+    "change_pct": 0.53,
+    "turnover_yi": 2417.67,
+    "cons_num": 1000.0,
+    "pe": 26.56
+  },
+  {
+    "date": "2025-04-02",
+    "close": 6277.25,
+    "change_pct": 0.28,
+    "turnover_yi": 2084.28,
+    "cons_num": 1000.0,
+    "pe": 26.63
+  },
+  {
+    "date": "2025-04-03",
+    "close": 6203.26,
+    "change_pct": -1.18,
+    "turnover_yi": 2382.73,
+    "cons_num": 1000.0,
+    "pe": 26.28
+  },
+  {
+    "date": "2025-04-07",
+    "close": 5496.44,
+    "change_pct": -11.39,
+    "turnover_yi": 3114.71,
+    "cons_num": 1000.0,
+    "pe": 23.4
+  },
+  {
+    "date": "2025-04-08",
+    "close": 5530.02,
+    "change_pct": 0.61,
+    "turnover_yi": 3422.6,
+    "cons_num": 1000.0,
+    "pe": 23.56
+  },
+  {
+    "date": "2025-04-09",
+    "close": 5652.33,
+    "change_pct": 2.21,
+    "turnover_yi": 3420.55,
+    "cons_num": 1000.0,
+    "pe": 24.05
+  },
+  {
+    "date": "2025-04-10",
+    "close": 5784.59,
+    "change_pct": 2.34,
+    "turnover_yi": 3299.64,
+    "cons_num": 1000.0,
+    "pe": 24.61
+  },
+  {
+    "date": "2025-04-11",
+    "close": 5862.19,
+    "change_pct": 1.34,
+    "turnover_yi": 2882.33,
+    "cons_num": 1000.0,
+    "pe": 24.89
+  },
+  {
+    "date": "2025-04-14",
+    "close": 5938.53,
+    "change_pct": 1.3,
+    "turnover_yi": 2726.73,
+    "cons_num": 1000.0,
+    "pe": 25.18
+  },
+  {
+    "date": "2025-04-15",
+    "close": 5914.03,
+    "change_pct": -0.41,
+    "turnover_yi": 2257.52,
+    "cons_num": 1000.0,
+    "pe": 25.11
+  },
+  {
+    "date": "2025-04-16",
+    "close": 5835.35,
+    "change_pct": -1.33,
+    "turnover_yi": 2294.3,
+    "cons_num": 1000.0,
+    "pe": 24.81
+  },
+  {
+    "date": "2025-04-17",
+    "close": 5839.56,
+    "change_pct": 0.07,
+    "turnover_yi": 2129.48,
+    "cons_num": 1000.0,
+    "pe": 24.84
+  },
+  {
+    "date": "2025-04-18",
+    "close": 5831.69,
+    "change_pct": -0.13,
+    "turnover_yi": 1907.24,
+    "cons_num": 1000.0,
+    "pe": 24.77
+  },
+  {
+    "date": "2025-04-21",
+    "close": 5952.64,
+    "change_pct": 2.07,
+    "turnover_yi": 2288.0,
+    "cons_num": 1000.0,
+    "pe": 25.25
+  },
+  {
+    "date": "2025-04-22",
+    "close": 5949.31,
+    "change_pct": -0.06,
+    "turnover_yi": 2467.94,
+    "cons_num": 1000.0,
+    "pe": 25.25
+  },
+  {
+    "date": "2025-04-23",
+    "close": 5984.58,
+    "change_pct": 0.59,
+    "turnover_yi": 2743.1,
+    "cons_num": 1000.0,
+    "pe": 25.39
+  },
+  {
+    "date": "2025-04-24",
+    "close": 5920.48,
+    "change_pct": -1.07,
+    "turnover_yi": 2378.67,
+    "cons_num": 1000.0,
+    "pe": 25.16
+  },
+  {
+    "date": "2025-04-25",
+    "close": 5939.5,
+    "change_pct": 0.32,
+    "turnover_yi": 2347.99,
+    "cons_num": 1000.0,
+    "pe": 25.26
+  },
+  {
+    "date": "2025-04-28",
+    "close": 5877.06,
+    "change_pct": -1.05,
+    "turnover_yi": 2219.38,
+    "cons_num": 1000.0,
+    "pe": 24.98
+  },
+  {
+    "date": "2025-04-29",
+    "close": 5903.38,
+    "change_pct": 0.45,
+    "turnover_yi": 2194.12,
+    "cons_num": 1000.0,
+    "pe": 25.08
+  },
+  {
+    "date": "2025-04-30",
+    "close": 5950.12,
+    "change_pct": 0.79,
+    "turnover_yi": 2417.59,
+    "cons_num": 1000.0,
+    "pe": 25.23
+  },
+  {
+    "date": "2025-05-06",
+    "close": 6102.92,
+    "change_pct": 2.57,
+    "turnover_yi": 2836.58,
+    "cons_num": 1000.0,
+    "pe": 25.82
+  },
+  {
+    "date": "2025-05-07",
+    "close": 6111.49,
+    "change_pct": 0.14,
+    "turnover_yi": 2965.22,
+    "cons_num": 1000.0,
+    "pe": 25.84
+  },
+  {
+    "date": "2025-05-08",
+    "close": 6158.08,
+    "change_pct": 0.76,
+    "turnover_yi": 2627.4,
+    "cons_num": 1000.0,
+    "pe": 26.0
+  },
+  {
+    "date": "2025-05-09",
+    "close": 6082.08,
+    "change_pct": -1.23,
+    "turnover_yi": 2428.1,
+    "cons_num": 1000.0,
+    "pe": 25.71
+  },
+  {
+    "date": "2025-05-12",
+    "close": 6167.46,
+    "change_pct": 1.4,
+    "turnover_yi": 2643.08,
+    "cons_num": 1000.0,
+    "pe": 26.0
+  },
+  {
+    "date": "2025-05-13",
+    "close": 6151.01,
+    "change_pct": -0.27,
+    "turnover_yi": 2634.63,
+    "cons_num": 1000.0,
+    "pe": 25.95
+  },
+  {
+    "date": "2025-05-14",
+    "close": 6160.37,
+    "change_pct": 0.15,
+    "turnover_yi": 2525.14,
+    "cons_num": 1000.0,
+    "pe": 25.97
+  },
+  {
+    "date": "2025-05-15",
+    "close": 6057.04,
+    "change_pct": -1.68,
+    "turnover_yi": 2249.08,
+    "cons_num": 1000.0,
+    "pe": 25.58
+  },
+  {
+    "date": "2025-05-16",
+    "close": 6068.12,
+    "change_pct": 0.18,
+    "turnover_yi": 2061.57,
+    "cons_num": 1000.0,
+    "pe": 25.59
+  },
+  {
+    "date": "2025-05-19",
+    "close": 6095.34,
+    "change_pct": 0.45,
+    "turnover_yi": 2140.13,
+    "cons_num": 1000.0,
+    "pe": 25.72
+  },
+  {
+    "date": "2025-05-20",
+    "close": 6146.02,
+    "change_pct": 0.83,
+    "turnover_yi": 2325.87,
+    "cons_num": 1000.0,
+    "pe": 25.9
+  },
+  {
+    "date": "2025-05-21",
+    "close": 6132.18,
+    "change_pct": -0.23,
+    "turnover_yi": 2344.19,
+    "cons_num": 1000.0,
+    "pe": 25.85
+  },
+  {
+    "date": "2025-05-22",
+    "close": 6066.1,
+    "change_pct": -1.08,
+    "turnover_yi": 2208.14,
+    "cons_num": 1000.0,
+    "pe": 25.6
+  },
+  {
+    "date": "2025-05-23",
+    "close": 5989.68,
+    "change_pct": -1.26,
+    "turnover_yi": 2248.06,
+    "cons_num": 1000.0,
+    "pe": 25.29
+  },
+  {
+    "date": "2025-05-26",
+    "close": 6028.79,
+    "change_pct": 0.65,
+    "turnover_yi": 1919.26,
+    "cons_num": 1000.0,
+    "pe": 25.43
+  },
+  {
+    "date": "2025-05-27",
+    "close": 6008.46,
+    "change_pct": -0.34,
+    "turnover_yi": 1936.06,
+    "cons_num": 1000.0,
+    "pe": 25.31
+  },
+  {
+    "date": "2025-05-28",
+    "close": 5984.46,
+    "change_pct": -0.4,
+    "turnover_yi": 1917.33,
+    "cons_num": 1000.0,
+    "pe": 25.26
+  },
+  {
+    "date": "2025-05-29",
+    "close": 6089.58,
+    "change_pct": 1.76,
+    "turnover_yi": 2325.76,
+    "cons_num": 1000.0,
+    "pe": 25.6
+  },
+  {
+    "date": "2025-05-30",
+    "close": 6026.56,
+    "change_pct": -1.03,
+    "turnover_yi": 2280.39,
+    "cons_num": 1000.0,
+    "pe": 25.31
+  },
+  {
+    "date": "2025-06-03",
+    "close": 6070.04,
+    "change_pct": 0.72,
+    "turnover_yi": 2342.97,
+    "cons_num": 1000.0,
+    "pe": 25.5
+  },
+  {
+    "date": "2025-06-04",
+    "close": 6123.17,
+    "change_pct": 0.88,
+    "turnover_yi": 2320.4,
+    "cons_num": 1000.0,
+    "pe": 25.68
+  },
+  {
+    "date": "2025-06-05",
+    "close": 6167.01,
+    "change_pct": 0.72,
+    "turnover_yi": 2732.39,
+    "cons_num": 1000.0,
+    "pe": 25.82
+  },
+  {
+    "date": "2025-06-06",
+    "close": 6152.84,
+    "change_pct": -0.23,
+    "turnover_yi": 2403.63,
+    "cons_num": 1000.0,
+    "pe": 25.75
+  },
+  {
+    "date": "2025-06-09",
+    "close": 6218.96,
+    "change_pct": 1.07,
+    "turnover_yi": 2557.85,
+    "cons_num": 1000.0,
+    "pe": 25.98
+  },
+  {
+    "date": "2025-06-10",
+    "close": 6161.69,
+    "change_pct": -0.92,
+    "turnover_yi": 2772.18,
+    "cons_num": 1000.0,
+    "pe": 25.75
+  },
+  {
+    "date": "2025-06-11",
+    "close": 6186.51,
+    "change_pct": 0.4,
+    "turnover_yi": 2436.71,
+    "cons_num": 1000.0,
+    "pe": 25.87
+  },
+  {
+    "date": "2025-06-12",
+    "close": 6192.22,
+    "change_pct": 0.09,
+    "turnover_yi": 2508.24,
+    "cons_num": 1000.0,
+    "pe": 25.83
+  },
+  {
+    "date": "2025-06-13",
+    "close": 6106.01,
+    "change_pct": -1.39,
+    "turnover_yi": 2989.69,
+    "cons_num": 1000.0,
+    "pe": 25.5
+  },
+  {
+    "date": "2025-06-16",
+    "close": 6147.46,
+    "change_pct": 0.68,
+    "turnover_yi": 2530.88,
+    "cons_num": 1000.0,
+    "pe": 25.84
+  },
+  {
+    "date": "2025-06-17",
+    "close": 6141.47,
+    "change_pct": -0.1,
+    "turnover_yi": 2608.74,
+    "cons_num": 1000.0,
+    "pe": 25.78
+  },
+  {
+    "date": "2025-06-18",
+    "close": 6135.39,
+    "change_pct": -0.1,
+    "turnover_yi": 2564.64,
+    "cons_num": 1000.0,
+    "pe": 25.75
+  },
+  {
+    "date": "2025-06-19",
+    "close": 6048.22,
+    "change_pct": -1.42,
+    "turnover_yi": 2708.27,
+    "cons_num": 1000.0,
+    "pe": 25.36
+  },
+  {
+    "date": "2025-06-20",
+    "close": 5999.59,
+    "change_pct": -0.8,
+    "turnover_yi": 2265.32,
+    "cons_num": 1000.0,
+    "pe": 25.16
+  },
+  {
+    "date": "2025-06-23",
+    "close": 6078.22,
+    "change_pct": 1.31,
+    "turnover_yi": 2399.95,
+    "cons_num": 1000.0,
+    "pe": 25.41
+  },
+  {
+    "date": "2025-06-24",
+    "close": 6194.67,
+    "change_pct": 1.92,
+    "turnover_yi": 3036.58,
+    "cons_num": 1000.0,
+    "pe": 25.89
+  },
+  {
+    "date": "2025-06-25",
+    "close": 6276.16,
+    "change_pct": 1.32,
+    "turnover_yi": 3349.98,
+    "cons_num": 1000.0,
+    "pe": 26.18
+  },
+  {
+    "date": "2025-06-26",
+    "close": 6247.79,
+    "change_pct": -0.45,
+    "turnover_yi": 3437.46,
+    "cons_num": 1000.0,
+    "pe": 26.07
+  },
+  {
+    "date": "2025-06-27",
+    "close": 6276.94,
+    "change_pct": 0.47,
+    "turnover_yi": 3304.55,
+    "cons_num": 1000.0,
+    "pe": 26.2
+  },
+  {
+    "date": "2025-06-30",
+    "close": 6356.18,
+    "change_pct": 1.26,
+    "turnover_yi": 3362.21,
+    "cons_num": 1000.0,
+    "pe": 26.51
+  },
+  {
+    "date": "2025-07-01",
+    "close": 6373.77,
+    "change_pct": 0.28,
+    "turnover_yi": 3343.02,
+    "cons_num": 1000.0,
+    "pe": 26.57
+  },
+  {
+    "date": "2025-07-02",
+    "close": 6309.48,
+    "change_pct": -1.01,
+    "turnover_yi": 2966.44,
+    "cons_num": 1000.0,
+    "pe": 26.33
+  },
+  {
+    "date": "2025-07-03",
+    "close": 6342.64,
+    "change_pct": 0.53,
+    "turnover_yi": 2704.92,
+    "cons_num": 1000.0,
+    "pe": 26.46
+  },
+  {
+    "date": "2025-07-04",
+    "close": 6312.2,
+    "change_pct": -0.48,
+    "turnover_yi": 3046.77,
+    "cons_num": 1000.0,
+    "pe": 26.32
+  },
+  {
+    "date": "2025-07-07",
+    "close": 6327.14,
+    "change_pct": 0.24,
+    "turnover_yi": 2648.35,
+    "cons_num": 1000.0,
+    "pe": 26.39
+  },
+  {
+    "date": "2025-07-08",
+    "close": 6407.7,
+    "change_pct": 1.27,
+    "turnover_yi": 3068.17,
+    "cons_num": 1000.0,
+    "pe": 26.69
+  },
+  {
+    "date": "2025-07-09",
+    "close": 6390.47,
+    "change_pct": -0.27,
+    "turnover_yi": 3031.96,
+    "cons_num": 1000.0,
+    "pe": 26.63
+  },
+  {
+    "date": "2025-07-10",
+    "close": 6406.57,
+    "change_pct": 0.25,
+    "turnover_yi": 2967.26,
+    "cons_num": 1000.0,
+    "pe": 26.68
+  },
+  {
+    "date": "2025-07-11",
+    "close": 6461.1,
+    "change_pct": 0.85,
+    "turnover_yi": 3520.66,
+    "cons_num": 1000.0,
+    "pe": 26.87
+  },
+  {
+    "date": "2025-07-14",
+    "close": 6462.31,
+    "change_pct": 0.02,
+    "turnover_yi": 3026.37,
+    "cons_num": 1000.0,
+    "pe": 26.92
+  },
+  {
+    "date": "2025-07-15",
+    "close": 6442.83,
+    "change_pct": -0.3,
+    "turnover_yi": 3473.78,
+    "cons_num": 1000.0,
+    "pe": 26.83
+  },
+  {
+    "date": "2025-07-16",
+    "close": 6462.06,
+    "change_pct": 0.3,
+    "turnover_yi": 3060.83,
+    "cons_num": 1000.0,
+    "pe": 26.94
+  },
+  {
+    "date": "2025-07-17",
+    "close": 6535.67,
+    "change_pct": 1.14,
+    "turnover_yi": 3259.84,
+    "cons_num": 1000.0,
+    "pe": 27.2
+  },
+  {
+    "date": "2025-07-18",
+    "close": 6552.07,
+    "change_pct": 0.25,
+    "turnover_yi": 3302.17,
+    "cons_num": 1000.0,
+    "pe": 27.27
+  },
+  {
+    "date": "2025-07-21",
+    "close": 6612.26,
+    "change_pct": 0.92,
+    "turnover_yi": 3599.08,
+    "cons_num": 1000.0,
+    "pe": 27.56
+  },
+  {
+    "date": "2025-07-22",
+    "close": 6637.1,
+    "change_pct": 0.38,
+    "turnover_yi": 3959.15,
+    "cons_num": 1000.0,
+    "pe": 27.71
+  },
+  {
+    "date": "2025-07-23",
+    "close": 6607.22,
+    "change_pct": -0.45,
+    "turnover_yi": 3783.3,
+    "cons_num": 1000.0,
+    "pe": 27.58
+  },
+  {
+    "date": "2025-07-24",
+    "close": 6701.12,
+    "change_pct": 1.42,
+    "turnover_yi": 3744.06,
+    "cons_num": 1000.0,
+    "pe": 27.94
+  },
+  {
+    "date": "2025-07-25",
+    "close": 6706.61,
+    "change_pct": 0.08,
+    "turnover_yi": 3631.4,
+    "cons_num": 1000.0,
+    "pe": 27.96
+  },
+  {
+    "date": "2025-07-28",
+    "close": 6729.98,
+    "change_pct": 0.35,
+    "turnover_yi": 3595.76,
+    "cons_num": 1000.0,
+    "pe": 28.0
+  },
+  {
+    "date": "2025-07-29",
+    "close": 6773.88,
+    "change_pct": 0.65,
+    "turnover_yi": 3837.04,
+    "cons_num": 1000.0,
+    "pe": 28.15
+  },
+  {
+    "date": "2025-07-30",
+    "close": 6718.48,
+    "change_pct": -0.82,
+    "turnover_yi": 3926.75,
+    "cons_num": 1000.0,
+    "pe": 27.93
+  },
+  {
+    "date": "2025-07-31",
+    "close": 6661.19,
+    "change_pct": -0.85,
+    "turnover_yi": 4018.22,
+    "cons_num": 1000.0,
+    "pe": 27.65
+  },
+  {
+    "date": "2025-08-01",
+    "close": 6670.47,
+    "change_pct": 0.14,
+    "turnover_yi": 3490.71,
+    "cons_num": 1000.0,
+    "pe": 27.69
+  },
+  {
+    "date": "2025-08-04",
+    "close": 6739.69,
+    "change_pct": 1.04,
+    "turnover_yi": 3295.55,
+    "cons_num": 1000.0,
+    "pe": 28.0
+  },
+  {
+    "date": "2025-08-05",
+    "close": 6787.48,
+    "change_pct": 0.71,
+    "turnover_yi": 3485.78,
+    "cons_num": 1000.0,
+    "pe": 28.22
+  },
+  {
+    "date": "2025-08-06",
+    "close": 6861.31,
+    "change_pct": 1.09,
+    "turnover_yi": 3990.56,
+    "cons_num": 1000.0,
+    "pe": 28.49
+  },
+  {
+    "date": "2025-08-07",
+    "close": 6862.15,
+    "change_pct": 0.01,
+    "turnover_yi": 4114.11,
+    "cons_num": 1000.0,
+    "pe": 28.49
+  },
+  {
+    "date": "2025-08-08",
+    "close": 6838.13,
+    "change_pct": -0.35,
+    "turnover_yi": 3815.45,
+    "cons_num": 1000.0,
+    "pe": 28.45
+  },
+  {
+    "date": "2025-08-11",
+    "close": 6943.94,
+    "change_pct": 1.55,
+    "turnover_yi": 4011.63,
+    "cons_num": 1000.0,
+    "pe": 28.83
+  },
+  {
+    "date": "2025-08-12",
+    "close": 6963.61,
+    "change_pct": 0.28,
+    "turnover_yi": 4099.23,
+    "cons_num": 1000.0,
+    "pe": 28.93
+  },
+  {
+    "date": "2025-08-13",
+    "close": 7064.33,
+    "change_pct": 1.45,
+    "turnover_yi": 4714.79,
+    "cons_num": 1000.0,
+    "pe": 29.33
+  },
+  {
+    "date": "2025-08-14",
+    "close": 6976.49,
+    "change_pct": -1.24,
+    "turnover_yi": 5136.04,
+    "cons_num": 1000.0,
+    "pe": 28.95
+  },
+  {
+    "date": "2025-08-15",
+    "close": 7117.5,
+    "change_pct": 2.02,
+    "turnover_yi": 4925.09,
+    "cons_num": 1000.0,
+    "pe": 29.49
+  },
+  {
+    "date": "2025-08-18",
+    "close": 7237.6,
+    "change_pct": 1.69,
+    "turnover_yi": 6068.67,
+    "cons_num": 1000.0,
+    "pe": 29.95
+  },
+  {
+    "date": "2025-08-19",
+    "close": 7242.85,
+    "change_pct": 0.07,
+    "turnover_yi": 5587.81,
+    "cons_num": 1000.0,
+    "pe": 29.95
+  },
+  {
+    "date": "2025-08-20",
+    "close": 7305.46,
+    "change_pct": 0.86,
+    "turnover_yi": 5175.21,
+    "cons_num": 1000.0,
+    "pe": 30.25
+  },
+  {
+    "date": "2025-08-21",
+    "close": 7253.34,
+    "change_pct": -0.71,
+    "turnover_yi": 5165.07,
+    "cons_num": 1000.0,
+    "pe": 30.06
+  },
+  {
+    "date": "2025-08-22",
+    "close": 7362.94,
+    "change_pct": 1.51,
+    "turnover_yi": 5277.66,
+    "cons_num": 1000.0,
+    "pe": 30.45
+  },
+  {
+    "date": "2025-08-25",
+    "close": 7477.73,
+    "change_pct": 1.56,
+    "turnover_yi": 6609.11,
+    "cons_num": 1000.0,
+    "pe": 30.83
+  },
+  {
+    "date": "2025-08-26",
+    "close": 7476.47,
+    "change_pct": -0.02,
+    "turnover_yi": 5733.43,
+    "cons_num": 1000.0,
+    "pe": 30.83
+  },
+  {
+    "date": "2025-08-27",
+    "close": 7336.5,
+    "change_pct": -1.87,
+    "turnover_yi": 6727.84,
+    "cons_num": 1000.0,
+    "pe": 30.27
+  },
+  {
+    "date": "2025-08-28",
+    "close": 7447.11,
+    "change_pct": 1.51,
+    "turnover_yi": 6317.12,
+    "cons_num": 1000.0,
+    "pe": 30.68
+  },
+  {
+    "date": "2025-08-29",
+    "close": 7438.68,
+    "change_pct": -0.11,
+    "turnover_yi": 5650.59,
+    "cons_num": 1000.0,
+    "pe": 30.68
+  },
+  {
+    "date": "2025-09-01",
+    "close": 7501.15,
+    "change_pct": 0.84,
+    "turnover_yi": 5645.68,
+    "cons_num": 1000.0,
+    "pe": 32.0
+  },
+  {
+    "date": "2025-09-02",
+    "close": 7313.88,
+    "change_pct": -2.5,
+    "turnover_yi": 5985.14,
+    "cons_num": 1000.0,
+    "pe": 31.27
+  },
+  {
+    "date": "2025-09-03",
+    "close": 7206.88,
+    "change_pct": -1.46,
+    "turnover_yi": 4866.67,
+    "cons_num": 1000.0,
+    "pe": 30.83
+  },
+  {
+    "date": "2025-09-04",
+    "close": 7041.15,
+    "change_pct": -2.3,
+    "turnover_yi": 4885.95,
+    "cons_num": 1000.0,
+    "pe": 30.19
+  },
+  {
+    "date": "2025-09-05",
+    "close": 7245.67,
+    "change_pct": 2.9,
+    "turnover_yi": 4588.43,
+    "cons_num": 1000.0,
+    "pe": 31.01
+  },
+  {
+    "date": "2025-09-08",
+    "close": 7311.03,
+    "change_pct": 0.9,
+    "turnover_yi": 4955.41,
+    "cons_num": 1000.0,
+    "pe": 31.33
+  },
+  {
+    "date": "2025-09-09",
+    "close": 7226.03,
+    "change_pct": -1.16,
+    "turnover_yi": 4319.29,
+    "cons_num": 1000.0,
+    "pe": 31.0
+  },
+  {
+    "date": "2025-09-10",
+    "close": 7230.17,
+    "change_pct": 0.06,
+    "turnover_yi": 3961.05,
+    "cons_num": 1000.0,
+    "pe": 31.02
+  },
+  {
+    "date": "2025-09-11",
+    "close": 7399.89,
+    "change_pct": 2.35,
+    "turnover_yi": 4862.37,
+    "cons_num": 1000.0,
+    "pe": 31.68
+  },
+  {
+    "date": "2025-09-12",
+    "close": 7422.88,
+    "change_pct": 0.31,
+    "turnover_yi": 5088.28,
+    "cons_num": 1000.0,
+    "pe": 31.77
+  },
+  {
+    "date": "2025-09-15",
+    "close": 7415.57,
+    "change_pct": -0.1,
+    "turnover_yi": 4751.05,
+    "cons_num": 1000.0,
+    "pe": 31.72
+  },
+  {
+    "date": "2025-09-16",
+    "close": 7483.63,
+    "change_pct": 0.92,
+    "turnover_yi": 4747.34,
+    "cons_num": 1000.0,
+    "pe": 31.99
+  },
+  {
+    "date": "2025-09-17",
+    "close": 7554.81,
+    "change_pct": 0.95,
+    "turnover_yi": 4932.96,
+    "cons_num": 1000.0,
+    "pe": 32.28
+  },
+  {
+    "date": "2025-09-18",
+    "close": 7476.4,
+    "change_pct": -1.04,
+    "turnover_yi": 6540.23,
+    "cons_num": 1000.0,
+    "pe": 32.0
+  },
+  {
+    "date": "2025-09-19",
+    "close": 7438.19,
+    "change_pct": -0.51,
+    "turnover_yi": 4832.03,
+    "cons_num": 1000.0,
+    "pe": 31.88
+  },
+  {
+    "date": "2025-09-22",
+    "close": 7489.48,
+    "change_pct": 0.69,
+    "turnover_yi": 4405.15,
+    "cons_num": 1000.0,
+    "pe": 32.04
+  },
+  {
+    "date": "2025-09-23",
+    "close": 7408.07,
+    "change_pct": -1.09,
+    "turnover_yi": 5039.6,
+    "cons_num": 1000.0,
+    "pe": 31.77
+  },
+  {
+    "date": "2025-09-24",
+    "close": 7534.22,
+    "change_pct": 1.7,
+    "turnover_yi": 4943.98,
+    "cons_num": 1000.0,
+    "pe": 32.28
+  },
+  {
+    "date": "2025-09-25",
+    "close": 7506.51,
+    "change_pct": -0.37,
+    "turnover_yi": 4647.45,
+    "cons_num": 1000.0,
+    "pe": 32.16
+  },
+  {
+    "date": "2025-09-26",
+    "close": 7397.59,
+    "change_pct": -1.45,
+    "turnover_yi": 4368.63,
+    "cons_num": 1000.0,
+    "pe": 31.74
+  },
+  {
+    "date": "2025-09-29",
+    "close": 7497.83,
+    "change_pct": 1.36,
+    "turnover_yi": 4195.35,
+    "cons_num": 1000.0,
+    "pe": 32.12
+  },
+  {
+    "date": "2025-09-30",
+    "close": 7574.96,
+    "change_pct": 1.03,
+    "turnover_yi": 4426.4,
+    "cons_num": 1000.0,
+    "pe": 32.39
+  },
+  {
+    "date": "2025-10-09",
+    "close": 7648.05,
+    "change_pct": 0.96,
+    "turnover_yi": 5305.0,
+    "cons_num": 1000.0,
+    "pe": 32.72
+  },
+  {
+    "date": "2025-10-10",
+    "close": 7533.82,
+    "change_pct": -1.49,
+    "turnover_yi": 4857.04,
+    "cons_num": 1000.0,
+    "pe": 32.38
+  },
+  {
+    "date": "2025-10-13",
+    "close": 7519.76,
+    "change_pct": -0.19,
+    "turnover_yi": 4709.91,
+    "cons_num": 1000.0,
+    "pe": 32.28
+  },
+  {
+    "date": "2025-10-14",
+    "close": 7373.15,
+    "change_pct": -1.95,
+    "turnover_yi": 5066.9,
+    "cons_num": 1000.0,
+    "pe": 31.71
+  },
+  {
+    "date": "2025-10-15",
+    "close": 7483.45,
+    "change_pct": 1.5,
+    "turnover_yi": 4037.98,
+    "cons_num": 1000.0,
+    "pe": 32.16
+  },
+  {
+    "date": "2025-10-16",
+    "close": 7401.84,
+    "change_pct": -1.09,
+    "turnover_yi": 3742.97,
+    "cons_num": 1000.0,
+    "pe": 31.82
+  },
+  {
+    "date": "2025-10-17",
+    "close": 7185.48,
+    "change_pct": -2.92,
+    "turnover_yi": 3838.75,
+    "cons_num": 1000.0,
+    "pe": 30.94
+  },
+  {
+    "date": "2025-10-20",
+    "close": 7239.18,
+    "change_pct": 0.75,
+    "turnover_yi": 3284.45,
+    "cons_num": 1000.0,
+    "pe": 31.15
+  },
+  {
+    "date": "2025-10-21",
+    "close": 7344.05,
+    "change_pct": 1.45,
+    "turnover_yi": 3481.59,
+    "cons_num": 1000.0,
+    "pe": 31.6
+  },
+  {
+    "date": "2025-10-22",
+    "close": 7312.21,
+    "change_pct": -0.43,
+    "turnover_yi": 3321.81,
+    "cons_num": 1000.0,
+    "pe": 31.46
+  },
+  {
+    "date": "2025-10-23",
+    "close": 7308.1,
+    "change_pct": -0.06,
+    "turnover_yi": 3285.75,
+    "cons_num": 1000.0,
+    "pe": 31.46
+  },
+  {
+    "date": "2025-10-24",
+    "close": 7419.24,
+    "change_pct": 1.52,
+    "turnover_yi": 3974.73,
+    "cons_num": 1000.0,
+    "pe": 31.87
+  },
+  {
+    "date": "2025-10-27",
+    "close": 7495.38,
+    "change_pct": 1.03,
+    "turnover_yi": 4581.7,
+    "cons_num": 1000.0,
+    "pe": 32.21
+  },
+  {
+    "date": "2025-10-28",
+    "close": 7479.22,
+    "change_pct": -0.22,
+    "turnover_yi": 4310.16,
+    "cons_num": 1000.0,
+    "pe": 32.15
+  },
+  {
+    "date": "2025-10-29",
+    "close": 7569.12,
+    "change_pct": 1.2,
+    "turnover_yi": 4391.62,
+    "cons_num": 1000.0,
+    "pe": 32.55
+  },
+  {
+    "date": "2025-10-30",
+    "close": 7485.08,
+    "change_pct": -1.11,
+    "turnover_yi": 4785.07,
+    "cons_num": 1000.0,
+    "pe": 32.15
+  },
+  {
+    "date": "2025-10-31",
+    "close": 7506.67,
+    "change_pct": 0.29,
+    "turnover_yi": 4755.88,
+    "cons_num": 1000.0,
+    "pe": 32.18
+  },
+  {
+    "date": "2025-11-03",
+    "close": 7538.12,
+    "change_pct": 0.42,
+    "turnover_yi": 4324.23,
+    "cons_num": 1000.0,
+    "pe": 32.28
+  },
+  {
+    "date": "2025-11-04",
+    "close": 7435.73,
+    "change_pct": -1.36,
+    "turnover_yi": 3816.79,
+    "cons_num": 1000.0,
+    "pe": 31.86
+  },
+  {
+    "date": "2025-11-05",
+    "close": 7464.86,
+    "change_pct": 0.39,
+    "turnover_yi": 3733.52,
+    "cons_num": 1000.0,
+    "pe": 32.01
+  },
+  {
+    "date": "2025-11-06",
+    "close": 7551.83,
+    "change_pct": 1.17,
+    "turnover_yi": 4051.69,
+    "cons_num": 1000.0,
+    "pe": 32.39
+  },
+  {
+    "date": "2025-11-07",
+    "close": 7541.88,
+    "change_pct": -0.13,
+    "turnover_yi": 4196.11,
+    "cons_num": 1000.0,
+    "pe": 32.33
+  },
+  {
+    "date": "2025-11-10",
+    "close": 7563.25,
+    "change_pct": 0.28,
+    "turnover_yi": 4337.98,
+    "cons_num": 1000.0,
+    "pe": 32.44
+  },
+  {
+    "date": "2025-11-11",
+    "close": 7540.79,
+    "change_pct": -0.3,
+    "turnover_yi": 4048.67,
+    "cons_num": 1000.0,
+    "pe": 32.34
+  },
+  {
+    "date": "2025-11-12",
+    "close": 7486.38,
+    "change_pct": -0.72,
+    "turnover_yi": 3904.82,
+    "cons_num": 1000.0,
+    "pe": 32.11
+  },
+  {
+    "date": "2025-11-13",
+    "close": 7590.58,
+    "change_pct": 1.39,
+    "turnover_yi": 4205.96,
+    "cons_num": 1000.0,
+    "pe": 32.5
+  },
+  {
+    "date": "2025-11-14",
+    "close": 7502.76,
+    "change_pct": -1.16,
+    "turnover_yi": 4062.93,
+    "cons_num": 1000.0,
+    "pe": 32.14
+  },
+  {
+    "date": "2025-11-17",
+    "close": 7523.08,
+    "change_pct": 0.27,
+    "turnover_yi": 3913.18,
+    "cons_num": 1000.0,
+    "pe": 32.15
+  },
+  {
+    "date": "2025-11-18",
+    "close": 7448.1,
+    "change_pct": -1.0,
+    "turnover_yi": 4180.65,
+    "cons_num": 1000.0,
+    "pe": 31.81
+  },
+  {
+    "date": "2025-11-19",
+    "close": 7387.21,
+    "change_pct": -0.82,
+    "turnover_yi": 3671.73,
+    "cons_num": 1000.0,
+    "pe": 31.59
+  },
+  {
+    "date": "2025-11-20",
+    "close": 7340.41,
+    "change_pct": -0.63,
+    "turnover_yi": 3567.12,
+    "cons_num": 1000.0,
+    "pe": 31.39
+  },
+  {
+    "date": "2025-11-21",
+    "close": 7067.7,
+    "change_pct": -3.72,
+    "turnover_yi": 4086.72,
+    "cons_num": 1000.0,
+    "pe": 30.29
+  },
+  {
+    "date": "2025-11-24",
+    "close": 7156.41,
+    "change_pct": 1.26,
+    "turnover_yi": 3689.93,
+    "cons_num": 1000.0,
+    "pe": 30.64
+  },
+  {
+    "date": "2025-11-25",
+    "close": 7249.95,
+    "change_pct": 1.31,
+    "turnover_yi": 4041.74,
+    "cons_num": 1000.0,
+    "pe": 31.0
+  },
+  {
+    "date": "2025-11-26",
+    "close": 7248.45,
+    "change_pct": -0.02,
+    "turnover_yi": 3769.64,
+    "cons_num": 1000.0,
+    "pe": 30.98
+  },
+  {
+    "date": "2025-11-27",
+    "close": 7257.45,
+    "change_pct": 0.12,
+    "turnover_yi": 3656.26,
+    "cons_num": 1000.0,
+    "pe": 30.97
+  },
+  {
+    "date": "2025-11-28",
+    "close": 7334.21,
+    "change_pct": 1.06,
+    "turnover_yi": 3421.85,
+    "cons_num": 1000.0,
+    "pe": 31.32
+  },
+  {
+    "date": "2025-12-01",
+    "close": 7386.68,
+    "change_pct": 0.72,
+    "turnover_yi": 3923.2,
+    "cons_num": 1000.0,
+    "pe": 31.55
+  },
+  {
+    "date": "2025-12-02",
+    "close": 7313.18,
+    "change_pct": -1.0,
+    "turnover_yi": 3202.19,
+    "cons_num": 1000.0,
+    "pe": 31.24
+  },
+  {
+    "date": "2025-12-03",
+    "close": 7248.27,
+    "change_pct": -0.89,
+    "turnover_yi": 3350.34,
+    "cons_num": 1000.0,
+    "pe": 31.05
+  },
+  {
+    "date": "2025-12-04",
+    "close": 7248.66,
+    "change_pct": 0.01,
+    "turnover_yi": 3113.16,
+    "cons_num": 1000.0,
+    "pe": 31.03
+  },
+  {
+    "date": "2025-12-05",
+    "close": 7342.49,
+    "change_pct": 1.29,
+    "turnover_yi": 3528.06,
+    "cons_num": 1000.0,
+    "pe": 31.42
+  },
+  {
+    "date": "2025-12-08",
+    "close": 7423.05,
+    "change_pct": 1.1,
+    "turnover_yi": 4184.75,
+    "cons_num": 1000.0,
+    "pe": 31.7
+  },
+  {
+    "date": "2025-12-09",
+    "close": 7380.58,
+    "change_pct": -0.57,
+    "turnover_yi": 3923.13,
+    "cons_num": 1000.0,
+    "pe": 31.54
+  },
+  {
+    "date": "2025-12-10",
+    "close": 7408.24,
+    "change_pct": 0.37,
+    "turnover_yi": 3602.45,
+    "cons_num": 1000.0,
+    "pe": 31.68
+  },
+  {
+    "date": "2025-12-11",
+    "close": 7312.0,
+    "change_pct": -1.3,
+    "turnover_yi": 3819.34,
+    "cons_num": 1000.0,
+    "pe": 31.29
+  },
+  {
+    "date": "2025-12-12",
+    "close": 7370.94,
+    "change_pct": 0.81,
+    "turnover_yi": 4227.79,
+    "cons_num": 1000.0,
+    "pe": 31.58
+  },
+  {
+    "date": "2025-12-15",
+    "close": 7309.08,
+    "change_pct": -0.84,
+    "turnover_yi": 3726.59,
+    "cons_num": 1000.0,
+    "pe": 31.4
+  },
+  {
+    "date": "2025-12-16",
+    "close": 7181.62,
+    "change_pct": -1.74,
+    "turnover_yi": 3616.22,
+    "cons_num": 1000.0,
+    "pe": 30.88
+  },
+  {
+    "date": "2025-12-17",
+    "close": 7288.74,
+    "change_pct": 1.49,
+    "turnover_yi": 3662.64,
+    "cons_num": 1000.0,
+    "pe": 31.33
+  },
+  {
+    "date": "2025-12-18",
+    "close": 7272.4,
+    "change_pct": -0.22,
+    "turnover_yi": 3489.84,
+    "cons_num": 1000.0,
+    "pe": 31.31
+  },
+  {
+    "date": "2025-12-19",
+    "close": 7329.81,
+    "change_pct": 0.79,
+    "turnover_yi": 3623.45,
+    "cons_num": 1000.0,
+    "pe": 31.57
+  },
+  {
+    "date": "2025-12-22",
+    "close": 7408.35,
+    "change_pct": 1.07,
+    "turnover_yi": 3811.86,
+    "cons_num": 1000.0,
+    "pe": 31.9
+  },
+  {
+    "date": "2025-12-23",
+    "close": 7392.42,
+    "change_pct": -0.22,
+    "turnover_yi": 3971.82,
+    "cons_num": 1000.0,
+    "pe": 31.9
+  },
+  {
+    "date": "2025-12-24",
+    "close": 7506.38,
+    "change_pct": 1.54,
+    "turnover_yi": 4062.86,
+    "cons_num": 1000.0,
+    "pe": 32.33
+  },
+  {
+    "date": "2025-12-25",
+    "close": 7579.38,
+    "change_pct": 0.97,
+    "turnover_yi": 4344.19,
+    "cons_num": 1000.0,
+    "pe": 32.61
+  },
+  {
+    "date": "2025-12-26",
+    "close": 7605.53,
+    "change_pct": 0.35,
+    "turnover_yi": 4736.66,
+    "cons_num": 1000.0,
+    "pe": 32.66
+  },
+  {
+    "date": "2025-12-29",
+    "close": 7594.16,
+    "change_pct": -0.15,
+    "turnover_yi": 4668.73,
+    "cons_num": 1000.0,
+    "pe": 32.63
+  },
+  {
+    "date": "2025-12-30",
+    "close": 7597.3,
+    "change_pct": 0.04,
+    "turnover_yi": 4680.24,
+    "cons_num": 1000.0,
+    "pe": 32.64
+  },
+  {
+    "date": "2025-12-31",
+    "close": 7595.28,
+    "change_pct": -0.03,
+    "turnover_yi": 4406.72,
+    "cons_num": 1000.0,
+    "pe": 32.62
+  },
+  {
+    "date": "2026-01-05",
+    "close": 7753.88,
+    "change_pct": 2.09,
+    "turnover_yi": 5422.31,
+    "cons_num": 1000.0,
+    "pe": 33.21
+  },
+  {
+    "date": "2026-01-06",
+    "close": 7864.9,
+    "change_pct": 1.43,
+    "turnover_yi": 5808.15,
+    "cons_num": 1000.0,
+    "pe": 33.65
+  },
+  {
+    "date": "2026-01-07",
+    "close": 7906.42,
+    "change_pct": 0.53,
+    "turnover_yi": 6179.17,
+    "cons_num": 1000.0,
+    "pe": 33.83
+  },
+  {
+    "date": "2026-01-08",
+    "close": 7971.59,
+    "change_pct": 0.82,
+    "turnover_yi": 6053.89,
+    "cons_num": 1000.0,
+    "pe": 34.08
+  },
+  {
+    "date": "2026-01-09",
+    "close": 8129.18,
+    "change_pct": 1.98,
+    "turnover_yi": 7053.23,
+    "cons_num": 1000.0,
+    "pe": 34.68
+  },
+  {
+    "date": "2026-01-12",
+    "close": 8357.01,
+    "change_pct": 2.8,
+    "turnover_yi": 8275.65,
+    "cons_num": 1000.0,
+    "pe": 35.37
+  },
+  {
+    "date": "2026-01-13",
+    "close": 8203.13,
+    "change_pct": -1.84,
+    "turnover_yi": 8246.52,
+    "cons_num": 1000.0,
+    "pe": 34.78
+  },
+  {
+    "date": "2026-01-14",
+    "close": 8257.17,
+    "change_pct": 0.66,
+    "turnover_yi": 8842.81,
+    "cons_num": 1000.0,
+    "pe": 34.97
+  },
+  {
+    "date": "2026-01-15",
+    "close": 8240.78,
+    "change_pct": -0.2,
+    "turnover_yi": 6386.6,
+    "cons_num": 1000.0,
+    "pe": 35.04
+  },
+  {
+    "date": "2026-01-16",
+    "close": 8232.73,
+    "change_pct": -0.1,
+    "turnover_yi": 6334.11,
+    "cons_num": 1000.0,
+    "pe": 35.13
+  },
+  {
+    "date": "2026-01-19",
+    "close": 8265.65,
+    "change_pct": 0.4,
+    "turnover_yi": 5816.76,
+    "cons_num": 1000.0,
+    "pe": 35.38
+  },
+  {
+    "date": "2026-01-20",
+    "close": 8182.75,
+    "change_pct": -1.0,
+    "turnover_yi": 5790.37,
+    "cons_num": 1000.0,
+    "pe": 35.11
+  },
+  {
+    "date": "2026-01-21",
+    "close": 8247.68,
+    "change_pct": 0.79,
+    "turnover_yi": 5647.21,
+    "cons_num": 1000.0,
+    "pe": 35.45
+  },
+  {
+    "date": "2026-01-22",
+    "close": 8309.35,
+    "change_pct": 0.75,
+    "turnover_yi": 5718.06,
+    "cons_num": 1000.0,
+    "pe": 35.68
+  },
+  {
+    "date": "2026-01-23",
+    "close": 8470.74,
+    "change_pct": 1.94,
+    "turnover_yi": 6819.48,
+    "cons_num": 1000.0,
+    "pe": 36.26
+  },
+  {
+    "date": "2026-01-26",
+    "close": 8365.43,
+    "change_pct": -1.24,
+    "turnover_yi": 7031.82,
+    "cons_num": 1000.0,
+    "pe": 35.89
+  },
+  {
+    "date": "2026-01-27",
+    "close": 8382.15,
+    "change_pct": 0.2,
+    "turnover_yi": 6302.08,
+    "cons_num": 1000.0,
+    "pe": 35.97
+  },
+  {
+    "date": "2026-01-28",
+    "close": 8399.79,
+    "change_pct": 0.21,
+    "turnover_yi": 6273.57,
+    "cons_num": 1000.0,
+    "pe": 36.14
+  },
+  {
+    "date": "2026-01-29",
+    "close": 8332.21,
+    "change_pct": -0.8,
+    "turnover_yi": 6777.36,
+    "cons_num": 1000.0,
+    "pe": 35.84
+  },
+  {
+    "date": "2026-01-30",
+    "close": 8254.86,
+    "change_pct": -0.93,
+    "turnover_yi": 5967.49,
+    "cons_num": 1000.0,
+    "pe": 35.6
+  },
+  {
+    "date": "2026-02-02",
+    "close": 7975.43,
+    "change_pct": -3.39,
+    "turnover_yi": 4989.41,
+    "cons_num": 1000.0,
+    "pe": 34.43
+  },
+  {
+    "date": "2026-02-03",
+    "close": 8209.1,
+    "change_pct": 2.93,
+    "turnover_yi": 5257.6,
+    "cons_num": 1000.0,
+    "pe": 35.39
+  },
+  {
+    "date": "2026-02-04",
+    "close": 8207.12,
+    "change_pct": -0.02,
+    "turnover_yi": 5162.15,
+    "cons_num": 1000.0,
+    "pe": 35.38
+  },
+  {
+    "date": "2026-02-05",
+    "close": 8068.08,
+    "change_pct": -1.69,
+    "turnover_yi": 4409.65,
+    "cons_num": 1000.0,
+    "pe": 34.75
+  },
+  {
+    "date": "2026-02-06",
+    "close": 8051.57,
+    "change_pct": -0.2,
+    "turnover_yi": 4445.9,
+    "cons_num": 1000.0,
+    "pe": 34.68
+  },
+  {
+    "date": "2026-02-09",
+    "close": 8233.78,
+    "change_pct": 2.26,
+    "turnover_yi": 4825.57,
+    "cons_num": 1000.0,
+    "pe": 35.39
+  },
+  {
+    "date": "2026-02-10",
+    "close": 8250.3,
+    "change_pct": 0.2,
+    "turnover_yi": 4750.51,
+    "cons_num": 1000.0,
+    "pe": 35.45
+  },
+  {
+    "date": "2026-02-11",
+    "close": 8239.51,
+    "change_pct": -0.13,
+    "turnover_yi": 4380.65,
+    "cons_num": 1000.0,
+    "pe": 35.49
+  },
+  {
+    "date": "2026-02-12",
+    "close": 8314.83,
+    "change_pct": 0.91,
+    "turnover_yi": 4678.6,
+    "cons_num": 1000.0,
+    "pe": 35.84
+  },
+  {
+    "date": "2026-02-13",
+    "close": 8204.83,
+    "change_pct": -1.32,
+    "turnover_yi": 4389.24,
+    "cons_num": 1000.0,
+    "pe": 35.4
+  },
+  {
+    "date": "2026-02-24",
+    "close": 8299.77,
+    "change_pct": 1.16,
+    "turnover_yi": 4695.16,
+    "cons_num": 1000.0,
+    "pe": 35.91
+  },
+  {
+    "date": "2026-02-25",
+    "close": 8426.33,
+    "change_pct": 1.52,
+    "turnover_yi": 5331.41,
+    "cons_num": 1000.0,
+    "pe": 36.48
+  },
+  {
+    "date": "2026-02-26",
+    "close": 8490.62,
+    "change_pct": 0.76,
+    "turnover_yi": 5711.86,
+    "cons_num": 1000.0,
+    "pe": 36.78
+  },
+  {
+    "date": "2026-02-27",
+    "close": 8560.84,
+    "change_pct": 0.83,
+    "turnover_yi": 5495.74,
+    "cons_num": 1000.0,
+    "pe": 37.02
+  },
+  {
+    "date": "2026-03-02",
+    "close": 8476.97,
+    "change_pct": -0.98,
+    "turnover_yi": 6590.07,
+    "cons_num": 1000.0,
+    "pe": 36.77
+  },
+  {
+    "date": "2026-03-03",
+    "close": 8142.45,
+    "change_pct": -3.95,
+    "turnover_yi": 6648.64,
+    "cons_num": 1000.0,
+    "pe": 35.45
+  },
+  {
+    "date": "2026-03-04",
+    "close": 8094.52,
+    "change_pct": -0.59,
+    "turnover_yi": 5027.02,
+    "cons_num": 1000.0,
+    "pe": 35.2
+  },
+  {
+    "date": "2026-03-05",
+    "close": 8171.12,
+    "change_pct": 0.95,
+    "turnover_yi": 5087.29,
+    "cons_num": 1000.0,
+    "pe": 35.46
+  },
+  {
+    "date": "2026-03-06",
+    "close": 8248.86,
+    "change_pct": 0.95,
+    "turnover_yi": 4741.28,
+    "cons_num": 1000.0,
+    "pe": 35.76
+  },
+  {
+    "date": "2026-03-09",
+    "close": 8203.87,
+    "change_pct": -0.55,
+    "turnover_yi": 5687.61,
+    "cons_num": 1000.0,
+    "pe": 35.49
+  },
+  {
+    "date": "2026-03-10",
+    "close": 8350.09,
+    "change_pct": 1.78,
+    "turnover_yi": 5335.11,
+    "cons_num": 1000.0,
+    "pe": 36.12
+  },
+  {
+    "date": "2026-03-11",
+    "close": 8363.53,
+    "change_pct": 0.16,
+    "turnover_yi": 5492.67,
+    "cons_num": 1000.0,
+    "pe": 36.17
+  },
+  {
+    "date": "2026-03-12",
+    "close": 8335.91,
+    "change_pct": -0.33,
+    "turnover_yi": 5319.66,
+    "cons_num": 1000.0,
+    "pe": 36.04
+  },
+  {
+    "date": "2026-03-13",
+    "close": 8214.29,
+    "change_pct": -1.46,
+    "turnover_yi": 5233.0,
+    "cons_num": 1000.0,
+    "pe": 35.55
+  },
+  {
+    "date": "2026-03-16",
+    "close": 8211.35,
+    "change_pct": -0.04,
+    "turnover_yi": 4891.25,
+    "cons_num": 1000.0,
+    "pe": 35.48
+  },
+  {
+    "date": "2026-03-17",
+    "close": 8019.86,
+    "change_pct": -2.33,
+    "turnover_yi": 4527.54,
+    "cons_num": 1000.0,
+    "pe": 34.62
+  },
+  {
+    "date": "2026-03-18",
+    "close": 8096.59,
+    "change_pct": 0.96,
+    "turnover_yi": 4198.93,
+    "cons_num": 1000.0,
+    "pe": 34.91
+  },
+  {
+    "date": "2026-03-19",
+    "close": 7909.23,
+    "change_pct": -2.31,
+    "turnover_yi": 4438.07,
+    "cons_num": 1000.0,
+    "pe": 34.08
+  },
+  {
+    "date": "2026-03-20",
+    "close": 7783.43,
+    "change_pct": -1.59,
+    "turnover_yi": 4861.14,
+    "cons_num": 1000.0,
+    "pe": 33.63
+  },
+  {
+    "date": "2026-03-23",
+    "close": 7409.11,
+    "change_pct": -4.81,
+    "turnover_yi": 5059.38,
+    "cons_num": 1000.0,
+    "pe": 32.03
+  },
+  {
+    "date": "2026-03-24",
+    "close": 7600.86,
+    "change_pct": 2.59,
+    "turnover_yi": 4324.17,
+    "cons_num": 1000.0,
+    "pe": 32.87
+  },
+  {
+    "date": "2026-03-25",
+    "close": 7751.18,
+    "change_pct": 1.98,
+    "turnover_yi": 4710.83,
+    "cons_num": 1000.0,
+    "pe": 33.54
+  },
+  {
+    "date": "2026-03-26",
+    "close": 7639.38,
+    "change_pct": -1.44,
+    "turnover_yi": 4040.53,
+    "cons_num": 1000.0,
+    "pe": 33.1
+  },
+  {
+    "date": "2026-03-27",
+    "close": 7746.31,
+    "change_pct": 1.4,
+    "turnover_yi": 4038.04,
+    "cons_num": 1000.0,
+    "pe": 33.51
+  },
+  {
+    "date": "2026-03-30",
+    "close": 7767.93,
+    "change_pct": 0.28,
+    "turnover_yi": 4119.74,
+    "cons_num": 1000.0,
+    "pe": 33.63
+  },
+  {
+    "date": "2026-03-31",
+    "close": 7619.85,
+    "change_pct": -1.91,
+    "turnover_yi": 4046.52,
+    "cons_num": 1000.0,
+    "pe": 33.03
+  },
+  {
+    "date": "2026-04-01",
+    "close": 7764.15,
+    "change_pct": 1.89,
+    "turnover_yi": 4200.61,
+    "cons_num": 1000.0,
+    "pe": 33.63
+  },
+  {
+    "date": "2026-04-02",
+    "close": 7623.42,
+    "change_pct": -1.81,
+    "turnover_yi": 3886.77,
+    "cons_num": 1000.0,
+    "pe": 33.08
+  },
+  {
+    "date": "2026-04-03",
+    "close": 7536.6,
+    "change_pct": -1.14,
+    "turnover_yi": 3543.79,
+    "cons_num": 1000.0,
+    "pe": 32.72
+  },
+  {
+    "date": "2026-04-07",
+    "close": 7606.02,
+    "change_pct": 0.92,
+    "turnover_yi": 3437.72,
+    "cons_num": 1000.0,
+    "pe": 33.01
+  },
+  {
+    "date": "2026-04-08",
+    "close": 7955.77,
+    "change_pct": 4.6,
+    "turnover_yi": 5206.58,
+    "cons_num": 1000.0,
+    "pe": 34.44
+  },
+  {
+    "date": "2026-04-09",
+    "close": 7921.45,
+    "change_pct": -0.43,
+    "turnover_yi": 4663.54,
+    "cons_num": 1000.0,
+    "pe": 34.33
+  },
+  {
+    "date": "2026-04-10",
+    "close": 7998.23,
+    "change_pct": 0.97,
+    "turnover_yi": 4949.92,
+    "cons_num": 1000.0,
+    "pe": 34.62
+  },
+  {
+    "date": "2026-04-13",
+    "close": 8025.57,
+    "change_pct": 0.34,
+    "turnover_yi": 4524.32,
+    "cons_num": 1000.0,
+    "pe": 34.7
+  },
+  {
+    "date": "2026-04-14",
+    "close": 8144.76,
+    "change_pct": 1.49,
+    "turnover_yi": 5094.65,
+    "cons_num": 1000.0,
+    "pe": 35.2
+  },
+  {
+    "date": "2026-04-15",
+    "close": 8106.16,
+    "change_pct": -0.47,
+    "turnover_yi": 5208.49,
+    "cons_num": 1000.0,
+    "pe": 35.06
+  },
+  {
+    "date": "2026-04-16",
+    "close": 8232.98,
+    "change_pct": 1.56,
+    "turnover_yi": 5049.35,
+    "cons_num": 1000.0,
+    "pe": 35.59
+  },
+  {
+    "date": "2026-04-17",
+    "close": 8307.44,
+    "change_pct": 0.9,
+    "turnover_yi": 5304.41,
+    "cons_num": 1000.0,
+    "pe": 35.88
+  },
+  {
+    "date": "2026-04-20",
+    "close": 8357.81,
+    "change_pct": 0.61,
+    "turnover_yi": 5596.65,
+    "cons_num": 1000.0,
+    "pe": 36.13
+  },
+  {
+    "date": "2026-04-21",
+    "close": 8351.16,
+    "change_pct": -0.08,
+    "turnover_yi": 5219.02,
+    "cons_num": 1000.0,
+    "pe": 36.16
+  },
+  {
+    "date": "2026-04-22",
+    "close": 8481.24,
+    "change_pct": 1.56,
+    "turnover_yi": 5583.9,
+    "cons_num": 1000.0,
+    "pe": 36.64
+  },
+  {
+    "date": "2026-04-23",
+    "close": 8362.74,
+    "change_pct": -1.4,
+    "turnover_yi": 6236.97,
+    "cons_num": 1000.0,
+    "pe": 36.12
+  },
+  {
+    "date": "2026-04-24",
+    "close": 8304.14,
+    "change_pct": -0.7,
+    "turnover_yi": 5662.82,
+    "cons_num": 1000.0,
+    "pe": 35.82
+  },
+  {
+    "date": "2026-04-27",
+    "close": 8338.73,
+    "change_pct": 0.42,
+    "turnover_yi": 5447.36,
+    "cons_num": 1000.0,
+    "pe": 35.99
+  },
+  {
+    "date": "2026-04-28",
+    "close": 8226.69,
+    "change_pct": -1.34,
+    "turnover_yi": 5492.02,
+    "cons_num": 1000.0,
+    "pe": 35.6
+  },
+  {
+    "date": "2026-04-29",
+    "close": 8343.07,
+    "change_pct": 1.41,
+    "turnover_yi": 5571.43,
+    "cons_num": 1000.0,
+    "pe": 36.09
+  },
+  {
+    "date": "2026-04-30",
+    "close": 8381.95,
+    "change_pct": 0.47,
+    "turnover_yi": 5959.82,
+    "cons_num": 1000.0,
+    "pe": 36.23
+  },
+  {
+    "date": "2026-05-06",
+    "close": 8574.56,
+    "change_pct": 2.3,
+    "turnover_yi": 6909.61,
+    "cons_num": 1000.0,
+    "pe": 36.9
+  },
+  {
+    "date": "2026-05-07",
+    "close": 8714.51,
+    "change_pct": 1.63,
+    "turnover_yi": 6876.08,
+    "cons_num": 1000.0,
+    "pe": 37.53
+  },
+  {
+    "date": "2026-05-08",
+    "close": 8741.15,
+    "change_pct": 0.31,
+    "turnover_yi": 6567.47,
+    "cons_num": 1000.0,
+    "pe": 37.64
+  },
+  {
+    "date": "2026-05-11",
+    "close": 8866.78,
+    "change_pct": 1.44,
+    "turnover_yi": 7425.41,
+    "cons_num": 1000.0,
+    "pe": 38.21
+  },
+  {
+    "date": "2026-05-12",
+    "close": 8821.89,
+    "change_pct": -0.51,
+    "turnover_yi": 6834.58,
+    "cons_num": 1000.0,
+    "pe": 38.07
+  },
+  {
+    "date": "2026-05-13",
+    "close": 8955.45,
+    "change_pct": 1.51,
+    "turnover_yi": 6771.87,
+    "cons_num": 1000.0,
+    "pe": 38.66
+  },
+  {
+    "date": "2026-05-14",
+    "close": 8778.71,
+    "change_pct": -1.97,
+    "turnover_yi": 7309.7,
+    "cons_num": 1000.0,
+    "pe": 37.91
+  },
+  {
+    "date": "2026-05-15",
+    "close": 8682.65,
+    "change_pct": -1.09,
+    "turnover_yi": 7302.38,
+    "cons_num": 1000.0,
+    "pe": 37.51
+  },
+  {
+    "date": "2026-05-18",
+    "close": 8720.21,
+    "change_pct": 0.43,
+    "turnover_yi": 6284.97,
+    "cons_num": 1000.0,
+    "pe": 37.54
+  },
+  {
+    "date": "2026-05-19",
+    "close": 8808.64,
+    "change_pct": 1.01,
+    "turnover_yi": 6289.36,
+    "cons_num": 1000.0,
+    "pe": 37.89
+  },
+  {
+    "date": "2026-05-20",
+    "close": 8808.91,
+    "change_pct": 0.0,
+    "turnover_yi": 6539.46,
+    "cons_num": 1000.0,
+    "pe": 37.92
+  },
+  {
+    "date": "2026-05-21",
+    "close": 8510.5,
+    "change_pct": -3.39,
+    "turnover_yi": 7444.9,
+    "cons_num": 1000.0,
+    "pe": 36.63
+  },
+  {
+    "date": "2026-05-22",
+    "close": 8692.67,
+    "change_pct": 2.14,
+    "turnover_yi": 6134.91,
+    "cons_num": 1000.0,
+    "pe": 37.44
+  },
+  {
+    "date": "2026-05-25",
+    "close": 8799.31,
+    "change_pct": 1.23,
+    "turnover_yi": 6685.84,
+    "cons_num": 1000.0,
+    "pe": 37.9
+  },
+  {
+    "date": "2026-05-26",
+    "close": 8687.25,
+    "change_pct": -1.27,
+    "turnover_yi": 6811.54,
+    "cons_num": 1000.0,
+    "pe": 37.47
+  },
+  {
+    "date": "2026-05-27",
+    "close": 8546.51,
+    "change_pct": -1.62,
+    "turnover_yi": 6682.83,
+    "cons_num": 1000.0,
+    "pe": 36.9
+  },
+  {
+    "date": "2026-05-28",
+    "close": 8637.74,
+    "change_pct": 1.07,
+    "turnover_yi": 6366.06,
+    "cons_num": 1000.0,
+    "pe": 37.33
+  },
+  {
+    "date": "2026-05-29",
+    "close": 8408.74,
+    "change_pct": -2.65,
+    "turnover_yi": 7056.6,
+    "cons_num": 1000.0,
+    "pe": 36.45
+  },
+  {
+    "date": "2026-06-01",
+    "close": 8345.13,
+    "change_pct": -0.76,
+    "turnover_yi": 6076.33,
+    "cons_num": 1000.0,
+    "pe": 36.0
+  },
+  {
+    "date": "2026-06-02",
+    "close": 8384.78,
+    "change_pct": 0.48,
+    "turnover_yi": 5896.57,
+    "cons_num": 1000.0,
+    "pe": 36.24
+  },
+  {
+    "date": "2026-06-03",
+    "close": 8432.68,
+    "change_pct": 0.57,
+    "turnover_yi": 6882.33,
+    "cons_num": 1000.0,
+    "pe": 36.47
+  },
+  {
+    "date": "2026-06-04",
+    "close": 8420.09,
+    "change_pct": -0.15,
+    "turnover_yi": 5995.43,
+    "cons_num": 1000.0,
+    "pe": 36.42
+  },
+  {
+    "date": "2026-06-05",
+    "close": 8340.96,
+    "change_pct": -0.94,
+    "turnover_yi": 6647.79,
+    "cons_num": 1000.0,
+    "pe": 36.05
+  },
+  {
+    "date": "2026-06-08",
+    "close": 8081.26,
+    "change_pct": -3.11,
+    "turnover_yi": 6031.55,
+    "cons_num": 1000.0,
+    "pe": 35.01
+  },
+  {
+    "date": "2026-06-09",
+    "close": 8318.7,
+    "change_pct": 2.94,
+    "turnover_yi": 6027.73,
+    "cons_num": 1000.0,
+    "pe": 36.06
+  },
+  {
+    "date": "2026-06-10",
+    "close": 8198.72,
+    "change_pct": -1.44,
+    "turnover_yi": 5820.27,
+    "cons_num": 1000.0,
+    "pe": 35.57
+  },
+  {
+    "date": "2026-06-11",
+    "close": 8159.45,
+    "change_pct": -0.48,
+    "turnover_yi": 5770.81,
+    "cons_num": 1000.0,
+    "pe": 35.48
+  },
+  {
+    "date": "2026-06-12",
+    "close": 8202.8,
+    "change_pct": 0.53,
+    "turnover_yi": 7173.19,
+    "cons_num": 1000.0,
+    "pe": 35.76
+  },
+  {
+    "date": "2026-06-15",
+    "close": 8521.23,
+    "change_pct": 3.88,
+    "turnover_yi": 6401.24,
+    "cons_num": 1000.0,
+    "pe": 36.25
+  },
+  {
+    "date": "2026-06-16",
+    "close": 8646.4,
+    "change_pct": 1.47,
+    "turnover_yi": 6834.89,
+    "cons_num": 1000.0,
+    "pe": 36.74
+  },
+  {
+    "date": "2026-06-17",
+    "close": 8704.47,
+    "change_pct": 0.67,
+    "turnover_yi": 6588.67,
+    "cons_num": 1000.0,
+    "pe": 36.95
+  },
+  {
+    "date": "2026-06-18",
+    "close": 8771.02,
+    "change_pct": 0.76,
+    "turnover_yi": 6804.74,
+    "cons_num": 1000.0,
+    "pe": 37.19
+  },
+  {
+    "date": "2026-06-22",
+    "close": 8865.68,
+    "change_pct": 1.08,
+    "turnover_yi": 7865.41,
+    "cons_num": 1000.0,
+    "pe": 37.49
+  },
+  {
+    "date": "2026-06-23",
+    "close": 8680.04,
+    "change_pct": -2.09,
+    "turnover_yi": 7074.84,
+    "cons_num": 1000.0,
+    "pe": 36.69
+  },
+  {
+    "date": "2026-06-24",
+    "close": 8793.49,
+    "change_pct": 1.31,
+    "turnover_yi": 6803.12,
+    "cons_num": 1000.0,
+    "pe": 37.14
+  },
+  {
+    "date": "2026-06-25",
+    "close": 8825.92,
+    "change_pct": 0.37,
+    "turnover_yi": 7298.38,
+    "cons_num": 1000.0,
+    "pe": 37.24
+  },
+  {
+    "date": "2026-06-26",
+    "close": 8601.41,
+    "change_pct": -2.54,
+    "turnover_yi": 7554.64,
+    "cons_num": 1000.0,
+    "pe": 36.33
+  },
+  {
+    "date": "2026-06-29",
+    "close": 8597.89,
+    "change_pct": -0.04,
+    "turnover_yi": 7500.59,
+    "cons_num": 1000.0,
+    "pe": 36.37
+  },
+  {
+    "date": "2026-06-30",
+    "close": 8809.79,
+    "change_pct": 2.46,
+    "turnover_yi": 6853.82,
+    "cons_num": 1000.0,
+    "pe": 37.16
+  },
+  {
+    "date": "2026-07-01",
+    "close": 8876.63,
+    "change_pct": 0.76,
+    "turnover_yi": 7828.0,
+    "cons_num": 1000.0,
+    "pe": 37.47
+  },
+  {
+    "date": "2026-07-02",
+    "close": 8625.33,
+    "change_pct": -2.83,
+    "turnover_yi": 7178.67,
+    "cons_num": 1000.0,
+    "pe": 36.43
+  },
+  {
+    "date": "2026-07-03",
+    "close": 8620.79,
+    "change_pct": -0.05,
+    "turnover_yi": 6749.95,
+    "cons_num": 1000.0,
+    "pe": 36.44
+  },
+  {
+    "date": "2026-07-06",
+    "close": 8472.6,
+    "change_pct": -1.72,
+    "turnover_yi": 6550.13,
+    "cons_num": 1000.0,
+    "pe": 35.81
+  },
+  {
+    "date": "2026-07-07",
+    "close": 8301.8,
+    "change_pct": -2.02,
+    "turnover_yi": 5444.56,
+    "cons_num": 1000.0,
+    "pe": 35.07
+  },
+  {
+    "date": "2026-07-08",
+    "close": 8117.86,
+    "change_pct": -2.22,
+    "turnover_yi": 5276.41,
+    "cons_num": 1000.0,
+    "pe": 34.28
+  },
+  {
+    "date": "2026-07-09",
+    "close": 8300.08,
+    "change_pct": 2.24,
+    "turnover_yi": 5804.22,
+    "cons_num": 1000.0,
+    "pe": 35.01
+  },
+  {
+    "date": "2026-07-10",
+    "close": 8198.31,
+    "change_pct": -1.23,
+    "turnover_yi": 6918.14,
+    "cons_num": 1000.0,
+    "pe": 34.53
+  },
+  {
+    "date": "2026-07-13",
+    "close": 7787.85,
+    "change_pct": -5.01,
+    "turnover_yi": 5737.88,
+    "cons_num": 1000.0,
+    "pe": 32.86
+  },
+  {
+    "date": "2026-07-14",
+    "close": 7925.12,
+    "change_pct": 1.76,
+    "turnover_yi": 5192.31,
+    "cons_num": 1000.0,
+    "pe": 33.48
+  },
+  {
+    "date": "2026-07-15",
+    "close": 7817.83,
+    "change_pct": -1.35,
+    "turnover_yi": 5042.68,
+    "cons_num": 1000.0,
+    "pe": 33.06
+  },
+  {
+    "date": "2026-07-16",
+    "close": 7631.76,
+    "change_pct": -2.38,
+    "turnover_yi": 4730.91,
+    "cons_num": 1000.0,
+    "pe": 32.27
+  },
+  {
+    "date": "2026-07-17",
+    "close": 7168.0,
+    "change_pct": -6.08,
+    "turnover_yi": 5109.07,
+    "cons_num": 1000.0,
+    "pe": 30.41
+  },
+  {
+    "date": "2026-07-20",
+    "close": 6965.38,
+    "change_pct": -2.83,
+    "turnover_yi": 5181.22,
+    "cons_num": 1000.0,
+    "pe": 29.54
+  },
+  {
+    "date": "2026-07-21",
+    "close": 7259.86,
+    "change_pct": 4.23,
+    "turnover_yi": 5728.69,
+    "cons_num": 1000.0,
+    "pe": 30.71
+  },
+  {
+    "date": "2026-07-22",
+    "close": 7158.76,
+    "change_pct": -1.39,
+    "turnover_yi": 5183.58,
+    "cons_num": 1000.0,
+    "pe": 30.27
+  },
+  {
+    "date": "2026-07-23",
+    "close": 7195.5,
+    "change_pct": 0.51,
+    "turnover_yi": 4222.21,
+    "cons_num": 1000.0,
+    "pe": 30.45
+  },
+  {
+    "date": "2026-07-24",
+    "close": 6995.69,
+    "change_pct": -2.78,
+    "turnover_yi": 3798.13,
+    "cons_num": 1000.0,
+    "pe": 29.65
+  },
+  {
+    "date": "2026-07-27",
+    "close": 7228.78,
+    "change_pct": 3.33,
+    "turnover_yi": 3900.9,
+    "cons_num": 1000.0,
+    "pe": 30.64
+  },
+  {
+    "date": "2026-07-28",
+    "close": 7026.28,
+    "change_pct": -2.8,
+    "turnover_yi": 3937.67,
+    "cons_num": 1000.0,
+    "pe": 29.79
+  },
+  {
+    "date": "2026-07-29",
+    "close": 7095.19,
+    "change_pct": 0.98,
+    "turnover_yi": 4588.8,
+    "cons_num": 1000.0,
+    "pe": 30.1
+  },
+  {
+    "date": "2026-07-30",
+    "close": 6900.66,
+    "change_pct": -2.74,
+    "turnover_yi": 4362.32,
+    "cons_num": 1000.0,
+    "pe": 29.29
+  },
+  {
+    "date": "2026-07-31",
+    "close": 7075.51,
+    "change_pct": 2.53,
+    "turnover_yi": 4986.02,
+    "cons_num": 1000.0,
+    "pe": 29.95
+  },
+  {
+    "date": "2026-08-03",
+    "close": 7079.78,
+    "change_pct": 0.06,
+    "turnover_yi": 3911.83,
+    "cons_num": 1000.0,
+    "pe": 29.92
+  },
+  {
+    "date": "2026-08-04",
+    "close": 7279.19,
+    "change_pct": 2.82,
+    "turnover_yi": 4343.1,
+    "cons_num": 1000.0,
+    "pe": 30.71
+  },
+  {
+    "date": "2026-08-05",
+    "close": 7493.05,
+    "change_pct": 2.94,
+    "turnover_yi": 5116.49,
+    "cons_num": 1000.0,
+    "pe": 31.62
+  },
+  {
+    "date": "2026-08-06",
+    "close": 7530.43,
+    "change_pct": 0.5,
+    "turnover_yi": 5286.47,
+    "cons_num": 1000.0,
+    "pe": 31.8
+  },
+  {
+    "date": "2026-08-07",
+    "close": 7679.53,
+    "change_pct": 1.98,
+    "turnover_yi": 5684.15,
+    "cons_num": 1000.0,
+    "pe": 32.44
+  },
+  {
+    "date": "2026-08-10",
+    "close": 7733.9,
+    "change_pct": 0.71,
+    "turnover_yi": 5299.04,
+    "cons_num": 1000.0,
+    "pe": 32.69
+  },
+  {
+    "date": "2026-08-11",
+    "close": 7698.05,
+    "change_pct": -0.46,
+    "turnover_yi": 5152.82,
+    "cons_num": 1000.0,
+    "pe": 32.51
+  },
+  {
+    "date": "2026-08-12",
+    "close": 7793.72,
+    "change_pct": 1.24,
+    "turnover_yi": 4798.05,
+    "cons_num": 1000.0,
+    "pe": 32.86
+  },
+  {
+    "date": "2026-08-13",
+    "close": 7715.89,
+    "change_pct": -1.0,
+    "turnover_yi": 5647.58,
+    "cons_num": 1000.0,
+    "pe": 32.52
+  },
+  {
+    "date": "2026-08-14",
+    "close": 7769.82,
+    "change_pct": 0.7,
+    "turnover_yi": 4822.68,
+    "cons_num": 1000.0,
+    "pe": 32.75
+  },
+  {
+    "date": "2026-08-17",
+    "close": 7968.38,
+    "change_pct": 2.56,
+    "turnover_yi": 5238.62,
+    "cons_num": 1000.0,
+    "pe": 33.61
+  },
+  {
+    "date": "2026-08-18",
+    "close": 7945.96,
+    "change_pct": -0.28,
+    "turnover_yi": 5392.22,
+    "cons_num": 1000.0,
+    "pe": 33.53
+  },
+  {
+    "date": "2026-08-19",
+    "close": 7517.77,
+    "change_pct": -5.39,
+    "turnover_yi": 5347.63,
+    "cons_num": 1000.0,
+    "pe": 31.8
+  },
+  {
+    "date": "2026-08-20",
+    "close": 7589.78,
+    "change_pct": 0.96,
+    "turnover_yi": 4687.36,
+    "cons_num": 1000.0,
+    "pe": 32.06
+  },
+  {
+    "date": "2026-08-21",
+    "close": 7601.8,
+    "change_pct": 0.16,
+    "turnover_yi": 4159.35,
+    "cons_num": 1000.0,
+    "pe": 32.1
+  },
+  {
+    "date": "2026-08-24",
+    "close": 7491.49,
+    "change_pct": -1.45,
+    "turnover_yi": 4335.55,
+    "cons_num": 1000.0,
+    "pe": 31.71
+  },
+  {
+    "date": "2026-08-25",
+    "close": 7527.5,
+    "change_pct": 0.48,
+    "turnover_yi": 4017.94,
+    "cons_num": 1000.0,
+    "pe": 31.83
+  },
+  {
+    "date": "2026-08-26",
+    "close": 7544.67,
+    "change_pct": 0.23,
+    "turnover_yi": 3785.9,
+    "cons_num": 1000.0,
+    "pe": 31.9
+  },
+  {
+    "date": "2026-08-27",
+    "close": 7732.95,
+    "change_pct": 2.5,
+    "turnover_yi": 4601.27,
+    "cons_num": 1000.0,
+    "pe": 32.66
+  },
+  {
+    "date": "2026-08-28",
+    "close": 7705.03,
+    "change_pct": -0.36,
+    "turnover_yi": 4657.95,
+    "cons_num": 1000.0,
+    "pe": 32.53
+  },
+  {
+    "date": "2026-08-31",
+    "close": 7770.42,
+    "change_pct": 0.85,
+    "turnover_yi": 4609.45,
+    "cons_num": 1000.0,
+    "pe": 32.83
+  },
+  {
+    "date": "2026-09-01",
+    "close": 7691.37,
+    "change_pct": -1.02,
+    "turnover_yi": 4346.67,
+    "cons_num": 1000.0,
+    "pe": 31.04
+  },
+  {
+    "date": "2026-09-02",
+    "close": 7583.76,
+    "change_pct": -1.4,
+    "turnover_yi": 3687.44,
+    "cons_num": 1000.0,
+    "pe": 30.61
+  },
+  {
+    "date": "2026-09-03",
+    "close": 7600.1,
+    "change_pct": 0.22,
+    "turnover_yi": 3776.38,
+    "cons_num": 1000.0,
+    "pe": 30.68
+  },
+  {
+    "date": "2026-09-04",
+    "close": 7508.09,
+    "change_pct": -1.21,
+    "turnover_yi": 4453.49,
+    "cons_num": 1000.0,
+    "pe": 30.29
+  },
+  {
+    "date": "2026-09-07",
+    "close": 7639.36,
+    "change_pct": 1.75,
+    "turnover_yi": 4135.64,
+    "cons_num": 1000.0,
+    "pe": 30.85
+  },
+  {
+    "date": "2026-09-08",
+    "close": 7659.61,
+    "change_pct": 0.27,
+    "turnover_yi": 4320.29,
+    "cons_num": 1000.0,
+    "pe": 30.92
+  },
+  {
+    "date": "2026-09-09",
+    "close": 7648.8,
+    "change_pct": -0.14,
+    "turnover_yi": 4076.2,
+    "cons_num": 1000.0,
+    "pe": 30.93
+  },
+  {
+    "date": "2026-09-10",
+    "close": 7587.75,
+    "change_pct": -0.8,
+    "turnover_yi": 3638.66,
+    "cons_num": 1000.0,
+    "pe": 30.67
+  },
+  {
+    "date": "2026-09-11",
+    "close": 7427.24,
+    "change_pct": -2.12,
+    "turnover_yi": 4210.33,
+    "cons_num": 1000.0,
+    "pe": 30.07
+  },
+  {
+    "date": "2026-09-14",
+    "close": 7468.3,
+    "change_pct": 0.55,
+    "turnover_yi": 3585.66,
+    "cons_num": 1000.0,
+    "pe": 30.24
+  },
+  {
+    "date": "2026-09-15",
+    "close": 7437.7,
+    "change_pct": -0.41,
+    "turnover_yi": 3486.33,
+    "cons_num": 1000.0,
+    "pe": 30.16
+  },
+  {
+    "date": "2026-09-16",
+    "close": 7587.43,
+    "change_pct": 2.01,
+    "turnover_yi": 3982.51,
+    "cons_num": 1000.0,
+    "pe": 30.74
+  },
+  {
+    "date": "2026-09-17",
+    "close": 7548.82,
+    "change_pct": -0.51,
+    "turnover_yi": 3885.34,
+    "cons_num": 1000.0,
+    "pe": 30.6
+  },
+  {
+    "date": "2026-09-18",
+    "close": 7687.59,
+    "change_pct": 1.84,
+    "turnover_yi": 4301.97,
+    "cons_num": 1000.0,
+    "pe": 31.18
+  },
+  {
+    "date": "2026-09-21",
+    "close": 7766.33,
+    "change_pct": 1.02,
+    "turnover_yi": 4271.24,
+    "cons_num": 1000.0,
+    "pe": 31.47
+  },
+  {
+    "date": "2026-09-22",
+    "close": 7759.03,
+    "change_pct": -0.09,
+    "turnover_yi": 4436.6,
+    "cons_num": 1000.0,
+    "pe": 31.4
+  },
+  {
+    "date": "2026-09-23",
+    "close": 7745.56,
+    "change_pct": -0.17,
+    "turnover_yi": 3867.77,
+    "cons_num": 1000.0,
+    "pe": 31.37
+  },
+  {
+    "date": "2026-09-24",
+    "close": 7570.14,
+    "change_pct": -2.26,
+    "turnover_yi": 3433.06,
+    "cons_num": 1000.0,
+    "pe": 30.69
+  },
+  {
+    "date": "2026-09-28",
+    "close": 7294.17,
+    "change_pct": -3.65,
+    "turnover_yi": 3466.01,
+    "cons_num": 1000.0,
+    "pe": 29.57
+  },
+  {
+    "date": "2026-09-29",
+    "close": 7325.35,
+    "change_pct": 0.43,
+    "turnover_yi": 2689.51,
+    "cons_num": 1000.0,
+    "pe": 29.67
+  },
+  {
+    "date": "2026-09-30",
+    "close": 7298.82,
+    "change_pct": -0.36,
+    "turnover_yi": 2744.99,
+    "cons_num": 1000.0,
+    "pe": 29.59
+  },
+  {
+    "date": "2026-10-08",
+    "close": 7138.58,
+    "change_pct": -2.2,
+    "turnover_yi": 3240.05,
+    "cons_num": 1000.0,
+    "pe": 29.02
+  },
+  {
+    "date": "2026-10-09",
+    "close": 7155.91,
+    "change_pct": 0.24,
+    "turnover_yi": 3862.83,
+    "cons_num": 1000.0,
+    "pe": 29.04
+  },
+  {
+    "date": "2026-10-12",
+    "close": 7021.47,
+    "change_pct": -1.88,
+    "turnover_yi": 3101.5,
+    "cons_num": 1000.0,
+    "pe": 28.5
+  },
+  {
+    "date": "2026-10-13",
+    "close": 7023.22,
+    "change_pct": 0.02,
+    "turnover_yi": 3378.28,
+    "cons_num": 1000.0,
+    "pe": 28.49
+  },
+  {
+    "date": "2026-10-14",
+    "close": 6905.17,
+    "change_pct": -1.68,
+    "turnover_yi": 2808.56,
+    "cons_num": 1000.0,
+    "pe": 28.04
+  },
+  {
+    "date": "2026-10-15",
+    "close": 6678.65,
+    "change_pct": -3.28,
+    "turnover_yi": 3155.47,
+    "cons_num": 1000.0,
+    "pe": 27.14
+  },
+  {
+    "date": "2026-10-16",
+    "close": 6681.94,
+    "change_pct": 0.05,
+    "turnover_yi": 3101.19,
+    "cons_num": 1000.0,
+    "pe": 27.16
+  },
+  {
+    "date": "2026-10-19",
+    "close": 6698.3,
+    "change_pct": 0.24,
+    "turnover_yi": 2797.92,
+    "cons_num": 1000.0,
+    "pe": 27.13
+  },
+  {
+    "date": "2026-10-20",
+    "close": 6766.9,
+    "change_pct": 1.02,
+    "turnover_yi": 2813.98,
+    "cons_num": 1000.0,
+    "pe": 27.39
+  },
+  {
+    "date": "2026-10-21",
+    "close": 6780.26,
+    "change_pct": 0.2,
+    "turnover_yi": 2804.06,
+    "cons_num": 1000.0,
+    "pe": 27.39
+  },
+  {
+    "date": "2026-10-22",
+    "close": 6578.27,
+    "change_pct": -2.98,
+    "turnover_yi": 2913.37,
+    "cons_num": 1000.0,
+    "pe": 26.58
+  },
+  {
+    "date": "2026-10-23",
+    "close": 6734.55,
+    "change_pct": 2.38,
+    "turnover_yi": 3776.89,
+    "cons_num": 1000.0,
+    "pe": 27.18
+  },
+  {
+    "date": "2026-10-26",
+    "close": 6630.78,
+    "change_pct": -1.54,
+    "turnover_yi": 3167.61,
+    "cons_num": 1000.0,
+    "pe": 26.76
+  },
+  {
+    "date": "2026-10-27",
+    "close": 6427.17,
+    "change_pct": -3.07,
+    "turnover_yi": 2934.3,
+    "cons_num": 1000.0,
+    "pe": 25.99
+  },
+  {
+    "date": "2026-10-28",
+    "close": 6578.1,
+    "change_pct": 2.35,
+    "turnover_yi": 3374.64,
+    "cons_num": 1000.0,
+    "pe": 26.63
+  },
+  {
+    "date": "2026-10-29",
+    "close": 6378.78,
+    "change_pct": -3.03,
+    "turnover_yi": 3209.32,
+    "cons_num": 1000.0,
+    "pe": 25.86
+  },
+  {
+    "date": "2026-10-30",
+    "close": 6161.23,
+    "change_pct": -3.41,
+    "turnover_yi": 3384.45,
+    "cons_num": 1000.0,
+    "pe": 25.08
+  },
+  {
+    "date": "2026-11-02",
+    "close": 6329.34,
+    "change_pct": 2.73,
+    "turnover_yi": 3554.66,
+    "cons_num": 1000.0,
+    "pe": 25.34
+  },
+  {
+    "date": "2026-11-03",
+    "close": 6221.23,
+    "change_pct": -1.71,
+    "turnover_yi": 3136.35,
+    "cons_num": 1000.0,
+    "pe": 24.89
+  },
+  {
+    "date": "2026-11-04",
+    "close": 6511.81,
+    "change_pct": 4.67,
+    "turnover_yi": 4043.95,
+    "cons_num": 1000.0,
+    "pe": 26.06
+  },
+  {
+    "date": "2026-11-05",
+    "close": 6650.14,
+    "change_pct": 2.12,
+    "turnover_yi": 4196.64,
+    "cons_num": 1000.0,
+    "pe": 26.57
+  },
+  {
+    "date": "2026-11-06",
+    "close": 6505.35,
+    "change_pct": -2.18,
+    "turnover_yi": 3356.91,
+    "cons_num": 1000.0,
+    "pe": 26.01
+  },
+  {
+    "date": "2026-11-09",
+    "close": 6499.74,
+    "change_pct": -0.09,
+    "turnover_yi": 2978.49,
+    "cons_num": 1000.0,
+    "pe": 25.99
+  },
+  {
+    "date": "2026-11-10",
+    "close": 6579.36,
+    "change_pct": 1.22,
+    "turnover_yi": 3127.49,
+    "cons_num": 1000.0,
+    "pe": 26.28
+  },
+  {
+    "date": "2026-11-11",
+    "close": 6669.55,
+    "change_pct": 1.37,
+    "turnover_yi": 3375.33,
+    "cons_num": 1000.0,
+    "pe": 26.64
+  },
+  {
+    "date": "2026-11-12",
+    "close": 6537.84,
+    "change_pct": -1.97,
+    "turnover_yi": 3830.58,
+    "cons_num": 1000.0,
+    "pe": 26.14
+  },
+  {
+    "date": "2026-11-13",
+    "close": 6357.26,
+    "change_pct": -2.76,
+    "turnover_yi": 3242.0,
+    "cons_num": 1000.0,
+    "pe": 25.43
+  },
+  {
+    "date": "2026-11-16",
+    "close": 6164.62,
+    "change_pct": -3.03,
+    "turnover_yi": 2793.43,
+    "cons_num": 1000.0,
+    "pe": 24.72
+  },
+  {
+    "date": "2026-11-17",
+    "close": 6092.39,
+    "change_pct": -1.17,
+    "turnover_yi": 2832.13,
+    "cons_num": 1000.0,
+    "pe": 24.47
+  },
+  {
+    "date": "2026-11-18",
+    "close": 6052.82,
+    "change_pct": -0.65,
+    "turnover_yi": 2644.11,
+    "cons_num": 1000.0,
+    "pe": 24.31
+  },
+  {
+    "date": "2026-11-19",
+    "close": 5938.9,
+    "change_pct": -1.88,
+    "turnover_yi": 2321.21,
+    "cons_num": 1000.0,
+    "pe": 23.9
+  },
+  {
+    "date": "2026-11-20",
+    "close": 5648.63,
+    "change_pct": -4.89,
+    "turnover_yi": 2571.31,
+    "cons_num": 1000.0,
+    "pe": 22.79
+  },
+  {
+    "date": "2026-11-23",
+    "close": 5812.32,
+    "change_pct": 2.9,
+    "turnover_yi": 2904.33,
+    "cons_num": 1000.0,
+    "pe": 23.44
+  },
+  {
+    "date": "2026-11-24",
+    "close": 5799.01,
+    "change_pct": -0.23,
+    "turnover_yi": 3005.11,
+    "cons_num": 1000.0,
+    "pe": 23.39
+  },
+  {
+    "date": "2026-11-25",
+    "close": 5541.55,
+    "change_pct": -4.44,
+    "turnover_yi": 2449.6,
+    "cons_num": 1000.0,
+    "pe": 22.37
+  },
+  {
+    "date": "2026-11-26",
+    "close": 5531.84,
+    "change_pct": -0.18,
+    "turnover_yi": 2404.54,
+    "cons_num": 1000.0,
+    "pe": 22.32
+  },
+  {
+    "date": "2026-11-27",
+    "close": 5982.91,
+    "change_pct": 8.15,
+    "turnover_yi": 3655.66,
+    "cons_num": 1000.0,
+    "pe": 24.08
+  },
+  {
+    "date": "2026-11-30",
+    "close": 6265.01,
+    "change_pct": 4.72,
+    "turnover_yi": 4389.13,
+    "cons_num": 1000.0,
+    "pe": 25.19
+  },
+  {
+    "date": "2026-12-01",
+    "close": 6195.44,
+    "change_pct": -1.11,
+    "turnover_yi": 3781.62,
+    "cons_num": 1000.0,
+    "pe": 24.96
+  },
+  {
+    "date": "2026-12-02",
+    "close": 6281.69,
+    "change_pct": 1.39,
+    "turnover_yi": 3616.33,
+    "cons_num": 1000.0,
+    "pe": 25.24
+  },
+  {
+    "date": "2026-12-03",
+    "close": 6315.79,
+    "change_pct": 0.54,
+    "turnover_yi": 3286.01,
+    "cons_num": 1000.0,
+    "pe": 25.39
+  },
+  {
+    "date": "2026-12-04",
+    "close": 6070.0,
+    "change_pct": -3.89,
+    "turnover_yi": 3981.15,
+    "cons_num": 1000.0,
+    "pe": 24.42
+  },
+  {
+    "date": "2026-12-07",
+    "close": 5980.25,
+    "change_pct": -1.48,
+    "turnover_yi": 2998.25,
+    "cons_num": 1000.0,
+    "pe": 24.11
+  },
+  {
+    "date": "2026-12-08",
+    "close": 6175.06,
+    "change_pct": 3.26,
+    "turnover_yi": 3077.79,
+    "cons_num": 1000.0,
+    "pe": 24.87
+  },
+  {
+    "date": "2026-12-09",
+    "close": 6115.92,
+    "change_pct": -0.96,
+    "turnover_yi": 2748.48,
+    "cons_num": 1000.0,
+    "pe": 24.66
+  },
+  {
+    "date": "2026-12-10",
+    "close": 6188.1,
+    "change_pct": 1.18,
+    "turnover_yi": 3300.26,
+    "cons_num": 1000.0,
+    "pe": 24.95
+  },
+  {
+    "date": "2026-12-11",
+    "close": 6135.91,
+    "change_pct": -0.84,
+    "turnover_yi": 3144.57,
+    "cons_num": 1000.0,
+    "pe": 24.8
+  },
+  {
+    "date": "2026-12-14",
+    "close": 6173.74,
+    "change_pct": 0.62,
+    "turnover_yi": 2819.64,
+    "cons_num": 1000.0,
+    "pe": 24.88
+  },
+  {
+    "date": "2026-12-15",
+    "close": 6195.61,
+    "change_pct": 0.35,
+    "turnover_yi": 2740.36,
+    "cons_num": 1000.0,
+    "pe": 25.02
+  }
+]

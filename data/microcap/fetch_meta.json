@@ -1,0 +1,35 @@
+{
+  "generated_at_cst": "2026-12-15 21:34",
+  "target": {
+    "name": "小微盘拥挤度与流动性监控",
+    "csi2000_code": "932000",
+    "csi2000_name": "中证2000",
+    "csi1000_code": "000852",
+    "csi1000_name": "中证1000",
+    "csi800_code": "000906",
+    "csi800_name": "中证800",
+    "csi_all_code": "000985",
+    "csi_all_name": "中证全指",
+    "hs300_code": "000300",
+    "hs300_name": "沪深300"
+  },
+  "latest_index_date": "2026-12-15",
+  "latest_margin_date": "2026-12-14",
+  "history_start": "2024-04-24",
+  "history_end": "2026-12-15",
+  "total_raw_days": 780,
+  "valid_days_250": 642,
+  "valid_days_500": 582,
+  "dimension_weights": {
+    "turnover": 0.35,
+    "liquidity": 0.25,
+    "spread": 0.25,
+    "sentiment_vol": 0.15
+  },
+  "thresholds": {
+    "hot": 80,
+    "warm": 65,
+    "cool": 35,
+    "cold": 20
+  }
+}

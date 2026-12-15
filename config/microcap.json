@@ -1,0 +1,53 @@
+{
+  "target": {
+    "name": "小微盘拥挤度与流动性监控",
+    "csi2000_code": "932000",
+    "csi2000_name": "中证2000",
+    "csi1000_code": "000852",
+    "csi1000_name": "中证1000",
+    "csi800_code": "000906",
+    "csi800_name": "中证800",
+    "csi_all_code": "000985",
+    "csi_all_name": "中证全指",
+    "hs300_code": "000300",
+    "hs300_name": "沪深300"
+  },
+  "model": {
+    "history_calendar_days": 1180,
+    "rolling_window_main": 20,
+    "rolling_window_short": 5,
+    "baseline_250": 250,
+    "baseline_500": 500,
+    "dimension_weights": {
+      "turnover": 0.35,
+      "liquidity": 0.25,
+      "spread": 0.25,
+      "sentiment_vol": 0.15
+    },
+    "turnover_subweights": {
+      "tail_share": 0.50,
+      "csi2000_share": 0.50
+    },
+    "liquidity_subweights": {
+      "rel_amihud": 0.45,
+      "mkt_dryness": 0.35,
+      "downside_amihud": 0.20
+    },
+    "spread_subweights": {
+      "rel_hs300_bias60": 0.65,
+      "rel_csi1000_bias60": 0.35
+    },
+    "sentiment_vol_subweights": {
+      "margin_ratio": 0.50,
+      "vol_ratio": 0.50
+    },
+    "thresholds": {
+      "hot": 80,
+      "warm": 65,
+      "cool": 35,
+      "cold": 20
+    }
+  },
+  "private_local_config": "config/microcap.local.json",
+  "wind_override_csv": "data/microcap/private/wind_868008_override.csv"
+}
