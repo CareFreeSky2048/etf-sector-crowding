@@ -1,5 +1,5 @@
 {
-  "generated_at_cst": "2026-12-15 22:00",
+  "generated_at_cst": "2026-12-16 15:47",
   "target": {
     "fund_code": "007751",
     "fund_name": "景顺长城沪港深红利成长低波指数A",
@@ -16,11 +16,11 @@
   },
   "latest_index_date": "2026-12-15",
   "latest_fund_date": "2026-12-15",
-  "history_start": "2024-03-26",
+  "history_start": "2024-03-27",
   "history_end": "2026-12-15",
   "total_raw_days": 780,
-  "valid_days_250": 661,
-  "valid_days_500": 601,
+  "valid_days_250": 660,
+  "valid_days_500": 600,
   "holdings_report_date": "2026-06-30",
   "holdings_source_note": "景顺长城沪港深红利成长低波指数A 2026年中报全持仓行业分布（已映射77.92%权重并归一化；交通运输6.58%、环保2.30%及其他13.19%未在新浪32行业流向表中单列）",
   "dimension_weights": {
