@@ -1,6 +1,6 @@
 [
   {
-    "date": "2023-09-23",
+    "date": "2023-09-24",
     "close": 4039.11,
     "change_pct": -0.63,
     "turnover_yi": 2699.66,
@@ -6236,6 +6236,14 @@
     "close": 4427.62,
     "change_pct": 0.0,
     "turnover_yi": 5912.29,
+    "cons_num": 800.0,
+    "pe": 14.31
+  },
+  {
+    "date": "2026-12-16",
+    "close": 4431.75,
+    "change_pct": 0.09,
+    "turnover_yi": 6514.62,
     "cons_num": 800.0,
     "pe": 14.31
   }
