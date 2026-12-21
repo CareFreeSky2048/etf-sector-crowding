@@ -1,29 +1,5 @@
 [
   {
-    "date": "2023-09-25",
-    "close": 4039.11,
-    "change_pct": -0.63,
-    "turnover_yi": 2699.66,
-    "cons_num": 800.0,
-    "pe": 12.29
-  },
-  {
-    "date": "2023-09-26",
-    "close": 4017.93,
-    "change_pct": -0.52,
-    "turnover_yi": 2382.33,
-    "cons_num": 800.0,
-    "pe": 12.23
-  },
-  {
-    "date": "2023-09-27",
-    "close": 4029.18,
-    "change_pct": 0.28,
-    "turnover_yi": 2669.4,
-    "cons_num": 800.0,
-    "pe": 12.25
-  },
-  {
     "date": "2023-09-28",
     "close": 4023.38,
     "change_pct": -0.14,
@@ -6244,6 +6220,14 @@
     "close": 4425.08,
     "change_pct": -0.15,
     "turnover_yi": 6145.93,
+    "cons_num": 800.0,
+    "pe": 14.28
+  },
+  {
+    "date": "2026-12-18",
+    "close": 4413.49,
+    "change_pct": -0.26,
+    "turnover_yi": 5768.63,
     "cons_num": 800.0,
     "pe": 14.28
   }

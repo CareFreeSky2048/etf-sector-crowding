@@ -3611,6 +3611,12 @@
       "r0_net_yi": 3.7158,
       "r0_ratio_pct": 1.2205,
       "avg_changeratio_pct": -0.4881
+    },
+    {
+      "date": "2026-12-18",
+      "r0_net_yi": 25.9699,
+      "r0_ratio_pct": 9.3565,
+      "avg_changeratio_pct": 0.5757
     }
   ],
   "hangye_ZJ68": [
@@ -7225,6 +7231,12 @@
       "r0_net_yi": 0.4393,
       "r0_ratio_pct": 1.4319,
       "avg_changeratio_pct": -0.0392
+    },
+    {
+      "date": "2026-12-18",
+      "r0_net_yi": 0.4808,
+      "r0_ratio_pct": 1.1722,
+      "avg_changeratio_pct": -0.0795
     }
   ],
   "hangye_ZJ67": [
@@ -10839,6 +10851,12 @@
       "r0_net_yi": -5.7553,
       "r0_ratio_pct": -5.4136,
       "avg_changeratio_pct": -0.2567
+    },
+    {
+      "date": "2026-12-18",
+      "r0_net_yi": -8.5754,
+      "r0_ratio_pct": -6.9011,
+      "avg_changeratio_pct": -0.2517
     }
   ],
   "new_swzz": [
@@ -14453,6 +14471,12 @@
       "r0_net_yi": -10.0361,
       "r0_ratio_pct": -4.9871,
       "avg_changeratio_pct": -1.4698
+    },
+    {
+      "date": "2026-12-18",
+      "r0_net_yi": 6.9718,
+      "r0_ratio_pct": 3.1631,
+      "avg_changeratio_pct": 0.3244
     }
   ],
   "gn_5Ggn": [
@@ -18067,6 +18091,12 @@
       "r0_net_yi": 1.5425,
       "r0_ratio_pct": 0.5005,
       "avg_changeratio_pct": 0.6829
+    },
+    {
+      "date": "2026-12-18",
+      "r0_net_yi": -17.664,
+      "r0_ratio_pct": -5.7159,
+      "avg_changeratio_pct": -1.6281
     }
   ],
   "new_dlhy": [
@@ -21681,6 +21711,12 @@
       "r0_net_yi": -1.4355,
       "r0_ratio_pct": -0.9553,
       "avg_changeratio_pct": -0.9756
+    },
+    {
+      "date": "2026-12-18",
+      "r0_net_yi": 17.359,
+      "r0_ratio_pct": 9.8485,
+      "avg_changeratio_pct": 0.6273
     }
   ],
   "new_sphy": [
@@ -25295,6 +25331,12 @@
       "r0_net_yi": -2.1532,
       "r0_ratio_pct": -2.7465,
       "avg_changeratio_pct": -1.4193
+    },
+    {
+      "date": "2026-12-18",
+      "r0_net_yi": 2.7136,
+      "r0_ratio_pct": 3.4186,
+      "avg_changeratio_pct": 0.6442
     }
   ],
   "new_qczz": [
@@ -28909,6 +28951,12 @@
       "r0_net_yi": 20.991,
       "r0_ratio_pct": 5.9781,
       "avg_changeratio_pct": -0.417
+    },
+    {
+      "date": "2026-12-18",
+      "r0_net_yi": -3.1387,
+      "r0_ratio_pct": -0.9171,
+      "avg_changeratio_pct": -0.8815
     }
   ],
   "hangye_ZE48": [
@@ -32523,6 +32571,12 @@
       "r0_net_yi": -3.5643,
       "r0_ratio_pct": -4.3431,
       "avg_changeratio_pct": -0.5198
+    },
+    {
+      "date": "2026-12-18",
+      "r0_net_yi": -2.9651,
+      "r0_ratio_pct": -3.3772,
+      "avg_changeratio_pct": -0.2946
     }
   ]
 }
