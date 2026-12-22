@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at_cst": "2026-12-21 15:46",
+    "generated_at_cst": "2026-12-22 15:46",
     "target": {
       "name": "小微盘拥挤度与流动性监控",
       "csi2000_code": "932000",
@@ -14,13 +14,13 @@
       "hs300_code": "000300",
       "hs300_name": "沪深300"
     },
-    "latest_index_date": "2026-12-18",
-    "latest_margin_date": "2026-12-18",
+    "latest_index_date": "2026-12-21",
+    "latest_margin_date": "2026-12-21",
     "history_start": "2024-04-30",
-    "history_end": "2026-12-18",
-    "total_raw_days": 779,
-    "valid_days_250": 641,
-    "valid_days_500": 581,
+    "history_end": "2026-12-21",
+    "total_raw_days": 780,
+    "valid_days_250": 642,
+    "valid_days_500": 582,
     "dimension_weights": {
       "turnover": 0.35,
       "liquidity": 0.25,
@@ -35,102 +35,59 @@
     }
   },
   "latest": {
-    "date": "2026-12-18",
-    "close_2000": 2592.21,
-    "chg_2000_pct": -0.8,
-    "close_1000": 6130.16,
-    "close_800": 4413.49,
-    "close_300": 3990.7,
-    "turnover_all_yi": 13046.46,
-    "turnover_all_ma20_yi": 15603.43,
-    "turnover_800_yi": 5768.63,
-    "turnover_1000_yi": 2733.74,
-    "turnover_2000_yi": 2894.7,
-    "turnover_tail_yi": 1649.39,
-    "tail_share_pct": 12.64,
-    "tail_share_ma20_pct": 11.76,
-    "csi2000_share_pct": 22.19,
-    "csi2000_share_ma20_pct": 21.03,
-    "small_micro_share_pct": 34.83,
-    "small_micro_share_ma20_pct": 32.79,
-    "small_to_large_ratio": 0.79,
-    "rel_amihud_ma20": 8.43,
+    "date": "2026-12-21",
+    "close_2000": 2654.97,
+    "chg_2000_pct": 2.42,
+    "close_1000": 6259.0,
+    "close_800": 4427.02,
+    "close_300": 3987.46,
+    "turnover_all_yi": 13208.53,
+    "turnover_all_ma20_yi": 15518.06,
+    "turnover_800_yi": 5653.33,
+    "turnover_1000_yi": 2874.73,
+    "turnover_2000_yi": 2901.49,
+    "turnover_tail_yi": 1778.98,
+    "tail_share_pct": 13.47,
+    "tail_share_ma20_pct": 11.89,
+    "csi2000_share_pct": 21.97,
+    "csi2000_share_ma20_pct": 21.05,
+    "small_micro_share_pct": 35.44,
+    "small_micro_share_ma20_pct": 32.94,
+    "small_to_large_ratio": 0.83,
+    "rel_amihud_ma20": 8.3,
     "down_amihud_ma20": 0.236,
-    "mkt_turnover_pct_250": 5.6,
-    "rel_hs300_bias60_pct": -3.01,
-    "rel_1000_bias60_pct": -0.12,
-    "rzye_yi": 21974.8,
-    "rzmre_yi": 1332.5,
-    "margin_ratio_pct": 10.21,
-    "margin_ratio_ma20_pct": 9.92,
-    "vol20_pct": 2.959,
-    "vol_ratio": 1.26,
-    "dim_turnover_250": 59.2,
-    "dim_turnover_short_250": 66.8,
-    "dim_liquidity_250": 88.6,
-    "dim_spread_250": 31.1,
-    "dim_sentvol_250": 68.8,
-    "composite_250": 61.0,
-    "dim_turnover_500": 42.3,
-    "dim_liquidity_500": 84.7,
-    "dim_spread_500": 23.5,
-    "dim_sentvol_500": 71.1,
-    "composite_500": 52.5,
+    "mkt_turnover_pct_250": 2.8,
+    "rel_hs300_bias60_pct": -0.48,
+    "rel_1000_bias60_pct": 0.16,
+    "rzye_yi": 22028.2,
+    "rzmre_yi": 1399.1,
+    "margin_ratio_pct": 10.59,
+    "margin_ratio_ma20_pct": 10.04,
+    "vol20_pct": 2.887,
+    "vol_ratio": 1.23,
+    "dim_turnover_250": 59.8,
+    "dim_turnover_short_250": 67.4,
+    "dim_liquidity_250": 88.3,
+    "dim_spread_250": 48.8,
+    "dim_sentvol_250": 68.6,
+    "composite_250": 65.5,
+    "dim_turnover_500": 43.2,
+    "dim_liquidity_500": 84.6,
+    "dim_spread_500": 39.7,
+    "dim_sentvol_500": 72.6,
+    "composite_500": 57.1,
     "regime_250": {
-      "key": "mid",
-      "label": "中性"
+      "key": "warm",
+      "label": "偏热"
     },
     "regime_500": {
       "key": "mid",
       "label": "中性"
     },
-    "comp_delta_5d": 3.2,
-    "index_5d_chg_pct": -0.21,
-    "index_20d_chg_pct": 10.22,
+    "comp_delta_5d": 4.9,
+    "index_5d_chg_pct": 1.24,
+    "index_20d_chg_pct": 8.64,
     "recent_days": [
-      {
-        "date": "2026-12-09",
-        "close_2000": 2554.6,
-        "chg_2000_pct": -1.09,
-        "close_1000": 6115.92,
-        "close_800": 4420.54,
-        "close_300": 3995.85,
-        "turnover_all_yi": 13576.6,
-        "turnover_all_ma20_yi": 15712.15,
-        "turnover_800_yi": 6251.99,
-        "turnover_1000_yi": 2748.48,
-        "turnover_2000_yi": 2923.14,
-        "turnover_tail_yi": 1652.99,
-        "tail_share_pct": 12.18,
-        "tail_share_ma20_pct": 11.29,
-        "csi2000_share_pct": 21.53,
-        "csi2000_share_ma20_pct": 21.22,
-        "small_micro_share_pct": 33.71,
-        "small_micro_share_ma20_pct": 32.51,
-        "small_to_large_ratio": 0.73,
-        "rel_amihud_ma20": 8.73,
-        "down_amihud_ma20": 0.521,
-        "mkt_turnover_pct_250": 6.0,
-        "rel_hs300_bias60_pct": -5.22,
-        "rel_1000_bias60_pct": -1.13,
-        "rzye_yi": 21972.5,
-        "rzmre_yi": 1357.4,
-        "margin_ratio_pct": 10.0,
-        "margin_ratio_ma20_pct": 9.29,
-        "vol20_pct": 3.443,
-        "vol_ratio": 1.47,
-        "dim_turnover_250": 46.6,
-        "dim_turnover_short_250": 58.4,
-        "dim_liquidity_250": 96.9,
-        "dim_spread_250": 17.2,
-        "dim_sentvol_250": 60.8,
-        "composite_250": 54.0,
-        "dim_turnover_500": 33.4,
-        "dim_liquidity_500": 90.3,
-        "dim_spread_500": 11.2,
-        "dim_sentvol_500": 62.5,
-        "composite_500": 46.4
-      },
       {
         "date": "2026-12-10",
         "close_2000": 2596.35,
@@ -431,18 +388,61 @@
         "dim_spread_500": 23.5,
         "dim_sentvol_500": 71.1,
         "composite_500": 52.5
+      },
+      {
+        "date": "2026-12-21",
+        "close_2000": 2654.97,
+        "chg_2000_pct": 2.42,
+        "close_1000": 6259.0,
+        "close_800": 4427.02,
+        "close_300": 3987.46,
+        "turnover_all_yi": 13208.53,
+        "turnover_all_ma20_yi": 15518.06,
+        "turnover_800_yi": 5653.33,
+        "turnover_1000_yi": 2874.73,
+        "turnover_2000_yi": 2901.49,
+        "turnover_tail_yi": 1778.98,
+        "tail_share_pct": 13.47,
+        "tail_share_ma20_pct": 11.89,
+        "csi2000_share_pct": 21.97,
+        "csi2000_share_ma20_pct": 21.05,
+        "small_micro_share_pct": 35.44,
+        "small_micro_share_ma20_pct": 32.94,
+        "small_to_large_ratio": 0.83,
+        "rel_amihud_ma20": 8.3,
+        "down_amihud_ma20": 0.236,
+        "mkt_turnover_pct_250": 2.8,
+        "rel_hs300_bias60_pct": -0.48,
+        "rel_1000_bias60_pct": 0.16,
+        "rzye_yi": 22028.2,
+        "rzmre_yi": 1399.1,
+        "margin_ratio_pct": 10.59,
+        "margin_ratio_ma20_pct": 10.04,
+        "vol20_pct": 2.887,
+        "vol_ratio": 1.23,
+        "dim_turnover_250": 59.8,
+        "dim_turnover_short_250": 67.4,
+        "dim_liquidity_250": 88.3,
+        "dim_spread_250": 48.8,
+        "dim_sentvol_250": 68.6,
+        "composite_250": 65.5,
+        "dim_turnover_500": 43.2,
+        "dim_liquidity_500": 84.6,
+        "dim_spread_500": 39.7,
+        "dim_sentvol_500": 72.6,
+        "composite_500": 57.1
       }
     ]
   },
   "diagnosis": {
-    "state_key": "mid",
-    "headline": "中性平稳运行（结构健康）",
-    "summary": "小微盘交易拥挤度、流动性脆弱度与大小盘剪刀差整体处在历史中枢区间，未见明显容量挤压或流动性真空。",
+    "state_key": "warm",
+    "headline": "综合偏热（控制追高节奏）",
+    "summary": "部分维度已升温至偏热区间，短期赔率较冷清期回落，建议密切跟踪全A成交水位与相对冲击成本变化。",
     "bullets": [
-      "交易与尾部拥挤度 59.2%（尾部微盘占全A 12.64%，中证2000占全A 22.19%）",
-      "流动性脆弱度 88.6%（20日相对Amihud冲击 8.43x，全A成交水位分位 5.6%）",
-      "大小盘剪刀差 31.1%（中证2000/沪深300 60日乖离 -3.01%，相对中证1000 -0.12%）",
-      "杠杆与波动加速 68.8%（融资买入占全A 10.21%，20/120日波动率比值 1.26x）"
+      "交易与尾部拥挤度 59.8%（尾部微盘占全A 13.47%，中证2000占全A 21.97%）",
+      "流动性脆弱度 88.3%（20日相对Amihud冲击 8.30x，全A成交水位分位 2.8%）",
+      "大小盘剪刀差 48.8%（中证2000/沪深300 60日乖离 -0.48%，相对中证1000 +0.16%）",
+      "杠杆与波动加速 68.6%（融资买入占全A 10.59%，20/120日波动率比值 1.23x）"
     ]
   },
   "size_tiers": [
@@ -450,11 +450,11 @@
       "name": "尾部微盘池",
       "scope": "全A第3801名之外",
       "cons_label": "约1410只",
-      "turnover_yi": 1649.4,
-      "share_pct": 12.64,
-      "share_ma20_pct": 11.76,
-      "pct_250": 87.2,
-      "delta_5d": 22.0,
+      "turnover_yi": 1779.0,
+      "share_pct": 13.47,
+      "share_ma20_pct": 11.89,
+      "pct_250": 88.0,
+      "delta_5d": 18.0,
       "regime_key": "hot",
       "regime_label": "过热警戒"
     },
@@ -462,11 +462,11 @@
       "name": "中证2000 (932000)",
       "scope": "全A第1801–3800名",
       "cons_label": "2000只",
-      "turnover_yi": 2894.7,
-      "share_pct": 22.19,
-      "share_ma20_pct": 21.03,
-      "pct_250": 31.2,
-      "delta_5d": 3.2,
+      "turnover_yi": 2901.5,
+      "share_pct": 21.97,
+      "share_ma20_pct": 21.05,
+      "pct_250": 31.6,
+      "delta_5d": 2.0,
       "regime_key": "cool",
       "regime_label": "偏冷"
     },
@@ -474,11 +474,11 @@
       "name": "中证1000 (000852)",
       "scope": "全A第801–1800名",
       "cons_label": "1000只",
-      "turnover_yi": 2733.7,
-      "share_pct": 20.95,
-      "share_ma20_pct": 20.02,
-      "pct_250": 6.4,
-      "delta_5d": 6.0,
+      "turnover_yi": 2874.7,
+      "share_pct": 21.76,
+      "share_ma20_pct": 20.13,
+      "pct_250": 7.6,
+      "delta_5d": 7.2,
       "regime_key": "cold",
       "regime_label": "极度冷清"
     },
@@ -486,11 +486,11 @@
       "name": "中证800 (000906)",
       "scope": "全A前800大市值",
       "cons_label": "800只",
-      "turnover_yi": 5768.6,
-      "share_pct": 44.22,
-      "share_ma20_pct": 47.19,
-      "pct_250": 64.8,
-      "delta_5d": -10.4,
+      "turnover_yi": 5653.3,
+      "share_pct": 42.8,
+      "share_ma20_pct": 46.93,
+      "pct_250": 62.8,
+      "delta_5d": -10.8,
       "regime_key": "mid",
       "regime_label": "中性"
     }
@@ -531,8 +531,8 @@
       "dim_turnover_short_250": 7.0,
       "dim_liquidity_250": 60.2,
       "dim_spread_250": null,
-      "dim_sentvol_250": 54.2,
-      "composite_250": 33.2,
+      "dim_sentvol_250": null,
+      "composite_250": 28.0,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -574,8 +574,8 @@
       "dim_turnover_short_250": 4.8,
       "dim_liquidity_250": 61.1,
       "dim_spread_250": null,
-      "dim_sentvol_250": 53.7,
-      "composite_250": 31.9,
+      "dim_sentvol_250": 53.3,
+      "composite_250": 31.8,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -617,8 +617,8 @@
       "dim_turnover_short_250": 5.8,
       "dim_liquidity_250": 62.4,
       "dim_spread_250": null,
-      "dim_sentvol_250": 55.7,
-      "composite_250": 32.3,
+      "dim_sentvol_250": 55.4,
+      "composite_250": 32.2,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -660,8 +660,8 @@
       "dim_turnover_short_250": 11.2,
       "dim_liquidity_250": 61.0,
       "dim_spread_250": null,
-      "dim_sentvol_250": 58.5,
-      "composite_250": 32.8,
+      "dim_sentvol_250": 58.2,
+      "composite_250": 32.7,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -703,8 +703,8 @@
       "dim_turnover_short_250": 14.4,
       "dim_liquidity_250": 57.9,
       "dim_spread_250": null,
-      "dim_sentvol_250": 60.5,
-      "composite_250": 32.2,
+      "dim_sentvol_250": 60.2,
+      "composite_250": 32.1,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -746,7 +746,7 @@
       "dim_turnover_short_250": 15.7,
       "dim_liquidity_250": 56.8,
       "dim_spread_250": null,
-      "dim_sentvol_250": 62.4,
+      "dim_sentvol_250": 62.1,
       "composite_250": 32.1,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -789,7 +789,7 @@
       "dim_turnover_short_250": 17.7,
       "dim_liquidity_250": 59.7,
       "dim_spread_250": null,
-      "dim_sentvol_250": 64.3,
+      "dim_sentvol_250": 64.0,
       "composite_250": 33.1,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -832,8 +832,8 @@
       "dim_turnover_short_250": 17.3,
       "dim_liquidity_250": 61.5,
       "dim_spread_250": null,
-      "dim_sentvol_250": 66.1,
-      "composite_250": 34.1,
+      "dim_sentvol_250": 65.9,
+      "composite_250": 34.0,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -875,7 +875,7 @@
       "dim_turnover_short_250": 15.0,
       "dim_liquidity_250": 61.4,
       "dim_spread_250": null,
-      "dim_sentvol_250": 68.0,
+      "dim_sentvol_250": 67.7,
       "composite_250": 34.6,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -918,8 +918,8 @@
       "dim_turnover_short_250": 17.0,
       "dim_liquidity_250": 53.1,
       "dim_spread_250": null,
-      "dim_sentvol_250": 71.3,
-      "composite_250": 32.7,
+      "dim_sentvol_250": 71.1,
+      "composite_250": 32.6,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -961,7 +961,7 @@
       "dim_turnover_short_250": 16.6,
       "dim_liquidity_250": 43.1,
       "dim_spread_250": null,
-      "dim_sentvol_250": 77.7,
+      "dim_sentvol_250": 77.5,
       "composite_250": 31.3,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1004,7 +1004,7 @@
       "dim_turnover_short_250": 18.5,
       "dim_liquidity_250": 38.7,
       "dim_spread_250": null,
-      "dim_sentvol_250": 78.6,
+      "dim_sentvol_250": 78.5,
       "composite_250": 30.0,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1047,7 +1047,7 @@
       "dim_turnover_short_250": 24.8,
       "dim_liquidity_250": 40.5,
       "dim_spread_250": null,
-      "dim_sentvol_250": 80.3,
+      "dim_sentvol_250": 80.2,
       "composite_250": 32.9,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1090,8 +1090,8 @@
       "dim_turnover_short_250": 24.7,
       "dim_liquidity_250": 42.3,
       "dim_spread_250": null,
-      "dim_sentvol_250": 83.5,
-      "composite_250": 35.2,
+      "dim_sentvol_250": 83.3,
+      "composite_250": 35.1,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1133,7 +1133,7 @@
       "dim_turnover_short_250": 28.5,
       "dim_liquidity_250": 42.3,
       "dim_spread_250": null,
-      "dim_sentvol_250": 83.6,
+      "dim_sentvol_250": 83.5,
       "composite_250": 37.4,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1176,7 +1176,7 @@
       "dim_turnover_short_250": 32.0,
       "dim_liquidity_250": 43.2,
       "dim_spread_250": null,
-      "dim_sentvol_250": 84.4,
+      "dim_sentvol_250": 84.3,
       "composite_250": 38.9,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1219,7 +1219,7 @@
       "dim_turnover_short_250": 36.8,
       "dim_liquidity_250": 42.6,
       "dim_spread_250": null,
-      "dim_sentvol_250": 83.8,
+      "dim_sentvol_250": 83.7,
       "composite_250": 38.8,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1262,7 +1262,7 @@
       "dim_turnover_short_250": 33.2,
       "dim_liquidity_250": 44.6,
       "dim_spread_250": null,
-      "dim_sentvol_250": 83.9,
+      "dim_sentvol_250": 83.8,
       "composite_250": 40.0,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1305,8 +1305,8 @@
       "dim_turnover_short_250": 38.9,
       "dim_liquidity_250": 47.6,
       "dim_spread_250": null,
-      "dim_sentvol_250": 81.2,
-      "composite_250": 41.6,
+      "dim_sentvol_250": 81.0,
+      "composite_250": 41.5,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1348,7 +1348,7 @@
       "dim_turnover_short_250": 34.4,
       "dim_liquidity_250": 49.2,
       "dim_spread_250": null,
-      "dim_sentvol_250": 79.9,
+      "dim_sentvol_250": 79.7,
       "composite_250": 42.9,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1391,7 +1391,7 @@
       "dim_turnover_short_250": 34.8,
       "dim_liquidity_250": 52.6,
       "dim_spread_250": null,
-      "dim_sentvol_250": 77.1,
+      "dim_sentvol_250": 77.0,
       "composite_250": 44.3,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1434,7 +1434,7 @@
       "dim_turnover_short_250": 36.2,
       "dim_liquidity_250": 58.3,
       "dim_spread_250": null,
-      "dim_sentvol_250": 72.3,
+      "dim_sentvol_250": 72.1,
       "composite_250": 45.8,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1477,8 +1477,8 @@
       "dim_turnover_short_250": 35.0,
       "dim_liquidity_250": 59.4,
       "dim_spread_250": null,
-      "dim_sentvol_250": 66.2,
-      "composite_250": 45.4,
+      "dim_sentvol_250": 66.0,
+      "composite_250": 45.3,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1520,8 +1520,8 @@
       "dim_turnover_short_250": 29.7,
       "dim_liquidity_250": 64.1,
       "dim_spread_250": null,
-      "dim_sentvol_250": 64.3,
-      "composite_250": 46.0,
+      "dim_sentvol_250": 64.1,
+      "composite_250": 45.9,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1563,7 +1563,7 @@
       "dim_turnover_short_250": 28.3,
       "dim_liquidity_250": 70.5,
       "dim_spread_250": null,
-      "dim_sentvol_250": 63.2,
+      "dim_sentvol_250": 62.9,
       "composite_250": 48.4,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1606,7 +1606,7 @@
       "dim_turnover_short_250": 20.9,
       "dim_liquidity_250": 72.5,
       "dim_spread_250": null,
-      "dim_sentvol_250": 60.0,
+      "dim_sentvol_250": 59.7,
       "composite_250": 47.9,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1649,8 +1649,8 @@
       "dim_turnover_short_250": 11.2,
       "dim_liquidity_250": 71.4,
       "dim_spread_250": null,
-      "dim_sentvol_250": 61.0,
-      "composite_250": 46.6,
+      "dim_sentvol_250": 60.7,
+      "composite_250": 46.5,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1692,8 +1692,8 @@
       "dim_turnover_short_250": 9.0,
       "dim_liquidity_250": 73.0,
       "dim_spread_250": null,
-      "dim_sentvol_250": 60.5,
-      "composite_250": 46.8,
+      "dim_sentvol_250": 60.3,
+      "composite_250": 46.7,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1735,8 +1735,8 @@
       "dim_turnover_short_250": 6.7,
       "dim_liquidity_250": 73.3,
       "dim_spread_250": null,
-      "dim_sentvol_250": 58.1,
-      "composite_250": 45.5,
+      "dim_sentvol_250": 57.8,
+      "composite_250": 45.4,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1778,8 +1778,8 @@
       "dim_turnover_short_250": 1.8,
       "dim_liquidity_250": 73.0,
       "dim_spread_250": null,
-      "dim_sentvol_250": 53.7,
-      "composite_250": 43.7,
+      "dim_sentvol_250": 53.4,
+      "composite_250": 43.6,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1821,7 +1821,7 @@
       "dim_turnover_short_250": 1.2,
       "dim_liquidity_250": 80.0,
       "dim_spread_250": null,
-      "dim_sentvol_250": 50.7,
+      "dim_sentvol_250": 50.3,
       "composite_250": 44.7,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -1864,8 +1864,8 @@
       "dim_turnover_short_250": 6.6,
       "dim_liquidity_250": 83.3,
       "dim_spread_250": null,
-      "dim_sentvol_250": 49.7,
-      "composite_250": 46.2,
+      "dim_sentvol_250": 49.3,
+      "composite_250": 46.1,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1907,8 +1907,8 @@
       "dim_turnover_short_250": 10.8,
       "dim_liquidity_250": 82.3,
       "dim_spread_250": null,
-      "dim_sentvol_250": 48.0,
-      "composite_250": 45.3,
+      "dim_sentvol_250": 47.7,
+      "composite_250": 45.2,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1950,8 +1950,8 @@
       "dim_turnover_short_250": 17.6,
       "dim_liquidity_250": 83.3,
       "dim_spread_250": null,
-      "dim_sentvol_250": 43.1,
-      "composite_250": 44.8,
+      "dim_sentvol_250": 42.8,
+      "composite_250": 44.7,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -1993,8 +1993,8 @@
       "dim_turnover_short_250": 34.3,
       "dim_liquidity_250": 86.1,
       "dim_spread_250": null,
-      "dim_sentvol_250": 37.7,
-      "composite_250": 44.1,
+      "dim_sentvol_250": 37.9,
+      "composite_250": 44.2,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -2036,7 +2036,7 @@
       "dim_turnover_short_250": 43.5,
       "dim_liquidity_250": 90.2,
       "dim_spread_250": null,
-      "dim_sentvol_250": 37.4,
+      "dim_sentvol_250": 37.7,
       "composite_250": 44.8,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2079,7 +2079,7 @@
       "dim_turnover_short_250": 45.3,
       "dim_liquidity_250": 91.7,
       "dim_spread_250": null,
-      "dim_sentvol_250": 35.9,
+      "dim_sentvol_250": 36.1,
       "composite_250": 45.1,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2122,8 +2122,8 @@
       "dim_turnover_short_250": 45.6,
       "dim_liquidity_250": 92.3,
       "dim_spread_250": null,
-      "dim_sentvol_250": 36.3,
-      "composite_250": 45.3,
+      "dim_sentvol_250": 36.5,
+      "composite_250": 45.4,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -2165,7 +2165,7 @@
       "dim_turnover_short_250": 47.1,
       "dim_liquidity_250": 93.3,
       "dim_spread_250": null,
-      "dim_sentvol_250": 34.8,
+      "dim_sentvol_250": 35.0,
       "composite_250": 45.3,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2208,8 +2208,8 @@
       "dim_turnover_short_250": 48.0,
       "dim_liquidity_250": 93.4,
       "dim_spread_250": null,
-      "dim_sentvol_250": 34.6,
-      "composite_250": 45.8,
+      "dim_sentvol_250": 34.8,
+      "composite_250": 45.9,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -2251,8 +2251,8 @@
       "dim_turnover_short_250": 47.4,
       "dim_liquidity_250": 91.7,
       "dim_spread_250": 59.7,
-      "dim_sentvol_250": 35.0,
-      "composite_250": 49.3,
+      "dim_sentvol_250": 35.2,
+      "composite_250": 49.4,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -2294,8 +2294,8 @@
       "dim_turnover_short_250": 46.9,
       "dim_liquidity_250": 89.7,
       "dim_spread_250": 63.7,
-      "dim_sentvol_250": 34.8,
-      "composite_250": 50.8,
+      "dim_sentvol_250": 35.0,
+      "composite_250": 50.9,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -2337,7 +2337,7 @@
       "dim_turnover_short_250": 46.0,
       "dim_liquidity_250": 90.9,
       "dim_spread_250": 59.1,
-      "dim_sentvol_250": 34.6,
+      "dim_sentvol_250": 34.8,
       "composite_250": 50.8,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2380,7 +2380,7 @@
       "dim_turnover_short_250": 43.0,
       "dim_liquidity_250": 92.7,
       "dim_spread_250": 49.3,
-      "dim_sentvol_250": 33.7,
+      "dim_sentvol_250": 34.0,
       "composite_250": 50.1,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2423,8 +2423,8 @@
       "dim_turnover_short_250": 40.2,
       "dim_liquidity_250": 88.6,
       "dim_spread_250": 55.2,
-      "dim_sentvol_250": 32.9,
-      "composite_250": 50.8,
+      "dim_sentvol_250": 33.1,
+      "composite_250": 50.9,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -2466,7 +2466,7 @@
       "dim_turnover_short_250": 39.7,
       "dim_liquidity_250": 86.4,
       "dim_spread_250": 44.9,
-      "dim_sentvol_250": 32.1,
+      "dim_sentvol_250": 32.3,
       "composite_250": 48.5,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2509,8 +2509,8 @@
       "dim_turnover_short_250": 34.3,
       "dim_liquidity_250": 81.6,
       "dim_spread_250": 49.4,
-      "dim_sentvol_250": 31.9,
-      "composite_250": 48.8,
+      "dim_sentvol_250": 32.1,
+      "composite_250": 48.9,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -2549,10 +2549,10 @@
       "vol20_pct": 1.76,
       "vol_ratio": 0.7,
       "dim_turnover_250": 34.7,
-      "dim_turnover_short_250": 29.1,
+      "dim_turnover_short_250": 29.4,
       "dim_liquidity_250": 79.8,
       "dim_spread_250": 44.1,
-      "dim_sentvol_250": 31.7,
+      "dim_sentvol_250": 31.9,
       "composite_250": 47.9,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2595,7 +2595,7 @@
       "dim_turnover_short_250": 21.6,
       "dim_liquidity_250": 82.0,
       "dim_spread_250": 64.8,
-      "dim_sentvol_250": 32.1,
+      "dim_sentvol_250": 32.3,
       "composite_250": 53.7,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2638,7 +2638,7 @@
       "dim_turnover_short_250": 23.1,
       "dim_liquidity_250": 84.4,
       "dim_spread_250": 62.2,
-      "dim_sentvol_250": 33.1,
+      "dim_sentvol_250": 33.3,
       "composite_250": 55.3,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2681,7 +2681,7 @@
       "dim_turnover_short_250": 23.2,
       "dim_liquidity_250": 86.2,
       "dim_spread_250": 43.9,
-      "dim_sentvol_250": 32.4,
+      "dim_sentvol_250": 32.5,
       "composite_250": 51.4,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2724,7 +2724,7 @@
       "dim_turnover_short_250": 23.7,
       "dim_liquidity_250": 83.1,
       "dim_spread_250": 40.5,
-      "dim_sentvol_250": 31.0,
+      "dim_sentvol_250": 31.2,
       "composite_250": 49.3,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2767,7 +2767,7 @@
       "dim_turnover_short_250": 22.2,
       "dim_liquidity_250": 91.2,
       "dim_spread_250": 28.5,
-      "dim_sentvol_250": 30.2,
+      "dim_sentvol_250": 30.4,
       "composite_250": 47.8,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2810,7 +2810,7 @@
       "dim_turnover_short_250": 23.1,
       "dim_liquidity_250": 90.0,
       "dim_spread_250": 26.2,
-      "dim_sentvol_250": 29.5,
+      "dim_sentvol_250": 29.7,
       "composite_250": 46.4,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2853,7 +2853,7 @@
       "dim_turnover_short_250": 14.3,
       "dim_liquidity_250": 90.3,
       "dim_spread_250": 28.5,
-      "dim_sentvol_250": 30.5,
+      "dim_sentvol_250": 30.6,
       "composite_250": 46.4,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2896,8 +2896,8 @@
       "dim_turnover_short_250": 16.1,
       "dim_liquidity_250": 85.4,
       "dim_spread_250": 33.7,
-      "dim_sentvol_250": 34.3,
-      "composite_250": 47.0,
+      "dim_sentvol_250": 34.5,
+      "composite_250": 47.1,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -2939,7 +2939,7 @@
       "dim_turnover_short_250": 21.5,
       "dim_liquidity_250": 82.7,
       "dim_spread_250": 46.1,
-      "dim_sentvol_250": 36.4,
+      "dim_sentvol_250": 36.6,
       "composite_250": 49.3,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -2982,7 +2982,7 @@
       "dim_turnover_short_250": 27.1,
       "dim_liquidity_250": 81.9,
       "dim_spread_250": 35.7,
-      "dim_sentvol_250": 32.2,
+      "dim_sentvol_250": 32.4,
       "composite_250": 45.3,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -3022,11 +3022,11 @@
       "vol20_pct": 1.586,
       "vol_ratio": 0.64,
       "dim_turnover_250": 29.5,
-      "dim_turnover_short_250": 29.8,
+      "dim_turnover_short_250": 30.1,
       "dim_liquidity_250": 83.8,
       "dim_spread_250": 48.4,
-      "dim_sentvol_250": 34.3,
-      "composite_250": 48.5,
+      "dim_sentvol_250": 34.5,
+      "composite_250": 48.6,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
       "dim_spread_500": null,
@@ -3068,7 +3068,7 @@
       "dim_turnover_short_250": 36.6,
       "dim_liquidity_250": 84.4,
       "dim_spread_250": 61.2,
-      "dim_sentvol_250": 33.0,
+      "dim_sentvol_250": 33.1,
       "composite_250": 51.7,
       "dim_turnover_500": null,
       "dim_liquidity_500": null,
@@ -3111,13 +3111,13 @@
       "dim_turnover_short_250": 44.9,
       "dim_liquidity_250": 85.9,
       "dim_spread_250": 69.3,
-      "dim_sentvol_250": 31.1,
-      "composite_250": 55.3,
+      "dim_sentvol_250": 31.3,
+      "composite_250": 55.4,
       "dim_turnover_500": 33.9,
       "dim_liquidity_500": 85.9,
       "dim_spread_500": null,
-      "dim_sentvol_500": 31.1,
-      "composite_500": 50.7
+      "dim_sentvol_500": null,
+      "composite_500": 55.6
     },
     {
       "date": "2024-07-30",
@@ -3154,13 +3154,13 @@
       "dim_turnover_short_250": 49.7,
       "dim_liquidity_250": 89.9,
       "dim_spread_250": 77.1,
-      "dim_sentvol_250": 32.6,
+      "dim_sentvol_250": 32.8,
       "composite_250": 59.8,
       "dim_turnover_500": 37.6,
       "dim_liquidity_500": 89.9,
       "dim_spread_500": null,
-      "dim_sentvol_500": 32.6,
-      "composite_500": 54.0
+      "dim_sentvol_500": 32.8,
+      "composite_500": 54.1
     },
     {
       "date": "2024-07-31",
@@ -3197,13 +3197,13 @@
       "dim_turnover_short_250": 50.5,
       "dim_liquidity_250": 77.4,
       "dim_spread_250": 84.1,
-      "dim_sentvol_250": 39.0,
+      "dim_sentvol_250": 39.2,
       "composite_250": 59.0,
       "dim_turnover_500": 36.5,
       "dim_liquidity_500": 77.4,
       "dim_spread_500": null,
-      "dim_sentvol_500": 39.0,
-      "composite_500": 50.6
+      "dim_sentvol_500": 39.2,
+      "composite_500": 50.7
     },
     {
       "date": "2024-08-01",
@@ -3240,12 +3240,12 @@
       "dim_turnover_short_250": 57.1,
       "dim_liquidity_250": 69.9,
       "dim_spread_250": 88.8,
-      "dim_sentvol_250": 41.0,
-      "composite_250": 58.9,
+      "dim_sentvol_250": 41.2,
+      "composite_250": 59.0,
       "dim_turnover_500": 37.4,
       "dim_liquidity_500": 69.9,
       "dim_spread_500": null,
-      "dim_sentvol_500": 41.0,
+      "dim_sentvol_500": 41.2,
       "composite_500": 49.0
     },
     {
@@ -3283,12 +3283,12 @@
       "dim_turnover_short_250": 61.8,
       "dim_liquidity_250": 68.0,
       "dim_spread_250": 88.4,
-      "dim_sentvol_250": 43.5,
+      "dim_sentvol_250": 43.7,
       "composite_250": 59.9,
       "dim_turnover_500": 40.8,
       "dim_liquidity_500": 68.0,
       "dim_spread_500": null,
-      "dim_sentvol_500": 43.5,
+      "dim_sentvol_500": 43.7,
       "composite_500": 50.4
     },
     {
@@ -3326,13 +3326,13 @@
       "dim_turnover_short_250": 61.8,
       "dim_liquidity_250": 64.9,
       "dim_spread_250": 80.0,
-      "dim_sentvol_250": 44.9,
-      "composite_250": 57.1,
+      "dim_sentvol_250": 45.1,
+      "composite_250": 57.2,
       "dim_turnover_500": 40.5,
       "dim_liquidity_500": 64.9,
       "dim_spread_500": null,
-      "dim_sentvol_500": 44.9,
-      "composite_500": 49.5
+      "dim_sentvol_500": 45.1,
+      "composite_500": 49.6
     },
     {
       "date": "2024-08-06",
@@ -3369,13 +3369,13 @@
       "dim_turnover_short_250": 54.7,
       "dim_liquidity_250": 67.0,
       "dim_spread_250": 90.4,
-      "dim_sentvol_250": 44.6,
-      "composite_250": 60.7,
+      "dim_sentvol_250": 44.9,
+      "composite_250": 60.8,
       "dim_turnover_500": 41.9,
       "dim_liquidity_500": 67.0,
       "dim_spread_500": null,
-      "dim_sentvol_500": 44.6,
-      "composite_500": 50.8
+      "dim_sentvol_500": 44.9,
+      "composite_500": 50.9
     },
     {
       "date": "2024-08-07",
@@ -3412,13 +3412,13 @@
       "dim_turnover_short_250": 61.6,
       "dim_liquidity_250": 65.2,
       "dim_spread_250": 92.0,
-      "dim_sentvol_250": 43.9,
-      "composite_250": 61.1,
+      "dim_sentvol_250": 44.1,
+      "composite_250": 61.2,
       "dim_turnover_500": 43.6,
       "dim_liquidity_500": 65.2,
       "dim_spread_500": null,
-      "dim_sentvol_500": 43.9,
-      "composite_500": 50.8
+      "dim_sentvol_500": 44.1,
+      "composite_500": 50.9
     },
     {
       "date": "2024-08-08",
@@ -3455,13 +3455,13 @@
       "dim_turnover_short_250": 64.8,
       "dim_liquidity_250": 66.9,
       "dim_spread_250": 88.5,
-      "dim_sentvol_250": 39.4,
+      "dim_sentvol_250": 39.6,
       "composite_250": 60.9,
       "dim_turnover_500": 46.0,
       "dim_liquidity_500": 66.9,
       "dim_spread_500": null,
-      "dim_sentvol_500": 39.4,
-      "composite_500": 51.6
+      "dim_sentvol_500": 39.6,
+      "composite_500": 51.7
     },
     {
       "date": "2024-08-09",
@@ -3498,12 +3498,12 @@
       "dim_turnover_short_250": 66.9,
       "dim_liquidity_250": 65.8,
       "dim_spread_250": 87.3,
-      "dim_sentvol_250": 37.0,
+      "dim_sentvol_250": 37.2,
       "composite_250": 60.4,
       "dim_turnover_500": 47.4,
       "dim_liquidity_500": 65.8,
       "dim_spread_500": null,
-      "dim_sentvol_500": 37.0,
+      "dim_sentvol_500": 37.2,
       "composite_500": 51.5
     },
     {
@@ -3541,13 +3541,13 @@
       "dim_turnover_short_250": 73.9,
       "dim_liquidity_250": 63.9,
       "dim_spread_250": 83.8,
-      "dim_sentvol_250": 33.2,
-      "composite_250": 58.9,
+      "dim_sentvol_250": 33.3,
+      "composite_250": 59.0,
       "dim_turnover_500": 48.7,
       "dim_liquidity_500": 63.9,
       "dim_spread_500": null,
-      "dim_sentvol_500": 33.2,
-      "composite_500": 50.6
+      "dim_sentvol_500": 33.3,
+      "composite_500": 50.7
     },
     {
       "date": "2024-08-13",
@@ -3584,12 +3584,12 @@
       "dim_turnover_short_250": 75.5,
       "dim_liquidity_250": 66.0,
       "dim_spread_250": 86.6,
-      "dim_sentvol_250": 28.8,
+      "dim_sentvol_250": 28.9,
       "composite_250": 59.9,
       "dim_turnover_500": 49.7,
       "dim_liquidity_500": 66.0,
       "dim_spread_500": null,
-      "dim_sentvol_500": 28.8,
+      "dim_sentvol_500": 28.9,
       "composite_500": 51.0
     },
     {
@@ -3627,12 +3627,12 @@
       "dim_turnover_short_250": 77.3,
       "dim_liquidity_250": 61.9,
       "dim_spread_250": 91.5,
-      "dim_sentvol_250": 27.1,
+      "dim_sentvol_250": 27.2,
       "composite_250": 60.7,
       "dim_turnover_500": 52.3,
       "dim_liquidity_500": 61.9,
       "dim_spread_500": null,
-      "dim_sentvol_500": 27.1,
+      "dim_sentvol_500": 27.2,
       "composite_500": 50.5
     },
     {
@@ -3670,12 +3670,12 @@
       "dim_turnover_short_250": 77.2,
       "dim_liquidity_250": 60.8,
       "dim_spread_250": 92.2,
-      "dim_sentvol_250": 26.4,
+      "dim_sentvol_250": 26.6,
       "composite_250": 62.7,
       "dim_turnover_500": 58.5,
       "dim_liquidity_500": 60.8,
       "dim_spread_500": null,
-      "dim_sentvol_500": 26.4,
+      "dim_sentvol_500": 26.6,
       "composite_500": 52.9
     },
     {
@@ -3713,12 +3713,12 @@
       "dim_turnover_short_250": 79.9,
       "dim_liquidity_250": 60.3,
       "dim_spread_250": 92.1,
-      "dim_sentvol_250": 26.3,
+      "dim_sentvol_250": 26.4,
       "composite_250": 64.7,
       "dim_turnover_500": 64.7,
       "dim_liquidity_500": 60.3,
       "dim_spread_500": null,
-      "dim_sentvol_500": 26.3,
+      "dim_sentvol_500": 26.4,
       "composite_500": 55.6
     },
     {
@@ -3756,13 +3756,13 @@
       "dim_turnover_short_250": 80.0,
       "dim_liquidity_250": 60.5,
       "dim_spread_250": 85.5,
-      "dim_sentvol_250": 25.1,
-      "composite_250": 64.1,
+      "dim_sentvol_250": 25.3,
+      "composite_250": 64.2,
       "dim_turnover_500": 68.2,
       "dim_liquidity_500": 60.5,
       "dim_spread_500": null,
-      "dim_sentvol_500": 25.1,
-      "composite_500": 57.0
+      "dim_sentvol_500": 25.3,
+      "composite_500": 57.1
     },
     {
       "date": "2024-08-20",
@@ -3799,12 +3799,12 @@
       "dim_turnover_short_250": 80.8,
       "dim_liquidity_250": 62.4,
       "dim_spread_250": 80.4,
-      "dim_sentvol_250": 24.5,
+      "dim_sentvol_250": 24.6,
       "composite_250": 64.0,
       "dim_turnover_500": 70.4,
       "dim_liquidity_500": 62.4,
       "dim_spread_500": null,
-      "dim_sentvol_500": 24.5,
+      "dim_sentvol_500": 24.6,
       "composite_500": 58.6
     },
     {
@@ -3842,12 +3842,12 @@
       "dim_turnover_short_250": 80.0,
       "dim_liquidity_250": 58.9,
       "dim_spread_250": 83.5,
-      "dim_sentvol_250": 24.4,
+      "dim_sentvol_250": 24.5,
       "composite_250": 64.3,
       "dim_turnover_500": 71.6,
       "dim_liquidity_500": 58.9,
       "dim_spread_500": null,
-      "dim_sentvol_500": 24.4,
+      "dim_sentvol_500": 24.5,
       "composite_500": 57.9
     },
     {
@@ -3885,12 +3885,12 @@
       "dim_turnover_short_250": 77.9,
       "dim_liquidity_250": 61.2,
       "dim_spread_250": 73.6,
-      "dim_sentvol_250": 24.2,
+      "dim_sentvol_250": 24.4,
       "composite_250": 62.9,
       "dim_turnover_500": 73.0,
       "dim_liquidity_500": 61.2,
       "dim_spread_500": null,
-      "dim_sentvol_500": 24.2,
+      "dim_sentvol_500": 24.4,
       "composite_500": 59.3
     },
     {
@@ -3928,12 +3928,12 @@
       "dim_turnover_short_250": 75.5,
       "dim_liquidity_250": 60.6,
       "dim_spread_250": 67.1,
-      "dim_sentvol_250": 23.1,
+      "dim_sentvol_250": 23.2,
       "composite_250": 61.7,
       "dim_turnover_500": 75.1,
       "dim_liquidity_500": 60.6,
       "dim_spread_500": null,
-      "dim_sentvol_500": 23.1,
+      "dim_sentvol_500": 23.2,
       "composite_500": 59.9
     },
     {
@@ -3971,12 +3971,12 @@
       "dim_turnover_short_250": 71.9,
       "dim_liquidity_250": 62.3,
       "dim_spread_250": 77.2,
-      "dim_sentvol_250": 23.0,
+      "dim_sentvol_250": 23.1,
       "composite_250": 64.8,
       "dim_turnover_500": 75.5,
       "dim_liquidity_500": 62.3,
       "dim_spread_500": null,
-      "dim_sentvol_500": 23.0,
+      "dim_sentvol_500": 23.1,
       "composite_500": 60.6
     },
     {
@@ -4014,12 +4014,12 @@
       "dim_turnover_short_250": 70.6,
       "dim_liquidity_250": 64.6,
       "dim_spread_250": 67.9,
-      "dim_sentvol_250": 21.9,
+      "dim_sentvol_250": 22.0,
       "composite_250": 63.0,
       "dim_turnover_500": 75.9,
       "dim_liquidity_500": 64.6,
       "dim_spread_500": null,
-      "dim_sentvol_500": 21.9,
+      "dim_sentvol_500": 22.0,
       "composite_500": 61.3
     },
     {
@@ -4057,12 +4057,12 @@
       "dim_turnover_short_250": 66.8,
       "dim_liquidity_250": 68.8,
       "dim_spread_250": 75.0,
-      "dim_sentvol_250": 21.3,
+      "dim_sentvol_250": 21.4,
       "composite_250": 66.0,
       "dim_turnover_500": 76.7,
       "dim_liquidity_500": 68.8,
       "dim_spread_500": null,
-      "dim_sentvol_500": 21.3,
+      "dim_sentvol_500": 21.4,
       "composite_500": 63.0
     },
     {
@@ -4100,12 +4100,12 @@
       "dim_turnover_short_250": 54.6,
       "dim_liquidity_250": 70.4,
       "dim_spread_250": 85.9,
-      "dim_sentvol_250": 20.2,
+      "dim_sentvol_250": 20.3,
       "composite_250": 68.1,
       "dim_turnover_500": 74.4,
       "dim_liquidity_500": 70.4,
       "dim_spread_500": null,
-      "dim_sentvol_500": 20.2,
+      "dim_sentvol_500": 20.3,
       "composite_500": 62.2
     },
     {
@@ -4143,12 +4143,12 @@
       "dim_turnover_short_250": 43.6,
       "dim_liquidity_250": 68.8,
       "dim_spread_250": 90.9,
-      "dim_sentvol_250": 20.1,
+      "dim_sentvol_250": 20.2,
       "composite_250": 67.2,
       "dim_turnover_500": 69.4,
       "dim_liquidity_500": 68.8,
       "dim_spread_500": null,
-      "dim_sentvol_500": 20.1,
+      "dim_sentvol_500": 20.2,
       "composite_500": 59.3
     },
     {
@@ -4186,12 +4186,12 @@
       "dim_turnover_short_250": 38.2,
       "dim_liquidity_250": 66.5,
       "dim_spread_250": 93.1,
-      "dim_sentvol_250": 19.5,
+      "dim_sentvol_250": 19.6,
       "composite_250": 67.0,
       "dim_turnover_500": 69.0,
       "dim_liquidity_500": 66.5,
       "dim_spread_500": null,
-      "dim_sentvol_500": 19.5,
+      "dim_sentvol_500": 19.6,
       "composite_500": 58.3
     },
     {
@@ -4229,12 +4229,12 @@
       "dim_turnover_short_250": 30.3,
       "dim_liquidity_250": 65.4,
       "dim_spread_250": 95.5,
-      "dim_sentvol_250": 18.9,
-      "composite_250": 66.9,
+      "dim_sentvol_250": 19.0,
+      "composite_250": 67.0,
       "dim_turnover_500": 68.2,
       "dim_liquidity_500": 65.4,
       "dim_spread_500": null,
-      "dim_sentvol_500": 18.9,
+      "dim_sentvol_500": 19.0,
       "composite_500": 57.4
     },
     {
@@ -4272,13 +4272,13 @@
       "dim_turnover_short_250": 25.7,
       "dim_liquidity_250": 65.5,
       "dim_spread_250": 92.8,
-      "dim_sentvol_250": 18.8,
+      "dim_sentvol_250": 18.9,
       "composite_250": 66.0,
       "dim_turnover_500": 67.4,
       "dim_liquidity_500": 65.5,
       "dim_spread_500": null,
-      "dim_sentvol_500": 18.8,
-      "composite_500": 57.0
+      "dim_sentvol_500": 18.9,
+      "composite_500": 57.1
     },
     {
       "date": "2024-09-05",
@@ -4315,12 +4315,12 @@
       "dim_turnover_short_250": 33.6,
       "dim_liquidity_250": 64.0,
       "dim_spread_250": 95.7,
-      "dim_sentvol_250": 18.3,
+      "dim_sentvol_250": 18.4,
       "composite_250": 66.1,
       "dim_turnover_500": 66.8,
       "dim_liquidity_500": 64.0,
       "dim_spread_500": null,
-      "dim_sentvol_500": 18.3,
+      "dim_sentvol_500": 18.4,
       "composite_500": 56.2
     },
     {
@@ -4358,12 +4358,12 @@
       "dim_turnover_short_250": 49.1,
       "dim_liquidity_250": 67.1,
       "dim_spread_250": 91.2,
-      "dim_sentvol_250": 19.1,
+      "dim_sentvol_250": 19.2,
       "composite_250": 66.0,
       "dim_turnover_500": 67.2,
       "dim_liquidity_500": 67.1,
       "dim_spread_500": null,
-      "dim_sentvol_500": 19.1,
+      "dim_sentvol_500": 19.2,
       "composite_500": 57.6
     },
     {
@@ -4401,12 +4401,12 @@
       "dim_turnover_short_250": 49.8,
       "dim_liquidity_250": 60.0,
       "dim_spread_250": 96.2,
-      "dim_sentvol_250": 20.5,
+      "dim_sentvol_250": 20.6,
       "composite_250": 64.9,
       "dim_turnover_500": 65.0,
       "dim_liquidity_500": 60.0,
       "dim_spread_500": null,
-      "dim_sentvol_500": 20.5,
+      "dim_sentvol_500": 20.6,
       "composite_500": 54.4
     },
     {
@@ -4444,12 +4444,12 @@
       "dim_turnover_short_250": 49.1,
       "dim_liquidity_250": 60.6,
       "dim_spread_250": 97.0,
-      "dim_sentvol_250": 20.4,
+      "dim_sentvol_250": 20.5,
       "composite_250": 64.7,
       "dim_turnover_500": 63.5,
       "dim_liquidity_500": 60.6,
       "dim_spread_500": null,
-      "dim_sentvol_500": 20.4,
+      "dim_sentvol_500": 20.5,
       "composite_500": 53.9
     },
     {
@@ -4487,12 +4487,12 @@
       "dim_turnover_short_250": 44.1,
       "dim_liquidity_250": 67.8,
       "dim_spread_250": 92.2,
-      "dim_sentvol_250": 19.8,
+      "dim_sentvol_250": 19.9,
       "composite_250": 64.8,
       "dim_turnover_500": 62.3,
       "dim_liquidity_500": 67.8,
       "dim_spread_500": null,
-      "dim_sentvol_500": 19.8,
+      "dim_sentvol_500": 19.9,
       "composite_500": 55.6
     },
     {
@@ -4530,12 +4530,12 @@
       "dim_turnover_short_250": 39.3,
       "dim_liquidity_250": 68.9,
       "dim_spread_250": 93.2,
-      "dim_sentvol_250": 18.3,
+      "dim_sentvol_250": 18.4,
       "composite_250": 64.6,
       "dim_turnover_500": 60.8,
       "dim_liquidity_500": 68.9,
       "dim_spread_500": null,
-      "dim_sentvol_500": 18.3,
+      "dim_sentvol_500": 18.4,
       "composite_500": 55.0
     },
     {
@@ -4573,12 +4573,12 @@
       "dim_turnover_short_250": 33.0,
       "dim_liquidity_250": 71.8,
       "dim_spread_250": 89.6,
-      "dim_sentvol_250": 16.8,
+      "dim_sentvol_250": 16.9,
       "composite_250": 63.2,
       "dim_turnover_500": 58.2,
       "dim_liquidity_500": 71.8,
       "dim_spread_500": null,
-      "dim_sentvol_500": 16.8,
+      "dim_sentvol_500": 16.9,
       "composite_500": 54.4
     },
     {
@@ -4613,15 +4613,15 @@
       "vol20_pct": 1.252,
       "vol_ratio": 0.7,
       "dim_turnover_250": 56.3,
-      "dim_turnover_short_250": 39.6,
+      "dim_turnover_short_250": 39.8,
       "dim_liquidity_250": 72.6,
       "dim_spread_250": 81.7,
-      "dim_sentvol_250": 16.7,
+      "dim_sentvol_250": 16.8,
       "composite_250": 60.8,
       "dim_turnover_500": 56.3,
       "dim_liquidity_500": 72.6,
       "dim_spread_500": null,
-      "dim_sentvol_500": 16.7,
+      "dim_sentvol_500": 16.8,
       "composite_500": 53.8
     },
     {
@@ -4659,12 +4659,12 @@
       "dim_turnover_short_250": 38.1,
       "dim_liquidity_250": 72.2,
       "dim_spread_250": 90.5,
-      "dim_sentvol_250": 19.4,
-      "composite_250": 61.6,
+      "dim_sentvol_250": 19.5,
+      "composite_250": 61.7,
       "dim_turnover_500": 51.6,
       "dim_liquidity_500": 72.2,
       "dim_spread_500": null,
-      "dim_sentvol_500": 19.4,
+      "dim_sentvol_500": 19.5,
       "composite_500": 52.0
     },
     {
@@ -4702,12 +4702,12 @@
       "dim_turnover_short_250": 43.8,
       "dim_liquidity_250": 73.3,
       "dim_spread_250": 91.2,
-      "dim_sentvol_250": 22.6,
+      "dim_sentvol_250": 22.7,
       "composite_250": 61.8,
       "dim_turnover_500": 49.3,
       "dim_liquidity_500": 73.3,
       "dim_spread_500": null,
-      "dim_sentvol_500": 22.6,
+      "dim_sentvol_500": 22.7,
       "composite_500": 52.0
     },
     {
@@ -4745,12 +4745,12 @@
       "dim_turnover_short_250": 45.5,
       "dim_liquidity_250": 68.8,
       "dim_spread_250": 92.8,
-      "dim_sentvol_250": 23.4,
+      "dim_sentvol_250": 23.5,
       "composite_250": 60.0,
       "dim_turnover_500": 45.9,
       "dim_liquidity_500": 68.8,
       "dim_spread_500": null,
-      "dim_sentvol_500": 23.4,
+      "dim_sentvol_500": 23.5,
       "composite_500": 49.0
     },
     {
@@ -4785,15 +4785,15 @@
       "vol20_pct": 1.448,
       "vol_ratio": 0.82,
       "dim_turnover_250": 37.2,
-      "dim_turnover_short_250": 32.5,
+      "dim_turnover_short_250": 32.7,
       "dim_liquidity_250": 58.6,
       "dim_spread_250": 82.2,
-      "dim_sentvol_250": 27.9,
+      "dim_sentvol_250": 28.0,
       "composite_250": 52.4,
       "dim_turnover_500": 37.2,
       "dim_liquidity_500": 58.6,
       "dim_spread_500": null,
-      "dim_sentvol_500": 27.9,
+      "dim_sentvol_500": 28.0,
       "composite_500": 42.5
     },
     {
@@ -4827,17 +4827,17 @@
       "margin_ratio_ma20_pct": 7.74,
       "vol20_pct": 1.451,
       "vol_ratio": 0.82,
-      "dim_turnover_250": 33.2,
+      "dim_turnover_250": 33.4,
       "dim_turnover_short_250": 21.3,
       "dim_liquidity_250": 54.7,
       "dim_spread_250": 82.0,
-      "dim_sentvol_250": 55.8,
+      "dim_sentvol_250": 55.9,
       "composite_250": 54.2,
-      "dim_turnover_500": 33.2,
+      "dim_turnover_500": 33.4,
       "dim_liquidity_500": 54.7,
       "dim_spread_500": 82.0,
-      "dim_sentvol_500": 29.1,
-      "composite_500": 50.1
+      "dim_sentvol_500": 29.2,
+      "composite_500": 50.2
     },
     {
       "date": "2024-09-26",
@@ -4874,12 +4874,12 @@
       "dim_turnover_short_250": 13.3,
       "dim_liquidity_250": 48.1,
       "dim_spread_250": 72.3,
-      "dim_sentvol_250": 57.4,
+      "dim_sentvol_250": 57.5,
       "composite_250": 48.4,
       "dim_turnover_500": 27.6,
       "dim_liquidity_500": 48.1,
       "dim_spread_500": 72.3,
-      "dim_sentvol_500": 32.1,
+      "dim_sentvol_500": 32.3,
       "composite_500": 44.6
     },
     {
@@ -4917,13 +4917,13 @@
       "dim_turnover_short_250": 7.8,
       "dim_liquidity_250": 42.9,
       "dim_spread_250": 71.6,
-      "dim_sentvol_250": 60.9,
-      "composite_250": 45.3,
+      "dim_sentvol_250": 61.0,
+      "composite_250": 45.4,
       "dim_turnover_500": 21.6,
       "dim_liquidity_500": 42.9,
       "dim_spread_500": 71.6,
-      "dim_sentvol_500": 38.3,
-      "composite_500": 41.9
+      "dim_sentvol_500": 38.5,
+      "composite_500": 42.0
     },
     {
       "date": "2024-09-30",
@@ -4960,13 +4960,13 @@
       "dim_turnover_short_250": 4.2,
       "dim_liquidity_250": 33.9,
       "dim_spread_250": 83.6,
-      "dim_sentvol_250": 76.7,
-      "composite_250": 47.6,
+      "dim_sentvol_250": 76.8,
+      "composite_250": 47.7,
       "dim_turnover_500": 19.3,
       "dim_liquidity_500": 33.9,
       "dim_spread_500": 83.6,
-      "dim_sentvol_500": 53.4,
-      "composite_500": 44.1
+      "dim_sentvol_500": 53.6,
+      "composite_500": 44.2
     },
     {
       "date": "2024-10-08",
@@ -5003,12 +5003,12 @@
       "dim_turnover_short_250": 3.1,
       "dim_liquidity_250": 23.6,
       "dim_spread_250": 87.3,
-      "dim_sentvol_250": 82.6,
+      "dim_sentvol_250": 82.5,
       "composite_250": 46.4,
       "dim_turnover_500": 18.1,
       "dim_liquidity_500": 23.6,
       "dim_spread_500": 87.3,
-      "dim_sentvol_500": 65.2,
+      "dim_sentvol_500": 65.0,
       "composite_500": 43.8
     },
     {
@@ -5051,7 +5051,7 @@
       "dim_turnover_500": 14.9,
       "dim_liquidity_500": 22.1,
       "dim_spread_500": 69.9,
-      "dim_sentvol_500": 78.2,
+      "dim_sentvol_500": 78.1,
       "composite_500": 39.9
     },
     {
@@ -5090,12 +5090,12 @@
       "dim_liquidity_250": 22.0,
       "dim_spread_250": 70.5,
       "dim_sentvol_250": 92.7,
-      "composite_250": 40.8,
+      "composite_250": 40.7,
       "dim_turnover_500": 10.6,
       "dim_liquidity_500": 22.0,
       "dim_spread_500": 70.5,
-      "dim_sentvol_500": 85.4,
-      "composite_500": 39.7
+      "dim_sentvol_500": 85.3,
+      "composite_500": 39.6
     },
     {
       "date": "2024-10-11",
@@ -5180,7 +5180,7 @@
       "dim_turnover_500": 6.6,
       "dim_liquidity_500": 24.4,
       "dim_spread_500": 75.9,
-      "dim_sentvol_500": 91.7,
+      "dim_sentvol_500": 91.6,
       "composite_500": 41.1
     },
     {
@@ -5266,7 +5266,7 @@
       "dim_turnover_500": 4.8,
       "dim_liquidity_500": 22.5,
       "dim_spread_500": 88.6,
-      "dim_sentvol_500": 93.5,
+      "dim_sentvol_500": 93.4,
       "composite_500": 43.5
     },
     {
@@ -5309,7 +5309,7 @@
       "dim_turnover_500": 5.0,
       "dim_liquidity_500": 21.2,
       "dim_spread_500": 89.2,
-      "dim_sentvol_500": 94.4,
+      "dim_sentvol_500": 94.3,
       "composite_500": 43.5
     },
     {
@@ -5825,7 +5825,7 @@
       "dim_turnover_500": 21.8,
       "dim_liquidity_500": 25.6,
       "dim_spread_500": 86.2,
-      "dim_sentvol_500": 98.4,
+      "dim_sentvol_500": 98.3,
       "composite_500": 50.3
     },
     {
@@ -5868,7 +5868,7 @@
       "dim_turnover_500": 25.4,
       "dim_liquidity_500": 25.2,
       "dim_spread_500": 84.1,
-      "dim_sentvol_500": 98.0,
+      "dim_sentvol_500": 97.9,
       "composite_500": 50.9
     },
     {
@@ -5911,7 +5911,7 @@
       "dim_turnover_500": 31.0,
       "dim_liquidity_500": 23.9,
       "dim_spread_500": 87.3,
-      "dim_sentvol_500": 97.6,
+      "dim_sentvol_500": 97.5,
       "composite_500": 53.3
     },
     {
@@ -6685,8 +6685,8 @@
       "dim_turnover_500": 61.0,
       "dim_liquidity_500": 22.1,
       "dim_spread_500": 99.7,
-      "dim_sentvol_500": 90.9,
-      "composite_500": 65.5
+      "dim_sentvol_500": 90.8,
+      "composite_500": 65.4
     },
     {
       "date": "2024-12-03",
@@ -6728,8 +6728,8 @@
       "dim_turnover_500": 66.1,
       "dim_liquidity_500": 24.0,
       "dim_spread_500": 99.4,
-      "dim_sentvol_500": 89.8,
-      "composite_500": 67.5
+      "dim_sentvol_500": 89.7,
+      "composite_500": 67.4
     },
     {
       "date": "2024-12-04",
@@ -6771,7 +6771,7 @@
       "dim_turnover_500": 69.8,
       "dim_liquidity_500": 22.9,
       "dim_spread_500": 97.7,
-      "dim_sentvol_500": 89.1,
+      "dim_sentvol_500": 89.0,
       "composite_500": 67.9
     },
     {
@@ -6943,7 +6943,7 @@
       "dim_turnover_500": 82.0,
       "dim_liquidity_500": 21.5,
       "dim_spread_500": 97.9,
-      "dim_sentvol_500": 87.0,
+      "dim_sentvol_500": 86.9,
       "composite_500": 71.6
     },
     {
@@ -6986,7 +6986,7 @@
       "dim_turnover_500": 83.7,
       "dim_liquidity_500": 22.9,
       "dim_spread_500": 100.0,
-      "dim_sentvol_500": 86.7,
+      "dim_sentvol_500": 86.6,
       "composite_500": 73.0
     },
     {
@@ -7029,7 +7029,7 @@
       "dim_turnover_500": 84.7,
       "dim_liquidity_500": 21.0,
       "dim_spread_500": 99.7,
-      "dim_sentvol_500": 86.0,
+      "dim_sentvol_500": 85.9,
       "composite_500": 72.7
     },
     {
@@ -7115,7 +7115,7 @@
       "dim_turnover_500": 86.8,
       "dim_liquidity_500": 14.6,
       "dim_spread_500": 99.2,
-      "dim_sentvol_500": 83.2,
+      "dim_sentvol_500": 83.1,
       "composite_500": 71.3
     },
     {
@@ -7158,7 +7158,7 @@
       "dim_turnover_500": 88.0,
       "dim_liquidity_500": 17.6,
       "dim_spread_500": 88.4,
-      "dim_sentvol_500": 82.5,
+      "dim_sentvol_500": 82.4,
       "composite_500": 69.6
     },
     {
@@ -7201,7 +7201,7 @@
       "dim_turnover_500": 88.4,
       "dim_liquidity_500": 16.3,
       "dim_spread_500": 88.3,
-      "dim_sentvol_500": 81.5,
+      "dim_sentvol_500": 81.4,
       "composite_500": 69.3
     },
     {
@@ -7244,7 +7244,7 @@
       "dim_turnover_500": 87.9,
       "dim_liquidity_500": 15.7,
       "dim_spread_500": 87.6,
-      "dim_sentvol_500": 81.2,
+      "dim_sentvol_500": 81.1,
       "composite_500": 68.8
     },
     {
@@ -7330,7 +7330,7 @@
       "dim_turnover_500": 87.9,
       "dim_liquidity_500": 24.4,
       "dim_spread_500": 75.4,
-      "dim_sentvol_500": 82.0,
+      "dim_sentvol_500": 81.9,
       "composite_500": 68.0
     },
     {
@@ -7374,7 +7374,7 @@
       "dim_liquidity_500": 21.7,
       "dim_spread_500": 72.7,
       "dim_sentvol_500": 83.5,
-      "composite_500": 66.6
+      "composite_500": 66.5
     },
     {
       "date": "2024-12-25",
@@ -7416,7 +7416,7 @@
       "dim_turnover_500": 86.8,
       "dim_liquidity_500": 29.2,
       "dim_spread_500": 55.9,
-      "dim_sentvol_500": 73.1,
+      "dim_sentvol_500": 73.0,
       "composite_500": 62.6
     },
     {
@@ -7545,7 +7545,7 @@
       "dim_turnover_500": 81.3,
       "dim_liquidity_500": 39.8,
       "dim_spread_500": 57.6,
-      "dim_sentvol_500": 70.5,
+      "dim_sentvol_500": 70.4,
       "composite_500": 63.4
     },
     {
@@ -7588,7 +7588,7 @@
       "dim_turnover_500": 77.8,
       "dim_liquidity_500": 40.2,
       "dim_spread_500": 50.7,
-      "dim_sentvol_500": 73.0,
+      "dim_sentvol_500": 72.9,
       "composite_500": 60.9
     },
     {
@@ -7629,10 +7629,10 @@
       "dim_sentvol_250": 71.6,
       "composite_250": 61.6,
       "dim_turnover_500": 75.4,
-      "dim_liquidity_500": 34.4,
+      "dim_liquidity_500": 34.5,
       "dim_spread_500": 62.9,
       "dim_sentvol_500": 72.8,
-      "composite_500": 61.6
+      "composite_500": 61.7
     },
     {
       "date": "2025-01-03",
@@ -7717,7 +7717,7 @@
       "dim_turnover_500": 70.2,
       "dim_liquidity_500": 41.4,
       "dim_spread_500": 33.2,
-      "dim_sentvol_500": 72.4,
+      "dim_sentvol_500": 72.3,
       "composite_500": 54.1
     },
     {
@@ -7846,7 +7846,7 @@
       "dim_turnover_500": 56.0,
       "dim_liquidity_500": 44.3,
       "dim_spread_500": 58.0,
-      "dim_sentvol_500": 72.0,
+      "dim_sentvol_500": 71.9,
       "composite_500": 56.0
     },
     {
@@ -7889,7 +7889,7 @@
       "dim_turnover_500": 50.2,
       "dim_liquidity_500": 46.5,
       "dim_spread_500": 45.1,
-      "dim_sentvol_500": 71.8,
+      "dim_sentvol_500": 71.7,
       "composite_500": 51.2
     },
     {
@@ -8018,8 +8018,8 @@
       "dim_turnover_500": 41.2,
       "dim_liquidity_500": 43.6,
       "dim_spread_500": 60.5,
-      "dim_sentvol_500": 75.4,
-      "composite_500": 51.8
+      "dim_sentvol_500": 75.3,
+      "composite_500": 51.7
     },
     {
       "date": "2025-01-16",
@@ -8061,7 +8061,7 @@
       "dim_turnover_500": 40.2,
       "dim_liquidity_500": 44.6,
       "dim_spread_500": 65.1,
-      "dim_sentvol_500": 75.6,
+      "dim_sentvol_500": 75.5,
       "composite_500": 52.8
     },
     {
@@ -8276,7 +8276,7 @@
       "dim_turnover_500": 35.0,
       "dim_liquidity_500": 33.5,
       "dim_spread_500": 53.9,
-      "dim_sentvol_500": 69.8,
+      "dim_sentvol_500": 69.7,
       "composite_500": 44.6
     },
     {
@@ -8405,7 +8405,7 @@
       "dim_turnover_500": 34.5,
       "dim_liquidity_500": 32.3,
       "dim_spread_500": 61.7,
-      "dim_sentvol_500": 68.2,
+      "dim_sentvol_500": 68.1,
       "composite_500": 45.8
     },
     {
@@ -8491,7 +8491,7 @@
       "dim_turnover_500": 34.8,
       "dim_liquidity_500": 36.3,
       "dim_spread_500": 68.5,
-      "dim_sentvol_500": 70.1,
+      "dim_sentvol_500": 70.0,
       "composite_500": 48.9
     },
     {
@@ -8749,7 +8749,7 @@
       "dim_turnover_500": 34.9,
       "dim_liquidity_500": 22.4,
       "dim_spread_500": 78.2,
-      "dim_sentvol_500": 52.0,
+      "dim_sentvol_500": 51.9,
       "composite_500": 45.2
     },
     {
@@ -8878,7 +8878,7 @@
       "dim_turnover_500": 34.6,
       "dim_liquidity_500": 32.7,
       "dim_spread_500": 81.9,
-      "dim_sentvol_500": 51.1,
+      "dim_sentvol_500": 51.0,
       "composite_500": 48.4
     },
     {
@@ -9136,7 +9136,7 @@
       "dim_turnover_500": 34.8,
       "dim_liquidity_500": 24.1,
       "dim_spread_500": 71.9,
-      "dim_sentvol_500": 62.1,
+      "dim_sentvol_500": 62.0,
       "composite_500": 45.5
     },
     {
@@ -9179,7 +9179,7 @@
       "dim_turnover_500": 35.7,
       "dim_liquidity_500": 25.8,
       "dim_spread_500": 73.3,
-      "dim_sentvol_500": 61.2,
+      "dim_sentvol_500": 61.1,
       "composite_500": 46.5
     },
     {
@@ -9222,7 +9222,7 @@
       "dim_turnover_500": 36.8,
       "dim_liquidity_500": 26.0,
       "dim_spread_500": 76.3,
-      "dim_sentvol_500": 60.2,
+      "dim_sentvol_500": 60.1,
       "composite_500": 47.5
     },
     {
@@ -9954,7 +9954,7 @@
       "dim_liquidity_500": 35.9,
       "dim_spread_500": 69.4,
       "dim_sentvol_500": 46.4,
-      "composite_500": 60.1
+      "composite_500": 60.0
     },
     {
       "date": "2025-03-28",
@@ -9996,7 +9996,7 @@
       "dim_turnover_500": 78.7,
       "dim_liquidity_500": 37.9,
       "dim_spread_500": 59.3,
-      "dim_sentvol_500": 40.7,
+      "dim_sentvol_500": 40.6,
       "composite_500": 57.9
     },
     {
@@ -10211,7 +10211,7 @@
       "dim_turnover_500": 78.0,
       "dim_liquidity_500": 36.2,
       "dim_spread_500": 21.9,
-      "dim_sentvol_500": 80.6,
+      "dim_sentvol_500": 80.5,
       "composite_500": 53.9
     },
     {
@@ -10254,7 +10254,7 @@
       "dim_turnover_500": 75.7,
       "dim_liquidity_500": 33.4,
       "dim_spread_500": 13.6,
-      "dim_sentvol_500": 79.0,
+      "dim_sentvol_500": 78.9,
       "composite_500": 50.1
     },
     {
@@ -10340,7 +10340,7 @@
       "dim_turnover_500": 73.6,
       "dim_liquidity_500": 34.5,
       "dim_spread_500": 27.5,
-      "dim_sentvol_500": 77.0,
+      "dim_sentvol_500": 76.9,
       "composite_500": 52.8
     },
     {
@@ -10426,7 +10426,7 @@
       "dim_turnover_500": 71.4,
       "dim_liquidity_500": 38.7,
       "dim_spread_500": 39.9,
-      "dim_sentvol_500": 76.3,
+      "dim_sentvol_500": 76.2,
       "composite_500": 56.1
     },
     {
@@ -10469,8 +10469,8 @@
       "dim_turnover_500": 71.2,
       "dim_liquidity_500": 36.6,
       "dim_spread_500": 40.1,
-      "dim_sentvol_500": 75.7,
-      "composite_500": 55.5
+      "dim_sentvol_500": 75.6,
+      "composite_500": 55.4
     },
     {
       "date": "2025-04-16",
@@ -10641,7 +10641,7 @@
       "dim_turnover_500": 65.5,
       "dim_liquidity_500": 50.3,
       "dim_spread_500": 42.8,
-      "dim_sentvol_500": 74.7,
+      "dim_sentvol_500": 74.6,
       "composite_500": 57.4
     },
     {
@@ -10684,7 +10684,7 @@
       "dim_turnover_500": 64.5,
       "dim_liquidity_500": 45.2,
       "dim_spread_500": 41.9,
-      "dim_sentvol_500": 75.0,
+      "dim_sentvol_500": 74.9,
       "composite_500": 55.6
     },
     {
@@ -10771,7 +10771,7 @@
       "dim_liquidity_500": 42.8,
       "dim_spread_500": 45.1,
       "dim_sentvol_500": 75.3,
-      "composite_500": 55.7
+      "composite_500": 55.6
     },
     {
       "date": "2025-04-25",
@@ -10813,7 +10813,7 @@
       "dim_turnover_500": 63.1,
       "dim_liquidity_500": 40.5,
       "dim_spread_500": 46.2,
-      "dim_sentvol_500": 75.4,
+      "dim_sentvol_500": 75.3,
       "composite_500": 55.1
     },
     {
@@ -10899,8 +10899,8 @@
       "dim_turnover_500": 64.5,
       "dim_liquidity_500": 44.6,
       "dim_spread_500": 44.9,
-      "dim_sentvol_500": 74.6,
-      "composite_500": 56.2
+      "dim_sentvol_500": 74.5,
+      "composite_500": 56.1
     },
     {
       "date": "2025-04-30",
@@ -10985,7 +10985,7 @@
       "dim_turnover_500": 65.7,
       "dim_liquidity_500": 45.4,
       "dim_spread_500": 71.0,
-      "dim_sentvol_500": 74.8,
+      "dim_sentvol_500": 74.7,
       "composite_500": 63.3
     },
     {
@@ -11028,7 +11028,7 @@
       "dim_turnover_500": 71.6,
       "dim_liquidity_500": 44.6,
       "dim_spread_500": 75.0,
-      "dim_sentvol_500": 75.8,
+      "dim_sentvol_500": 75.7,
       "composite_500": 66.3
     },
     {
@@ -11157,7 +11157,7 @@
       "dim_turnover_500": 84.6,
       "dim_liquidity_500": 46.2,
       "dim_spread_500": 72.8,
-      "dim_sentvol_500": 41.8,
+      "dim_sentvol_500": 41.7,
       "composite_500": 65.6
     },
     {
@@ -11200,7 +11200,7 @@
       "dim_turnover_500": 85.2,
       "dim_liquidity_500": 48.2,
       "dim_spread_500": 69.2,
-      "dim_sentvol_500": 39.2,
+      "dim_sentvol_500": 39.1,
       "composite_500": 65.0
     },
     {
@@ -11243,7 +11243,7 @@
       "dim_turnover_500": 85.5,
       "dim_liquidity_500": 46.0,
       "dim_spread_500": 63.6,
-      "dim_sentvol_500": 39.4,
+      "dim_sentvol_500": 39.3,
       "composite_500": 63.2
     },
     {
@@ -11329,7 +11329,7 @@
       "dim_turnover_500": 87.9,
       "dim_liquidity_500": 45.4,
       "dim_spread_500": 70.2,
-      "dim_sentvol_500": 39.7,
+      "dim_sentvol_500": 39.6,
       "composite_500": 65.6
     },
     {
@@ -11372,7 +11372,7 @@
       "dim_turnover_500": 89.5,
       "dim_liquidity_500": 42.7,
       "dim_spread_500": 76.2,
-      "dim_sentvol_500": 35.8,
+      "dim_sentvol_500": 35.7,
       "composite_500": 66.4
     },
     {
@@ -11415,7 +11415,7 @@
       "dim_turnover_500": 92.0,
       "dim_liquidity_500": 38.9,
       "dim_spread_500": 77.9,
-      "dim_sentvol_500": 36.8,
+      "dim_sentvol_500": 36.7,
       "composite_500": 66.9
     },
     {
@@ -11458,7 +11458,7 @@
       "dim_turnover_500": 92.4,
       "dim_liquidity_500": 41.0,
       "dim_spread_500": 70.1,
-      "dim_sentvol_500": 37.7,
+      "dim_sentvol_500": 37.6,
       "composite_500": 65.8
     },
     {
@@ -11544,7 +11544,7 @@
       "dim_turnover_500": 93.6,
       "dim_liquidity_500": 38.8,
       "dim_spread_500": 60.9,
-      "dim_sentvol_500": 38.1,
+      "dim_sentvol_500": 38.0,
       "composite_500": 63.4
     },
     {
@@ -11587,7 +11587,7 @@
       "dim_turnover_500": 94.4,
       "dim_liquidity_500": 42.1,
       "dim_spread_500": 72.7,
-      "dim_sentvol_500": 39.2,
+      "dim_sentvol_500": 39.1,
       "composite_500": 67.6
     },
     {
@@ -11630,7 +11630,7 @@
       "dim_turnover_500": 95.2,
       "dim_liquidity_500": 37.2,
       "dim_spread_500": 76.8,
-      "dim_sentvol_500": 36.7,
+      "dim_sentvol_500": 36.6,
       "composite_500": 67.3
     },
     {
@@ -11716,8 +11716,8 @@
       "dim_turnover_500": 96.6,
       "dim_liquidity_500": 29.2,
       "dim_spread_500": 80.8,
-      "dim_sentvol_500": 35.6,
-      "composite_500": 66.7
+      "dim_sentvol_500": 35.5,
+      "composite_500": 66.6
     },
     {
       "date": "2025-05-30",
@@ -11759,7 +11759,7 @@
       "dim_turnover_500": 97.4,
       "dim_liquidity_500": 28.7,
       "dim_spread_500": 73.5,
-      "dim_sentvol_500": 39.1,
+      "dim_sentvol_500": 39.0,
       "composite_500": 65.5
     },
     {
@@ -11888,7 +11888,7 @@
       "dim_turnover_500": 98.8,
       "dim_liquidity_500": 25.8,
       "dim_spread_500": 80.0,
-      "dim_sentvol_500": 29.5,
+      "dim_sentvol_500": 29.4,
       "composite_500": 65.5
     },
     {
@@ -11931,7 +11931,7 @@
       "dim_turnover_500": 99.2,
       "dim_liquidity_500": 26.4,
       "dim_spread_500": 79.5,
-      "dim_sentvol_500": 28.7,
+      "dim_sentvol_500": 28.6,
       "composite_500": 65.5
     },
     {
@@ -11974,7 +11974,7 @@
       "dim_turnover_500": 98.8,
       "dim_liquidity_500": 24.3,
       "dim_spread_500": 83.8,
-      "dim_sentvol_500": 29.8,
+      "dim_sentvol_500": 29.7,
       "composite_500": 66.1
     },
     {
@@ -12017,7 +12017,7 @@
       "dim_turnover_500": 99.4,
       "dim_liquidity_500": 25.6,
       "dim_spread_500": 82.0,
-      "dim_sentvol_500": 27.9,
+      "dim_sentvol_500": 27.8,
       "composite_500": 65.9
     },
     {
@@ -12060,7 +12060,7 @@
       "dim_turnover_500": 99.6,
       "dim_liquidity_500": 23.4,
       "dim_spread_500": 81.6,
-      "dim_sentvol_500": 27.8,
+      "dim_sentvol_500": 27.7,
       "composite_500": 65.3
     },
     {
@@ -12103,7 +12103,7 @@
       "dim_turnover_500": 100.0,
       "dim_liquidity_500": 27.0,
       "dim_spread_500": 82.2,
-      "dim_sentvol_500": 27.3,
+      "dim_sentvol_500": 27.2,
       "composite_500": 66.4
     },
     {
@@ -12189,8 +12189,8 @@
       "dim_turnover_500": 98.8,
       "dim_liquidity_500": 27.7,
       "dim_spread_500": 79.4,
-      "dim_sentvol_500": 28.5,
-      "composite_500": 65.7
+      "dim_sentvol_500": 28.4,
+      "composite_500": 65.6
     },
     {
       "date": "2025-06-17",
@@ -12361,8 +12361,8 @@
       "dim_turnover_500": 95.9,
       "dim_liquidity_500": 26.5,
       "dim_spread_500": 59.6,
-      "dim_sentvol_500": 31.0,
-      "composite_500": 59.8
+      "dim_sentvol_500": 30.9,
+      "composite_500": 59.7
     },
     {
       "date": "2025-06-23",
@@ -12404,7 +12404,7 @@
       "dim_turnover_500": 96.0,
       "dim_liquidity_500": 29.6,
       "dim_spread_500": 73.2,
-      "dim_sentvol_500": 33.7,
+      "dim_sentvol_500": 33.6,
       "composite_500": 64.3
     },
     {
@@ -12447,7 +12447,7 @@
       "dim_turnover_500": 95.3,
       "dim_liquidity_500": 22.8,
       "dim_spread_500": 78.7,
-      "dim_sentvol_500": 40.4,
+      "dim_sentvol_500": 40.3,
       "composite_500": 64.8
     },
     {
@@ -12490,8 +12490,8 @@
       "dim_turnover_500": 94.1,
       "dim_liquidity_500": 20.5,
       "dim_spread_500": 74.3,
-      "dim_sentvol_500": 42.8,
-      "composite_500": 63.1
+      "dim_sentvol_500": 42.7,
+      "composite_500": 63.0
     },
     {
       "date": "2025-06-26",
@@ -12533,7 +12533,7 @@
       "dim_turnover_500": 93.0,
       "dim_liquidity_500": 19.1,
       "dim_spread_500": 76.5,
-      "dim_sentvol_500": 43.8,
+      "dim_sentvol_500": 43.7,
       "composite_500": 63.0
     },
     {
@@ -12705,7 +12705,7 @@
       "dim_turnover_500": 90.9,
       "dim_liquidity_500": 19.0,
       "dim_spread_500": 81.4,
-      "dim_sentvol_500": 43.3,
+      "dim_sentvol_500": 43.2,
       "composite_500": 63.4
     },
     {
@@ -12748,7 +12748,7 @@
       "dim_turnover_500": 90.5,
       "dim_liquidity_500": 18.6,
       "dim_spread_500": 81.8,
-      "dim_sentvol_500": 44.5,
+      "dim_sentvol_500": 44.4,
       "composite_500": 63.4
     },
     {
@@ -12834,7 +12834,7 @@
       "dim_turnover_500": 89.9,
       "dim_liquidity_500": 26.0,
       "dim_spread_500": 76.1,
-      "dim_sentvol_500": 48.6,
+      "dim_sentvol_500": 48.5,
       "composite_500": 64.3
     },
     {
@@ -13092,7 +13092,7 @@
       "dim_turnover_500": 85.4,
       "dim_liquidity_500": 25.1,
       "dim_spread_500": 66.0,
-      "dim_sentvol_500": 44.8,
+      "dim_sentvol_500": 44.7,
       "composite_500": 59.4
     },
     {
@@ -13135,7 +13135,7 @@
       "dim_turnover_500": 83.9,
       "dim_liquidity_500": 27.2,
       "dim_spread_500": 71.7,
-      "dim_sentvol_500": 47.6,
+      "dim_sentvol_500": 47.5,
       "composite_500": 61.2
     },
     {
@@ -13436,7 +13436,7 @@
       "dim_turnover_500": 73.9,
       "dim_liquidity_500": 19.3,
       "dim_spread_500": 58.0,
-      "dim_sentvol_500": 44.2,
+      "dim_sentvol_500": 44.1,
       "composite_500": 51.8
     },
     {
@@ -13993,10 +13993,10 @@
       "dim_sentvol_250": 52.6,
       "composite_250": 44.5,
       "dim_turnover_500": 65.9,
-      "dim_liquidity_500": 6.8,
+      "dim_liquidity_500": 6.9,
       "dim_spread_500": 72.2,
       "dim_sentvol_500": 52.7,
-      "composite_500": 50.7
+      "composite_500": 50.8
     },
     {
       "date": "2025-08-14",
@@ -14337,7 +14337,7 @@
       "dim_sentvol_250": 66.6,
       "composite_250": 34.8,
       "dim_turnover_500": 60.1,
-      "dim_liquidity_500": 4.3,
+      "dim_liquidity_500": 4.4,
       "dim_spread_500": 49.9,
       "dim_sentvol_500": 65.7,
       "composite_500": 44.5
@@ -14380,7 +14380,7 @@
       "dim_sentvol_250": 67.6,
       "composite_250": 35.2,
       "dim_turnover_500": 59.4,
-      "dim_liquidity_500": 4.6,
+      "dim_liquidity_500": 4.7,
       "dim_spread_500": 51.9,
       "dim_sentvol_500": 66.4,
       "composite_500": 44.9
@@ -14423,7 +14423,7 @@
       "dim_sentvol_250": 74.8,
       "composite_250": 33.4,
       "dim_turnover_500": 58.1,
-      "dim_liquidity_500": 4.9,
+      "dim_liquidity_500": 5.0,
       "dim_spread_500": 43.1,
       "dim_sentvol_500": 73.8,
       "composite_500": 43.4
@@ -14466,7 +14466,7 @@
       "dim_sentvol_250": 73.0,
       "composite_250": 30.6,
       "dim_turnover_500": 57.0,
-      "dim_liquidity_500": 4.2,
+      "dim_liquidity_500": 4.3,
       "dim_spread_500": 36.0,
       "dim_sentvol_500": 71.5,
       "composite_500": 40.7
@@ -14509,7 +14509,7 @@
       "dim_sentvol_250": 74.6,
       "composite_250": 28.2,
       "dim_turnover_500": 52.6,
-      "dim_liquidity_500": 4.4,
+      "dim_liquidity_500": 4.5,
       "dim_spread_500": 30.6,
       "dim_sentvol_500": 73.5,
       "composite_500": 38.2
@@ -14552,7 +14552,7 @@
       "dim_sentvol_250": 72.8,
       "composite_250": 26.5,
       "dim_turnover_500": 47.5,
-      "dim_liquidity_500": 4.2,
+      "dim_liquidity_500": 4.3,
       "dim_spread_500": 33.6,
       "dim_sentvol_500": 71.2,
       "composite_500": 36.8
@@ -14595,10 +14595,10 @@
       "dim_sentvol_250": 78.0,
       "composite_250": 25.0,
       "dim_turnover_500": 41.3,
-      "dim_liquidity_500": 5.5,
+      "dim_liquidity_500": 5.6,
       "dim_spread_500": 28.3,
       "dim_sentvol_500": 78.8,
-      "composite_500": 34.7
+      "composite_500": 34.8
     },
     {
       "date": "2025-09-03",
@@ -14637,7 +14637,7 @@
       "dim_spread_250": 4.9,
       "dim_sentvol_250": 79.8,
       "composite_250": 23.2,
-      "dim_turnover_500": 35.7,
+      "dim_turnover_500": 35.8,
       "dim_liquidity_500": 6.9,
       "dim_spread_500": 22.0,
       "dim_sentvol_500": 82.3,
@@ -14681,7 +14681,7 @@
       "dim_sentvol_250": 81.6,
       "composite_250": 23.5,
       "dim_turnover_500": 31.5,
-      "dim_liquidity_500": 6.6,
+      "dim_liquidity_500": 6.7,
       "dim_spread_500": 26.7,
       "dim_sentvol_500": 83.8,
       "composite_500": 31.9
@@ -14724,10 +14724,10 @@
       "dim_sentvol_250": 86.6,
       "composite_250": 24.0,
       "dim_turnover_500": 25.7,
-      "dim_liquidity_500": 6.9,
+      "dim_liquidity_500": 7.0,
       "dim_spread_500": 28.4,
       "dim_sentvol_500": 87.6,
-      "composite_500": 30.9
+      "composite_500": 31.0
     },
     {
       "date": "2025-09-08",
@@ -14939,7 +14939,7 @@
       "dim_sentvol_250": 82.2,
       "composite_250": 21.1,
       "dim_turnover_500": 13.2,
-      "dim_liquidity_500": 5.8,
+      "dim_liquidity_500": 5.9,
       "dim_spread_500": 29.8,
       "dim_sentvol_500": 84.5,
       "composite_500": 26.2
@@ -14982,7 +14982,7 @@
       "dim_sentvol_250": 78.6,
       "composite_250": 19.8,
       "dim_turnover_500": 11.4,
-      "dim_liquidity_500": 5.6,
+      "dim_liquidity_500": 5.7,
       "dim_spread_500": 28.0,
       "dim_sentvol_500": 81.9,
       "composite_500": 24.7
@@ -15025,7 +15025,7 @@
       "dim_sentvol_250": 80.4,
       "composite_250": 22.6,
       "dim_turnover_500": 10.2,
-      "dim_liquidity_500": 7.1,
+      "dim_liquidity_500": 7.2,
       "dim_spread_500": 40.9,
       "dim_sentvol_500": 83.3,
       "composite_500": 28.1
@@ -15111,7 +15111,7 @@
       "dim_sentvol_250": 80.8,
       "composite_250": 21.5,
       "dim_turnover_500": 7.5,
-      "dim_liquidity_500": 7.1,
+      "dim_liquidity_500": 7.2,
       "dim_spread_500": 37.1,
       "dim_sentvol_500": 83.7,
       "composite_500": 26.2
@@ -16100,7 +16100,7 @@
       "dim_sentvol_250": 90.0,
       "composite_250": 19.9,
       "dim_turnover_500": 1.5,
-      "dim_liquidity_500": 12.8,
+      "dim_liquidity_500": 12.9,
       "dim_spread_500": 15.9,
       "dim_sentvol_500": 90.0,
       "composite_500": 21.2
@@ -16360,7 +16360,7 @@
       "dim_turnover_500": 11.2,
       "dim_liquidity_500": 15.9,
       "dim_spread_500": 29.9,
-      "dim_sentvol_500": 87.9,
+      "dim_sentvol_500": 87.8,
       "composite_500": 28.5
     },
     {
@@ -16489,7 +16489,7 @@
       "dim_turnover_500": 20.8,
       "dim_liquidity_500": 17.0,
       "dim_spread_500": 44.7,
-      "dim_sentvol_500": 86.1,
+      "dim_sentvol_500": 86.0,
       "composite_500": 35.6
     },
     {
@@ -16575,7 +16575,7 @@
       "dim_turnover_500": 26.6,
       "dim_liquidity_500": 12.6,
       "dim_spread_500": 42.6,
-      "dim_sentvol_500": 85.0,
+      "dim_sentvol_500": 84.9,
       "composite_500": 35.8
     },
     {
@@ -16616,10 +16616,10 @@
       "dim_sentvol_250": 68.0,
       "composite_250": 32.0,
       "dim_turnover_500": 30.0,
-      "dim_liquidity_500": 8.7,
+      "dim_liquidity_500": 8.8,
       "dim_spread_500": 51.6,
       "dim_sentvol_500": 73.7,
-      "composite_500": 36.6
+      "composite_500": 36.7
     },
     {
       "date": "2025-11-17",
@@ -16659,7 +16659,7 @@
       "dim_sentvol_250": 66.8,
       "composite_250": 34.6,
       "dim_turnover_500": 33.3,
-      "dim_liquidity_500": 8.2,
+      "dim_liquidity_500": 8.3,
       "dim_spread_500": 60.3,
       "dim_sentvol_500": 71.7,
       "composite_500": 39.5
@@ -16702,10 +16702,10 @@
       "dim_sentvol_250": 65.4,
       "composite_250": 34.5,
       "dim_turnover_500": 38.8,
-      "dim_liquidity_500": 8.1,
+      "dim_liquidity_500": 8.2,
       "dim_spread_500": 55.4,
       "dim_sentvol_500": 68.5,
-      "composite_500": 39.7
+      "composite_500": 39.8
     },
     {
       "date": "2025-11-19",
@@ -28058,6 +28058,49 @@
       "dim_spread_500": 23.5,
       "dim_sentvol_500": 71.1,
       "composite_500": 52.5
+    },
+    {
+      "date": "2026-12-21",
+      "close_2000": 2654.97,
+      "chg_2000_pct": 2.42,
+      "close_1000": 6259.0,
+      "close_800": 4427.02,
+      "close_300": 3987.46,
+      "turnover_all_yi": 13208.53,
+      "turnover_all_ma20_yi": 15518.06,
+      "turnover_800_yi": 5653.33,
+      "turnover_1000_yi": 2874.73,
+      "turnover_2000_yi": 2901.49,
+      "turnover_tail_yi": 1778.98,
+      "tail_share_pct": 13.47,
+      "tail_share_ma20_pct": 11.89,
+      "csi2000_share_pct": 21.97,
+      "csi2000_share_ma20_pct": 21.05,
+      "small_micro_share_pct": 35.44,
+      "small_micro_share_ma20_pct": 32.94,
+      "small_to_large_ratio": 0.83,
+      "rel_amihud_ma20": 8.3,
+      "down_amihud_ma20": 0.236,
+      "mkt_turnover_pct_250": 2.8,
+      "rel_hs300_bias60_pct": -0.48,
+      "rel_1000_bias60_pct": 0.16,
+      "rzye_yi": 22028.2,
+      "rzmre_yi": 1399.1,
+      "margin_ratio_pct": 10.59,
+      "margin_ratio_ma20_pct": 10.04,
+      "vol20_pct": 2.887,
+      "vol_ratio": 1.23,
+      "dim_turnover_250": 59.8,
+      "dim_turnover_short_250": 67.4,
+      "dim_liquidity_250": 88.3,
+      "dim_spread_250": 48.8,
+      "dim_sentvol_250": 68.6,
+      "composite_250": 65.5,
+      "dim_turnover_500": 43.2,
+      "dim_liquidity_500": 84.6,
+      "dim_spread_500": 39.7,
+      "dim_sentvol_500": 72.6,
+      "composite_500": 57.1
     }
   ]
 }
