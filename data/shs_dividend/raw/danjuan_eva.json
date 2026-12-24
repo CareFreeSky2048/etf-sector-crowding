@@ -1,12 +1,12 @@
 {
   "index_code": "CSI931157",
   "name": "红利成长LV",
-  "pe": 8.0092,
-  "pb": 0.8758,
-  "pe_percentile": 64.73,
-  "pb_percentile": 59.25,
+  "pe": 8.0921,
+  "pb": 0.8848,
+  "pe_percentile": 68.57,
+  "pb_percentile": 64.37,
   "roe_pct": 10.93,
-  "dividend_yield_pct": 4.6,
+  "dividend_yield_pct": 4.55,
   "eva_type": "high",
-  "date": "12-22"
+  "date": "12-23"
 }
