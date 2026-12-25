@@ -1,5 +1,5 @@
 {
-  "generated_at_cst": "2026-12-24 15:46",
+  "generated_at_cst": "2026-12-25 15:47",
   "target": {
     "name": "小微盘拥挤度与流动性监控",
     "csi2000_code": "932000",
@@ -13,13 +13,13 @@
     "hs300_code": "000300",
     "hs300_name": "沪深300"
   },
-  "latest_index_date": "2026-12-23",
-  "latest_margin_date": "2026-12-23",
+  "latest_index_date": "2026-12-24",
+  "latest_margin_date": "2026-12-24",
   "history_start": "2024-04-30",
-  "history_end": "2026-12-23",
-  "total_raw_days": 782,
-  "valid_days_250": 644,
-  "valid_days_500": 584,
+  "history_end": "2026-12-24",
+  "total_raw_days": 783,
+  "valid_days_250": 645,
+  "valid_days_500": 585,
   "dimension_weights": {
     "turnover": 0.35,
     "liquidity": 0.25,
