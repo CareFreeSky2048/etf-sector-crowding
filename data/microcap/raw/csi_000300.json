@@ -1,13 +1,5 @@
 [
   {
-    "date": "2023-10-08",
-    "close": 3684.73,
-    "change_pct": -0.13,
-    "turnover_yi": 1780.72,
-    "cons_num": 300.0,
-    "pe": 11.25
-  },
-  {
     "date": "2023-10-09",
     "close": 3684.73,
     "change_pct": -0.13,
@@ -6294,5 +6286,13 @@
     "turnover_yi": 3600.95,
     "cons_num": 300.0,
     "pe": 13.24
+  },
+  {
+    "date": "2026-12-31",
+    "close": 3985.8,
+    "change_pct": 0.89,
+    "turnover_yi": 3847.9,
+    "cons_num": 300.0,
+    "pe": 13.3
   }
 ]
